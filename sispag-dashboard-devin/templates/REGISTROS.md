@@ -38,7 +38,7 @@ discovery/, metrics/, design/, sql/, datasets/, dashboard/, validation/, decisio
 ## Matriz pergunta → ação (exemplos)
 - Gerência: quais produtos desviaram do padrão? Comparação por produto e período; ação investigar desvio.
 - Negócio: pagamentos elegíveis efetivados no prazo? Coorte e calendário; ação avaliar causas.
-- Central: por que a empresa não vê o RIC/retorno? Linha do tempo e obrigação; ação conforme orientação aprovada.
+- Central: o retorno de inclusão/efetivação foi transmitido à empresa? O RIC está disponível, atualizado e suficiente para consulta interna? Linha do tempo, obrigação, status de transmissão e consulta; ação conforme orientação aprovada.
 - Operações: quais pendências vencidas exigem atuação? Fila e idade; ação priorizar.
 - Tecnologia: qual etapa tem falha ou degradação? Telemetria e percentis; ação investigar.
 - Risco: existem divergências ou duplicidades? Reconciliação; ação investigar e escalar.
