@@ -39,3 +39,6 @@ Antes de desenhar ou alterar visuais, determine edição/assinatura, região, pe
 - Limites: https://docs.aws.amazon.com/quick/latest/userguide/analysis-item-limits.html
 
 Não fixe quotas sem validação da documentação e da conta QAS. O resultado esperado é um painel nativo, interativo, eficiente e sustentado por evidências, não uma reprodução estática do PPT.
+
+## Regra de publicação única
+Um dashboard canônico publicado por ambiente. Produtos são dimensões/controles; organize abas por perguntas, não crie dashboards por produto/público. Confirme versão publicada, não apenas versão criada. Reaproveite a análise, IDs, datasets e filtros. Use versões reversíveis ou análise de teste sem criar dashboards consumidores adicionais. Teste contagem de publicações e navegação. Consulte a skill docs-lifecycle.
