@@ -65,5 +65,17 @@
     "checkpoint_ref": null,
     "open_gaps_ref": null,
     "change_log_ref": null
+  },
+  "automation": {
+    "cli_entrypoint": null,
+    "version": null,
+    "command_catalog_ref": null,
+    "config_schema_ref": null,
+    "install_command": null,
+    "doctor_command": null,
+    "output_contract_ref": null,
+    "cache_policy_ref": null,
+    "authorization_policy_ref": null,
+    "test_evidence_ref": null
   }
 }
