@@ -19,3 +19,6 @@ A pasta anexada é uma proposta de capacidades, não um pacote para copiar indis
 ## Continuidade
 Agentes futuros começam pelas instruções canônicas do Brain e entrypoint do projeto, consultam manifest e checkpoint e executam apenas ações necessárias. Documente como adicionar/alterar/remover skill, atualizar dependência, validar compatibilidade e recuperar versão. Não replique manualmente catálogos gerados. Mantenha documentação derivada em CI com fonte canônica única.
 Referência oficial: https://docs.devin.ai/pt-BR/onboard-devin/repo-setup (confirme mecanismo vigente e disponível).
+
+## CLI canônico
+Integre também a CLI e configurações necessárias conforme cli-engineering; faça descoberta de comandos existentes, mapeamento de reuso, instalação idempotente e teste real de execução, não copie wrappers redundantes. Registre paths, versões e mecanismo de chamada por agentes.
