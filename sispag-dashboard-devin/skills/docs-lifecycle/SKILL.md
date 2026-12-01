@@ -24,3 +24,6 @@ Use manifestos declarativos versionados, com schema/validação e placeholders d
 G9 — Integração Brain: mapa de reuso, instalação/configuração, prova de carregamento/uso, idempotência e não regressão.
 G10 — Dashboard único: URL/ID canônico por ambiente, nenhum dashboard por produto criado, filtros/abas consistentes, publicação e versão verificadas.
 G11 — Docs e lifecycle: documentação reproduzível, manifest válido, comandos executados onde autorizado, tempos/schedules comprovados ou N/D, runbook e rollback testados/limitados explicitamente, links/build e segurança do portal. Agente novo consegue localizar fonte, adicionar métrica/produto sem duplicar dashboard, validar e preparar publicação.
+
+## CLI como contrato de operação
+Documente a CLI canônica conforme cli-engineering: instalação, versão, comandos reais, argumentos, configuração, códigos de saída, exemplos sintéticos, limites, autenticação, diagnóstico, workflows e rollback. Gere referência a partir de help/schema quando possível e valide links/comandos em CI. Use CLI em procedimentos recorrentes em vez de scripts por sessão. Acrescente G12 à homologação.
