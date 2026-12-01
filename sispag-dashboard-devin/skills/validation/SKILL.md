@@ -18,3 +18,8 @@ G8 — Entrega: assets versionados internamente, link/status QAS confirmado, doc
 
 ## Revisão adversarial
 Para cada KPI procure contraexemplo que produza número errado porém plausível. Para cada visual pergunte: o leitor sabe o que representa, a unidade, data, denominador, ação e limitação? Pode confundir zero com ausência? O filtro altera universos incompatíveis? Dois públicos interpretam diferente? Simule com dados sintéticos isolados e reconcilie contra consultas independentes. Corrija, execute novamente e registre somente resultados reais. Não declare 100% de cobertura por existir uma lista de requisitos.
+
+## Gates adicionais obrigatórios
+G9: integração do Brain com prova de descoberta, configuração, carregamento, uso real, idempotência e não regressão (skill brain-integration).
+G10: um único dashboard canônico por ambiente, todos os produtos via dimensão/filtro, abas, versão publicada e navegação verificadas (skill docs-lifecycle).
+G11: documentação completa como código, manifesto/configuração validada, execução e tempos observados ou N/D, runbooks, onboarding de agente e segurança/links/build do portal quando permitido (skill docs-lifecycle). Não homologar se algum gate material estiver bloqueado.
