@@ -54,3 +54,11 @@ page_id,title,canonical_source,owner,related_metric_ids,related_asset_refs,class
 
 ## Handoff obrigatório
 Manifesto e entrypoint canônicos, versão do dashboard publicado, evidências G0–G11, mapa de skills canônicas, comandos validados, dependências, pendências e próxima ação. Nunca copiar segredos ou conteúdo interno para a origem pública.
+
+## automation/commands.csv
+capability_id,canonical_command,version,input_schema_ref,output_schema_ref,read_write,auth_scope,environment,idempotency,timeout,retry_policy,cache_policy,owner,test_ref,last_verified,status
+
+## automation/executions.csv
+operation_id,command_ref,environment,started_at,duration,status,correlation_ref,scan_bytes,cost_estimate,evidence_ref,checkpoint_ref
+
+Handoff: inclua CLI instalada, versão, help/doctor, inventário de comandos e G12. Outputs detalhados somente sob demanda em armazenamento autorizado.
