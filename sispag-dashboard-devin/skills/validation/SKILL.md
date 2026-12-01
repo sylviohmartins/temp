@@ -23,3 +23,5 @@ Para cada KPI procure contraexemplo que produza número errado porém plausível
 G9: integração do Brain com prova de descoberta, configuração, carregamento, uso real, idempotência e não regressão (skill brain-integration).
 G10: um único dashboard canônico por ambiente, todos os produtos via dimensão/filtro, abas, versão publicada e navegação verificadas (skill docs-lifecycle).
 G11: documentação completa como código, manifesto/configuração validada, execução e tempos observados ou N/D, runbooks, onboarding de agente e segurança/links/build do portal quando permitido (skill docs-lifecycle). Não homologar se algum gate material estiver bloqueado.
+
+G12 — CLI canônico: reuso/inventário, instalação e execução comprovadas, comandos recorrentes QAS testados quando autorizados, segurança/credenciais, dry-run, idempotência, saída compacta, documentação, cache/freshness, falhas, rollback e continuidade. Verifique que agentes usam o comando existente em vez de regenerar scripts. Gate conforme cli-engineering; não aceite stubs como entrega.
