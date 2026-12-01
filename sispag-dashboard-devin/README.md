@@ -18,6 +18,12 @@ Entregue ao Devin a URL desta pasta e peça que leia PROMPT.md e todas as skills
 ## Separação semântica
 Trate retorno de inclusão e retorno de efetivação como fluxos externos distintos e RIC como artefato de consulta interna, sujeitos à confirmação de contratos autorizados. Separe transmissão, confirmação de recepção, disponibilização e consulta; nunca some esses estados como um único indicador de entrega.
 
+## Integração e lifecycle (obrigatório)
+- `skills/brain-integration/SKILL.md`: analisar, adaptar, instalar e comprovar uso das capacidades no Sylvins Brain autorizado; não copiar cegamente.
+- `skills/docs-lifecycle/SKILL.md`: dashboard único, Docs-as-Code, execução, manutenção, CI e continuidade.
+- `templates/PROJECT-MANIFEST.example.json`: manifesto ilustrativo a adaptar ao schema existente, nunca executar sem configurar e validar.
+- Gates G9–G11 complementam G0–G8. Um único dashboard canônico por ambiente, produtos via filtros/dimensões.
+
 ## Segurança
 Este repositório é público. Não publique PPT, dados ou metadados internos, schemas reais, exemplos de clientes, credenciais, URLs privadas, ARN, IDs de conta, resultados de consultas, screenshots ou exportações do QAS aqui. Registre descobertas apenas no repositório/workspace corporativo aprovado, com controle de acesso. A execução em QAS requer autorização e limites de custo. Não use produção.
 
