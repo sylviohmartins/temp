@@ -42,3 +42,15 @@ discovery/, metrics/, design/, sql/, datasets/, dashboard/, validation/, decisio
 - Operações: quais pendências vencidas exigem atuação? Fila e idade; ação priorizar.
 - Tecnologia: qual etapa tem falha ou degradação? Telemetria e percentis; ação investigar.
 - Risco: existem divergências ou duplicidades? Reconciliação; ação investigar e escalar.
+
+## brain/integration.csv
+proposed_capability,canonical_skill_ref,decision,reason,registry_ref,dependencies,configured_version,load_evidence,exercise_evidence,regression_evidence,idempotency_evidence,status
+
+## operation/execution.csv
+job_id,purpose,trigger,schedule,timezone,window,dependencies,timeout,retry_policy,concurrency,cost_limit,observed_duration,refresh_mode,freshness,owner,evidence_ref,last_verified
+
+## docs/catalog.csv
+page_id,title,canonical_source,owner,related_metric_ids,related_asset_refs,classification,version,last_verified,build_status
+
+## Handoff obrigatório
+Manifesto e entrypoint canônicos, versão do dashboard publicado, evidências G0–G11, mapa de skills canônicas, comandos validados, dependências, pendências e próxima ação. Nunca copiar segredos ou conteúdo interno para a origem pública.
