@@ -15,6 +15,9 @@ Entregue ao Devin a URL desta pasta e peça que leia PROMPT.md e todas as skills
 - skills/validation/SKILL.md — verificação, auditoria adversarial e entrega.
 - templates/REGISTROS.md — modelos de documentação persistente e evidências.
 
+## Separação semântica
+Trate retorno de inclusão e retorno de efetivação como fluxos externos distintos e RIC como artefato de consulta interna, sujeitos à confirmação de contratos autorizados. Separe transmissão, confirmação de recepção, disponibilização e consulta; nunca some esses estados como um único indicador de entrega.
+
 ## Segurança
 Este repositório é público. Não publique PPT, dados ou metadados internos, schemas reais, exemplos de clientes, credenciais, URLs privadas, ARN, IDs de conta, resultados de consultas, screenshots ou exportações do QAS aqui. Registre descobertas apenas no repositório/workspace corporativo aprovado, com controle de acesso. A execução em QAS requer autorização e limites de custo. Não use produção.
 
