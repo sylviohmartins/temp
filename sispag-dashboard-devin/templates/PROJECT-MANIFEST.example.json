@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "status": "template_not_configured",
+  "instructions": "Adapt to existing authorized configuration schema; null means unknown, never a default. Do not execute as-is. Store actual values only internally.",
+  "project": {
+    "entrypoint": null,
+    "brain_registry_ref": null,
+    "canonical_docs_ref": null,
+    "owner_ref": null
+  },
+  "dashboard": {
+    "one_published_per_environment": true,
+    "per_product_dashboard": false,
+    "canonical_asset_ref": null,
+    "canonical_analysis_ref": null,
+    "published_version": null,
+    "environment": "QAS",
+    "product_dimension_ref": null,
+    "definition_ref": null,
+    "theme_ref": null
+  },
+  "data": {
+    "source_catalog_ref": null,
+    "metrics_catalog_ref": null,
+    "datasets_ref": null,
+    "sql_ref": null,
+    "refresh_mode": null,
+    "source_freshness_slo": null
+  },
+  "execution": {
+    "scheduler_ref": null,
+    "schedule_expression": null,
+    "timezone": null,
+    "dependency_order": [],
+    "timeout_seconds": null,
+    "max_attempts": null,
+    "backoff_policy": null,
+    "concurrency_policy": null,
+    "cost_limit_ref": null,
+    "observed_duration_ref": null,
+    "refresh_window_ref": null,
+    "commands": {
+      "bootstrap": null,
+      "validate": null,
+      "plan": null,
+      "apply": null,
+      "publish": null,
+      "rollback": null
+    }
+  },
+  "governance": {
+    "classification_ref": null,
+    "authorization_ref": null,
+    "secrets_refs": [],
+    "approvals_ref": null,
+    "rollback_ref": null,
+    "documentation_access_ref": null
+  },
+  "validation": {
+    "test_results_ref": null,
+    "gates_ref": null,
+    "last_verified_at": null
+  },
+  "handoff": {
+    "checkpoint_ref": null,
+    "open_gaps_ref": null,
+    "change_log_ref": null
+  }
+}
