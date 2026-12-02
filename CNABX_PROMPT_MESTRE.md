@@ -1,6 +1,6 @@
 # PROMPT MESTRE — CNABX by SylvIN
 
-> Projeto de apoio: TEMP. Versão: 1.3. Data: 02/12/2026.
+> Projeto de apoio: TEMP. Versão: 1.4. Data: 02/12/2026.
 > Este documento é um prompt executável para o agente responsável pela evolução do dashboard existente e de seus recursos. Não é uma autorização para alterar produção, ampliar permissões ou compartilhar dados corporativos.
 
 ## 1. Missão e contexto
@@ -13,14 +13,14 @@ O escopo envolve identidade visual, nomenclatura técnica, dois temas reutilizá
 
 ## 2. Identidade e assinatura
 
-- Nome visual e nome de exibição do dashboard: `CNABX by SylvIN` (capitalização exata).
+- Nome visual do produto: `CNABX` (capitalização exata). Nome técnico e nome de exibição no catálogo de recursos do dashboard: `cnabx_dashboard`. A composição visual `CNABX` + `by SylvIN` identifica a autoria, não constitui prefixo técnico.
 - Marca principal: `CNABX`. Assinatura secundária: `by SylvIN`.
 - Destaque `X` e `IN` em laranja, enquanto `CNAB`, `by` e `Sylv` usam a cor principal do texto. A assinatura deve ser menor que a marca, sem competir com os indicadores operacionais.
-- **CNABX by SylvIN substitui integralmente a antiga marca Retorno CNAB**. Não use as duas marcas em paralelo nem preserve Retorno CNAB como título do produto. Preserve o significado funcional da aba Retornos e das métricas de retorno CNAB.
-- Título de cada folha: `CNABX by SylvIN | Visão geral`, `CNABX by SylvIN | Arquivos`, e assim por diante, conforme as abas reais. Não acrescente slogans, subtítulos de marketing, Operational Intelligence, barras verticais decorativas ou assinatura redundante no rodapé.
+- **CNABX substitui integralmente a antiga marca Retorno CNAB**. Não use as duas marcas em paralelo nem preserve Retorno CNAB como título do produto. Preserve o significado funcional da aba Retornos e das métricas de retorno CNAB.
+- Título de cada folha: `CNABX | Visão geral`, `CNABX | Arquivos`, e assim por diante, conforme as abas reais. Posicione `by SylvIN` uma única vez em local estratégico: preferencialmente no extremo direito do cabeçalho/banner da folha Visão geral, com fonte menor, alinhamento consistente e fundo uniforme. Se houver cabeçalho global compartilhado nativo, utilize-o como local único em vez de repetir a assinatura nas folhas. Não acrescente slogans, subtítulos de marketing, Operational Intelligence, barras verticais decorativas ou assinatura redundante no rodapé.
 - No Dark, `CNAB`, `by` e `Sylv` em branco `#FFFFFF`; no Light, em azul profundo `#000B40`. Em ambos, `X` e `IN` em exatamente `#FF6200`. Use peso tipográfico maior na marca e preserve a proporção discreta da assinatura.
-- Em títulos nativos que não suportem formatação por trecho, use o nome completo em texto simples e aplique o destaque em um componente de texto formatado dentro da folha, se suportado. Não dependa de HTML/CSS injetado, extensões, SVG externo ou manipulação do DOM para simular suporte nativo.
-- A assinatura autoral deve ficar na identidade visual, no README e na documentação, se autorizada; não nos IDs técnicos, nomes de infraestrutura, tags de propriedade pessoal ou permissões. Caso políticas internas restrinjam assinatura pessoal ou marca, mantenha `CNABX` e reporte a restrição antes de publicar.
+- Em títulos nativos que não suportem formatação por trecho, use `CNABX | <nome da aba>` em texto simples e aplique o destaque em um componente de texto formatado dentro da folha, se suportado. Não dependa de HTML/CSS injetado, extensões, SVG externo ou manipulação do DOM para simular suporte nativo.
+- A assinatura autoral deve ficar restrita ao ponto estratégico do dashboard e, se autorizado, a um único crédito de autoria na documentação principal. Não repita a assinatura em cada aba, card, título, filtro, recurso, README secundário, rodapé ou tag de propriedade pessoal. Caso políticas internas restrinjam assinatura pessoal ou marca, mantenha `CNABX` e reporte a restrição antes de publicar.
 - Consulte o design system e os ativos de marca corporativos autorizados, se disponíveis; não baixe ou publique logos de origem não aprovada. Os hexadecimais deste documento são uma proposta visual inspirada na identidade Itaú, não uma declaração de cores oficiais atuais do Voxel ou da marca.
 
 ## 3. Convenção de nomenclatura e inventário
@@ -29,7 +29,8 @@ Adote o namespace técnico `cnabx_` em letras minúsculas. Utilize `cnabx-` quan
 
 | Tipo | Exemplo de nome/ID desejado |
 |---|---|
-| Dashboard (nome visível) | CNABX by SylvIN |
+| Dashboard (nome no catálogo de recursos) | `cnabx_dashboard` |
+| Dashboard (marca visual) | CNABX |
 | Dashboard (ID, se for novo) | `cnabx_dashboard` |
 | Analysis | `cnabx_analysis_cnab` |
 | Tema dark | `cnabx_dark` |
@@ -63,7 +64,7 @@ Dark é a proposta preferencial: **fundo único preto neutro #0D0D0D em toda a f
 | Marca: CNAB, by, Sylv | `#FFFFFF` | `#000B40` |
 | Marca: X e IN | `#FF6200` | `#FF6200` |
 | Laranja de marca / borda decorativa de volume | `#FF6200` | `#FF6200` |
-| Número de volume principal | `#FF6200` | `#000B40` |
+| Número de volume principal (grande e bold) | `#FF6200` | `#FF6200` |
 | Azul funcional / borda e número de consolidado | `#60A5FA` | `#000B40` |
 | Informação / em processamento | `#60A5FA` | `#000B40` |
 | Sucesso | `#4ADE80` | `#166534` |
@@ -71,7 +72,7 @@ Dark é a proposta preferencial: **fundo único preto neutro #0D0D0D em toda a f
 | Erro | `#F87171` | `#B91C1C` |
 | Neutro / sem dados | `#B3B3B3` | `#525252` |
 
-Os tons de marca são propostas inspiradas nas referências públicas listadas ao final; confirme os tokens corporativos autorizados. O mesmo laranja deve ser mantido nos dois modos, inclusive nas bordas decorativas de volume. Em Light, use número e rótulo azul profundo no KPI de volume; o laranja sobre branco não satisfaz contraste de texto comum nem deve ser usado como único contorno funcional quando ficar abaixo de 3:1. Quando o contorno for funcional, utilize azul profundo ou neutro acessível e reserve laranja para a marca ou detalhes decorativos. Em Dark, não use #000B40 diretamente como texto ou contorno funcional sobre preto: adote #60A5FA como variante acessível. Não confunda destaque de volume com alerta, nem agregado concluído com sucesso. Não invente SLAs para idade da carga, atraso do Data Mesh, pendências ou erros. Use rótulos e valores além das cores. Para foco/seleção, priorize contorno, sublinhado, peso e cor de texto acessíveis, sem alterar o fundo configurável.
+Os tons de marca são propostas inspiradas nas referências públicas listadas ao final; confirme os tokens corporativos autorizados. O mesmo laranja deve ser mantido nos dois modos, inclusive nas bordas decorativas de volume. Em ambos os temas, a borda e o número de cada KPI principal devem ter exatamente a mesma cor do respectivo token. Para volume, use #FF6200 na borda e no número, inclusive em Light. Sobre branco esse laranja atinge 3,000397:1, suficiente para texto grande e contorno funcional, mas sem margem relevante: use números grandes (pelo menos 24 px regulares ou 18,67 px em negrito, preferencialmente 28–36 px em peso 700), cor sólida, opacidade integral e fundo branco puro. Rótulos pequenos permanecem azul profundo ou neutro acessível em Light. Se a plataforma não permitir tamanho/peso ou contraste suficiente, registre a exceção e priorize acessibilidade com borda e número em azul profundo, sem afirmar equivalência visual. Em Dark, não use #000B40 diretamente como texto ou contorno funcional sobre preto: adote #60A5FA como variante acessível. Não confunda destaque de volume com alerta, nem agregado concluído com sucesso. Não invente SLAs para idade da carga, atraso do Data Mesh, pendências ou erros. Use rótulos e valores além das cores. Para foco/seleção, priorize contorno, sublinhado, peso e cor de texto acessíveis, sem alterar o fundo configurável.
 
 ### Validação preliminar de contraste
 
@@ -89,7 +90,7 @@ Razões WCAG calculadas pela fórmula de luminância relativa sRGB (aproximadas)
 | Dark: erro | 7.026:1 |
 | Light: azul profundo | 18.718:1 |
 | Light: texto secundário | 7.814:1 |
-| Light: laranja de marca (decorativo) | 3.000:1 |
+| Light: laranja de marca (texto grande e contorno) | 3.000397:1 |
 | Light: sucesso | 7.130:1 |
 | Light: atenção | 7.090:1 |
 | Light: erro | 6.470:1 |
@@ -100,11 +101,11 @@ Exija WCAG AA: 4,5:1 para texto comum, 3:1 para texto grande e componentes/eleme
 
 ### Hierarquia e aplicação ao dashboard
 
-1. Cabeçalho: exiba `CNABX by SylvIN | <nome da aba>` como título principal, com X e IN no mesmo laranja em ambos os temas. Se houver título nativo redundante inevitável, minimize a duplicação. Não replique cabeçalho customizado fora das capacidades nativas.
+1. Cabeçalho: exiba `CNABX | <nome da aba>` como título principal, com X no mesmo laranja em ambos os temas. Exiba `by SylvIN` uma única vez, preferencialmente no lado direito do cabeçalho da Visão geral ou em cabeçalho global compartilhado, com IN laranja e assinatura menor; mantenha o fundo idêntico ao restante da folha. Se a plataforma não suportar alinhamento, escolha um único ponto alternativo discreto e documente. Não replique cabeçalho customizado fora das capacidades nativas.
 2. Navegação: abas existentes, com seleção destacada e legível.
 3. Controles: preserve período, origem, produto, filtros de cliente e demais filtros reais, seus valores padrão e escopo; mantenha consistência visual.
 4. Seções: títulos como `1. Processamento dos arquivos` e `2. Processamento dos lotes`, com tipografia semibold/bold, cor principal e alinhamento à esquerda. Sem barras laterais, molduras ornamentais ou banners de marca redundantes. Use o próprio fundo da folha.
-5. KPIs: preserve grupos, valores, regras, formato pt-BR e relações originais. Todos os cards usam exatamente o fundo da folha (#0D0D0D Dark, #FFFFFF Light). Números principais em negrito (peso 700 ou maior suportado), maiores que os secundários. Volume de entrada (Arquivos recebidos, Lotes registrados): borda laranja #FF6200, número laranja no Dark e azul profundo no Light. Consolidado: borda e número azul funcional #60A5FA no Dark, azul profundo #000B40 no Light. Em processamento: azul funcional; pendências: âmbar; erros: vermelho; sucesso explícito: verde, apenas quando a regra real justificar. Rótulos neutros e legíveis. Cards secundários: borda neutra, número em peso 600–700, cor semântica apenas quando pertinente. Não use preenchimentos coloridos, nem fundo grafite, nem interprete agregado concluído como sucesso. Se o contorno laranja no Light precisar ser funcional, use azul ou neutro acessível. Não converta números em imagens ou texto estático. Se a plataforma não permitir bordas e textos independentes, mantenha o fundo uniforme e documente a aproximação nativa.
+5. KPIs: preserve grupos, valores, regras, formato pt-BR e relações originais. Todos os cards usam exatamente o fundo da folha (#0D0D0D Dark, #FFFFFF Light). Números principais em negrito (peso 700 ou maior suportado), maiores que os secundários. Volume de entrada (Arquivos recebidos, Lotes registrados): borda laranja #FF6200, número laranja #FF6200 em ambos os modos, em tamanho grande e negrito conforme o critério de contraste; borda e número sempre da mesma cor. Consolidado: borda e número azul funcional #60A5FA no Dark, azul profundo #000B40 no Light. Em processamento: azul funcional; pendências: âmbar; erros: vermelho; sucesso explícito: verde, apenas quando a regra real justificar. Rótulos neutros e legíveis. Cards secundários: borda neutra, número em peso 600–700, cor semântica apenas quando pertinente. Não use preenchimentos coloridos, nem fundo grafite, nem interprete agregado concluído como sucesso. Se o tamanho, peso ou contraste real não permitir o laranja no Light, aplique a exceção acessível em azul profundo tanto na borda quanto no número e documente o motivo. Não converta números em imagens ou texto estático. Se a plataforma não permitir bordas e textos independentes, mantenha o fundo uniforme e documente a aproximação nativa.
 6. Tabelas e gráficos: mantenha o fundo uniforme da folha inclusive nos cabeçalhos e áreas de plotagem configuráveis; diferencie cabeçalhos e seleção por texto, peso, borda ou sublinhado. Use azul e laranja nas marcas de dados quando legíveis; no Dark use azul funcional claro em vez de azul profundo. Não use laranja como única marca gráfica funcional sobre branco se o contraste não atingir 3:1. Preserve legibilidade, legendas, tooltips e agregações. Não use preenchimentos de fundo institucionais ou semânticos.
 7. Espaçamento: escala sugerida 4/8/12/16/24 px e fontes nativas disponíveis. Use bordas suaves e densidade adequada a uma tela operacional. Esses valores são diretrizes, não campos garantidos do QuickSight.
 
@@ -134,7 +135,7 @@ Paleta categórica sugerida, em ordem estável, sem atribuir significado operaci
 - Dark: `#60A5FA`, `#FF6200`, `#4ADE80`, `#A78BFA`, `#22D3EE`, `#FBBF24`, `#F87171`, `#B3B3B3`.
 - Light: `#000B40`, `#FF6200`, `#166534`, `#6D28D9`, `#0E7490`, `#92400E`, `#B91C1C`, `#525252`.
 
-As cores de campos específicos podem exigir formatação condicional. Inspecione overrides existentes: cores fixas por visual podem não acompanhar alterações de tema. Separe os tokens fixos de marca (X/IN e borda decorativa de volume = #FF6200) dos tokens funcionais por modo. Defina PrimaryBackground e SecondaryBackground com o mesmo valor em cada tema. A API pode usar Accent e cores semânticas em controles nativos preenchidos; verifique o comportamento real, evite preenchimentos diferenciados onde houver controle e documente qualquer exceção inevitável. Investigue as propriedades de borda, texto, fundo e peso dos números de cada visual; não prometa que UIColorPalette isoladamente fará esse mapeamento. Valide títulos por trecho e troca de tema; não presuma que cores fixas alternem automaticamente. Não trate tokens como CSS arbitrário. Priorize fundo uniforme, legibilidade e manutenção; não injete CSS nem altere métricas para contornar limitações.
+As cores de campos específicos podem exigir formatação condicional. Inspecione overrides existentes: cores fixas por visual podem não acompanhar alterações de tema. Separe os tokens fixos de marca (X/IN, borda e número grande de volume = #FF6200) dos tokens funcionais por modo. Defina PrimaryBackground e SecondaryBackground com o mesmo valor em cada tema. A API pode usar Accent e cores semânticas em controles nativos preenchidos; verifique o comportamento real, evite preenchimentos diferenciados onde houver controle e documente qualquer exceção inevitável. Investigue as propriedades de borda, texto, fundo e peso dos números de cada visual; não prometa que UIColorPalette isoladamente fará esse mapeamento. Valide títulos por trecho e troca de tema; não presuma que cores fixas alternem automaticamente. Não trate tokens como CSS arbitrário. Priorize fundo uniforme, legibilidade e manutenção; não injete CSS nem altere métricas para contornar limitações.
 
 ## 6. Alternância entre modos
 
@@ -167,8 +168,8 @@ Registre, na estrutura de documentação existente, identidade, tokens, convenç
 
 Execute em ciclo fechado: inventariar → definir plano e impacto → validar permissões → preparar alterações → testar em ambiente aprovado → comparar → corrigir → revalidar → documentar. Preserve backup/versionamento da definição e estratégia de rollback. Antes de modificar recurso compartilhado, confirme impacto e dependências. Não faça alterações destrutivas nem aplique tema global em produção sem aprovação.
 
-- [ ] Marca escrita exatamente `CNABX by SylvIN` e substituição do título legado Retorno CNAB, sem eliminar a função Retornos; títulos por aba; X/IN no mesmo #FF6200 em Dark e Light, branco/azul profundo nos demais trechos, onde suportado e permitido. Sem slogans ou assinatura redundante.
-- [ ] Títulos de seção simples, sem barras laterais decorativas; KPIs principais em negrito e com bordas destacadas preservadas quando funcionalmente adequadas. Sem duplicação de marca. Todos os fundos configuráveis são idênticos dentro de cada modo (#0D0D0D Dark, #FFFFFF Light), incluindo cards principais/secundários, filtros, cabeçalhos, tabelas e gráficos. Não há preenchimentos coloridos nem grafite. Azul e laranja aparecem em bordas e textos acessíveis e nas marcas de dados, sem confundir branding com estado operacional. Valide visualmente os fundos, bordas, números, títulos e exceções nativas documentadas.
+- [ ] Marca `CNABX` substitui o título legado Retorno CNAB sem eliminar a função Retornos; títulos por aba `CNABX | <nome da aba>`; exatamente um crédito `by SylvIN` no cabeçalho estratégico da Visão geral ou cabeçalho global compartilhado, sem repetição por aba. X/IN no mesmo #FF6200 em Dark e Light, branco/azul profundo nos demais trechos, onde suportado e permitido. Nome de recurso `cnabx_dashboard`, sem assinatura pessoal nos identificadores. Sem slogans ou assinatura redundante.
+- [ ] Títulos de seção simples, sem barras laterais decorativas; KPIs principais em negrito e com bordas destacadas preservadas quando funcionalmente adequadas. Sem duplicação de marca. Todos os fundos configuráveis são idênticos dentro de cada modo (#0D0D0D Dark, #FFFFFF Light), incluindo cards principais/secundários, filtros, cabeçalhos, tabelas e gráficos. Não há preenchimentos coloridos nem grafite. Azul e laranja aparecem em bordas e textos acessíveis e nas marcas de dados, sem confundir branding com estado operacional. A borda e o número de cada KPI principal têm a mesma cor; volumes principais em #FF6200 nos dois modos, com fonte grande e bold. Exceções de contraste ou limitações nativas são documentadas e mantêm a correspondência de cor sempre que possível. Valide visualmente os fundos, bordas, números, títulos e exceções nativas documentadas.
 - [ ] Um único dashboard funcional; mesmas abas, filtros, produtos, métricas, permissões e regras de negócio; sem duplicação de datasets por tema.
 - [ ] Inventário completo dentro do escopo de acesso, convenção de prefixos/tags, legados e exceções rastreáveis.
 - [ ] Dois temas reutilizáveis e versionados, validados na API real, com paletas coerentes.
