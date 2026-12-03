@@ -1,6 +1,6 @@
 # PROMPT MESTRE — CNABX | Catálogo universal, aba Informações, Data Mesh e documentação
 
-**Versão:** 2.1 · **Natureza:** prompt independente e executável · **Idioma:** português do Brasil.
+**Versão:** 2.2 · **Natureza:** prompt independente e executável · **Idioma:** português do Brasil.
 
 > Execute este prompt no contexto do projeto existente. Ele complementa, mas não substitui nem depende da execução prévia do prompt de identidade visual CNABX. Não é uma autorização para modificar produção, ampliar permissões ou expor dados corporativos. As ilustrações e os exemplos de estrutura neste documento não representam regras de negócio reais.
 
@@ -17,7 +17,7 @@ Entregue um único dashboard preservado, com identificadores numéricos discreto
 - Descubra a estrutura real do repositório, as skills/configurações autorizadas, o CLI, as convenções de código, a análise editável, o dashboard publicado e suas dependências; não suponha conta, região, nomes, IDs, caminhos, produtos, quantidade de indicadores ou arquitetura.
 - Preserve abas, layout funcional, filtros, parâmetros, ações, permissões, RLS/CLS, granularidade, consultas, datasets, valores, atualização, desempenho e identidade visual existente. Não crie um dashboard por produto ou por tema.
 - Respeite a marca CNABX, prefixo `cnabx_` (ou `cnabx-` onde necessário), e assinatura `by SylvIN` somente no ponto estratégico autorizado já definido. Não repita a assinatura na aba Informações ou em cada card.
-- Integre-se ao design system efetivamente vigente. Como referência de compatibilidade com o prompt de identidade v1.4: fundos uniformes #0D0D0D (Dark) e #FFFFFF (Light), laranja #FF6200 e azuis funcionais por tema; borda e número principal do KPI com a mesma cor, números principais em negrito. Não redesenhe os temas nem acrescente preenchimentos decorativos, gradientes ou barras laterais. Se o tema já tiver evoluído, preserve a configuração mais recente autorizada.
+- Integre-se ao design system efetivamente vigente e aplique a evolução cromática adaptativa da seção 8F, que é a consolidação mais recente das preferências visuais deste prompt. Preserve fundos uniformes #0D0D0D (Dark) e #FFFFFF (Light), hierarquia, borda e número principal do KPI com a mesma cor e números principais em negrito. Não acrescente preenchimentos decorativos, gradientes, sombras ou barras laterais. Preserve associações semânticas existentes que sejam coerentes e acessíveis; não substitua indiscriminadamente as cores por azul e laranja. A seção 8F orienta ajustes pontuais, não uma reconstrução indiscriminada do tema. Quando houver conflito de tokens propostos anteriormente, use a seção 8F e os padrões corporativos autorizados, documentando a decisão.
 - Não dependa de HTML/CSS injetado, DOM manipulado, extensões, sites públicos para servir diagramas ou serviços externos não autorizados. Não exponha dados de clientes, credenciais, ARNs sensíveis, SQL proprietário, logs ou screenshots reais em repositórios públicos.
 - Priorize leitura e exportação de definições antes de qualquer alteração. Limite consultas a escopos, períodos e custos aprovados, sem DDL/DML nem alteração de fontes de produção. Não publique em produção sem aprovação específica. Preserve baseline e rollback.
 
@@ -400,6 +400,69 @@ Estenda a fonte canônica e o CLI com elegibilidade por KPI, fonte e semântica 
 
 Casos mínimos: 1.000→2.000 = +1.000/+100%; 1.000→800 = −200/−20%; 1.000→1.000 = 0/0%; 0→5 = +5/N/D%; 0→0 = 0/N/D%; anterior ausente e atual ausente = N/D; 92%→95% = +3 p.p.; 5 min→3 min = −2 min; base negativa = delta absoluto com relativo N/D sob política padrão. Teste também troca de filtros (ambos snapshots recalculados), intervalo relativo resolvido em limites idênticos, cliente/produto/RLS, distinct count, denominadores, reprocessamento, delete, backfill, dados atrasados, tentativas falhas e múltiplas, refresh incremental, snapshot indisponível, datasets assíncronos, mudança de regra, cache e carga concorrente. Use valores sintéticos para testes; não declare resultados reais sem medição. Valide acessibilidade, legibilidade e regressões de desempenho em Dark/Light. Documente quais KPIs têm comparação suportada, parcial, não aplicável ou bloqueada e o motivo. Não declare 100% se não houve histórico comparável ou teste real.
 
+## 8F. Evolução adaptativa do design system — identidade Itaú e semântica existente
+
+### Missão e hierarquia das decisões
+
+Esta seção incorpora a proposta cromática derivada das referências visuais recentes (interface clara com azul vibrante e laranja, e interface escura com branco e laranja), sem depender de acesso aos anexos originais. Os valores abaixo são referências aproximadas extraídas da imagem ou derivações propostas, não tokens oficialmente certificados do design system corporativo. Não carregue as fotografias ou informações pessoais/corporativas nelas contidas no repositório público. Se os tokens oficiais autorizados estiverem disponíveis no ambiente, consulte-os e confronte-os com as preferências explícitas; registre divergências e a solução. Não suponha que o layout ilustrativo, cores, filtros, botões, IDs, contagens ou fórmulas dos mockups existam no dashboard real.
+
+O objetivo é **enriquecer, preservar e corrigir**, não recolorir por substituição global. A implementação deve ser agnóstica ao layout, ao número de componentes, à regra de negócio e à tecnologia interna encontrada. Ordem de decisão: segurança/políticas corporativas e integridade funcional → significado operacional comprovado → acessibilidade → consistência de marca → preferência estética. Não altere o cálculo, o estado ou o limiar de um indicador para fazê-lo corresponder a uma cor. Não remova alertas, regras de formatação condicional ou distinções existentes que sejam úteis. Preserve o que já funciona; corrija apenas o que tiver uma justificativa objetiva, com evidência antes/depois.
+
+### Descoberta e classificação de componentes
+
+Inventarie todas as folhas e estados, temas, propriedades nativas de visuais e controles, paletas categóricas, cores fixas por visual, regras de formatação condicional, títulos, texto, bordas, fundos, legendas, ícones, ações e elementos selecionados/hover/foco/desabilitados, tooltips, tabelas, gráficos, indicadores e comparações entre cargas. Inspecione a definição e o resultado renderizado, inclusive elementos ocultos e variações por produto. Descubra se a cor vem do tema, de configuração local, de regra condicional ou da interface nativa não personalizável. Não remova overrides sem compreender seu propósito.
+
+Classifique cada associação como (a) institucional/de marca, (b) funcional/interativa, (c) semântica de negócio, (d) categórica/quantitativa de dados ou (e) neutra/de apoio. Identifique e preserve as cores existentes coerentes, inclusive amarelos, vermelhos, verdes e quaisquer outras categorias relevantes. Distinga a cor de pendência/alerta de uma cor de grupo ou de volume. Não deduza que toda pendência é crítica, que todo concluído é sucesso, que um aumento é bom ou que uma redução é erro. Valide os significados e limiares existentes com as regras descobertas. Não invente novas classificações, thresholds, SLAs ou estados operacionais.
+
+### Paleta de referência e mapeamento adaptativo
+
+| Token / função | Dark | Light | Decisão |
+|---|---|---|---|
+| Fundo geral e todas as superfícies configuráveis | #0D0D0D | #FFFFFF | Uniforme, inclusive filtros, cards, banners, cabeçalhos, tabelas e plotagem; sem preenchimentos diferenciados |
+| Texto principal | #FFFFFF | #000B40 | Títulos, rótulos e leitura |
+| Laranja de referência | #FE6201 | #FE6201 | Mesmo tom nos dois temas; referência extraída da imagem. Se houver token corporativo autorizado ou laranja vigente compatível (ex.: #FF6200), escolha um único tom consistente e recalcule contraste |
+| Azul vivo de referência | #0130FE | #0130FE | Cor-base da família; não usar diretamente como texto/contorno funcional sobre preto |
+| Azul funcional | #6D8BFF | #0130FE | Filtros, bordas de foco/seleção e indicadores cuja função seja azul, sujeito à semântica existente |
+| Azul profundo | #000B40 | #000B40 | Texto forte no Light; não usar como texto/borda funcional no Dark |
+| Texto secundário / IDs / deltas | #949494 | #595959 | Cinza legível, menor peso visual |
+| Bordas neutras decorativas | #383838 | #D4D4D4 | Separação não essencial, não usar como único contorno funcional |
+| Bordas neutras funcionais | #737373 | #737373 | Quando delimitação do controle for necessária |
+| Sucesso (fallback proposto) | #4ADE80 | #166534 | Somente quando a semântica comprovada corresponder |
+| Atenção (fallback proposto) | #FBBF24 | #92400E | Somente quando a semântica comprovada corresponder |
+| Erro (fallback proposto) | #F87171 | #B91C1C | Somente quando a semântica comprovada corresponder |
+
+O azul-preto e off-white das referências são inspiração, não superfícies adicionais: não introduza fundo grafite/azulado em filtros ou cards, nem fundo cinza em Light, quando configuráveis. Os fundos devem permanecer idênticos dentro do tema, conforme preferência explícita. Cores das marcas de dados (linhas, barras, pontos) não são fundos de componentes. Estados nativos preenchidos inevitáveis devem ser registrados como exceções, não simulados com CSS/DOM. Não acrescente novos controles, botões de atualização ou navegação inexistentes só porque aparecem em um mockup.
+
+- **Navegação:** Dark com rótulos das abas em branco, sem texto azul; a ativa em negrito e sublinhado laranja, quando suportado. Light com rótulos em azul profundo e mesma lógica de seleção. Se precisar diferenciar inativas, use peso e tom neutro legível sem reduzir demais a ênfase. Não aplique barra vertical decorativa, preenchimento colorido ou slogan.
+- **Filtros e controles:** dê presença ao azul funcional nas bordas, ícones, indicadores de seleção e foco quando suportados e relevantes; mantenha o fundo uniforme, rótulos e valores legíveis em branco/azul profundo e IDs em cinza na linha do título. Preserve controles, escopos, estados semânticos, valores padrão e comportamento. Diferencie foco, seleção e erro sem depender somente de cor. Não force borda azul em um controle cujo estado requeira outra cor.
+- **KPIs:** para destaques institucionais sem semântica conflitante, prefira laranja para volumes principais e azul para consolidações ou processamento, se essa classificação fizer sentido no contexto. O valor principal deve manter a cor da borda destacada, em negrito, com fundo uniforme. Se um KPI já possui cor semântica coerente, preserve a associação e a regra condicional; adapte o tom apenas quando necessário ao contraste/consistência. Não converta erros vermelhos ou alertas amarelos em azuis apenas para uniformizar marca. Nos indicadores secundários, preserve bordas neutras e cores semânticas úteis. IDs [01] e deltas em cinza, não ao lado dos valores. A comparação entre cargas permanece secundária e não altera a cor semântica do indicador principal. Não imponha cor verde/vermelha pela direção do delta.
+- **Marca:** CNABX no título, X em laranja; crédito by SylvIN uma única vez em local estratégico autorizado, IN em laranja. Dark com CNAB/Sylv em branco, Light em azul profundo. Não repita crédito, slogan ou marca legada em paralelo.
+- **Tabelas, gráficos, diagramas, FAQ e tooltips:** use a mesma lógica de tokens. Preserve associação de categorias e estados, ordenação de legendas, formatações condicionais úteis e escala de gráficos. Azul/laranja são a primeira escolha para novas categorias neutras, mas não sobreponha significados comprovados. Quando necessário, derive tonalidades da mesma família (mais claras no Dark, mais escuras no Light); acrescente outras cores discrimináveis somente se a quantidade de séries, acessibilidade e semântica exigirem. Não use verde/amarelo/vermelho como categorias arbitrárias se já representam estados operacionais. Garanta equivalência semântica entre temas e rótulos/legendas/indicadores além de cor. Teste deficiência de visão cromática quando a ferramenta autorizada estiver disponível.
+
+### Contraste e validação real
+
+Aplique WCAG 2.2 AA conforme a natureza do elemento: 4,5:1 para texto comum; 3:1 para texto grande (>=24 px regular ou >=18,67 px em negrito) e elementos gráficos/contornos funcionais aplicáveis. Não arredonde para declarar aprovação. O contraste de pares sugeridos, calculado em sRGB sólido e opaco, é aproximadamente:
+
+| Par (primeira cor sobre segunda) | Razão | Uso |
+|---|---:|---|
+| #FFFFFF / #0D0D0D | 19,4355:1 | Texto Dark |
+| #FE6201 / #0D0D0D | 6,4430:1 | Laranja Dark |
+| #6D8BFF / #0D0D0D | 6,2817:1 | Azul funcional Dark |
+| #0130FE / #0D0D0D | 2,6425:1 | Não usar como texto ou contorno funcional Dark |
+| #000B40 / #FFFFFF | 18,7182:1 | Texto Light |
+| #0130FE / #FFFFFF | 7,3549:1 | Azul funcional Light |
+| #FE6201 / #FFFFFF | 3,0165:1 | Apenas texto grande e contorno funcional validado; margem pequena |
+| #949494 / #0D0D0D | 6,4070:1 | IDs, deltas e apoio Dark |
+| #595959 / #FFFFFF | 7,0047:1 | IDs, deltas e apoio Light |
+
+O laranja de marca no Light não é adequado a textos pequenos; mantenha rótulos em azul profundo/neutro e números principais grandes em negrito. Se não for possível cumprir tamanho/peso/contraste, utilize um token acessível correspondente na borda e no número, preservando a semântica e registrando a exceção. Não alegue que uma razão calculada para um par garante a acessibilidade de todo o visual. Recalcule para as cores e fundos efetivamente renderizados, incluindo opacidade, estados condicionais e interações; não use tokens aproximados como comprovação de componentes não inspecionados.
+
+### Método, entregáveis e regressão
+
+Execute: inventário e baseline visual/funcional → classificação de significado → decisão por componente (preservar, enriquecer, adaptar por contraste, corrigir ou manter por limitação nativa) → POC autorizada → implementação incremental → comparação e testes → correção → revalidação. Priorize o mecanismo nativo de temas, configurações e formatação condicional; consulte UIColorPalette, DataColorPalette, Sheet e propriedades dos visuais na versão efetiva. Se já existirem temas Dark/Light reutilizáveis, evolua-os sem duplicar dashboard, datasets ou infraestrutura. Preserve suporte à alternância conforme o ambiente real e o prompt de identidade; não altere tema global em produção sem aprovação. Uma cor fixa por visual pode não acompanhar a troca de tema: teste o comportamento e documente a melhor aproximação nativa.
+
+Entregue matriz por componente/estado com cor atual, significado, origem da configuração, cor proposta Dark/Light, contraste, decisão e motivo; tokens finais centralizados e versionados; evidências sanitizadas de antes/depois em ambas as modalidades; exceções da plataforma, diff, testes funcionais e de regressão, e rollback. Compare valores, regras condicionais, legendas, filtros, navegação e layout com baseline. Verifique se alertas e diferenças de negócio continuam perceptíveis em todas as folhas, inclusive sem distinguir cor, se IDs e deltas continuam discretos e se nenhum fundo configurável ficou diferente. Não imponha contagem de cores ou quantidade de componentes alterados como meta. Se a solução vigente já atende aos critérios, preserve-a e registre a evidência. Não declare 100% concluído sem inspeção e teste no ambiente autorizado.
+
 ## 9. Execução e validações obrigatórias
 
 1. Capture baseline de definições, layout, inventário, filtros e amostras autorizadas; confirme escopo, acesso e estratégia de rollback.
@@ -430,12 +493,17 @@ Casos mínimos: 1.000→2.000 = +1.000/+100%; 1.000→800 = −200/−20%; 1.000
 
 - [ ] Evolução entre cargas: KPIs elegíveis comparados com a versão válida imediatamente anterior, mesma janela absoluta e mesmos filtros, regra e segurança; histórico/retensão e horários comprovados. Delta absoluto, relativo e p.p. validados, zero/nulo/negativo tratados, sem comparação inventada. Teste carga falha, backfill, alteração de filtros, SPICE/direct query, versões assíncronas e regressões. Exiba informação secundária em cinza, sem alterar o valor principal, com fallback documentado para limites nativos e explicação na aba Informações. Relate KPIs suportados/parciais/bloqueados/não aplicáveis e motivos.
 
+- [ ] Evolução visual adaptativa: inventário cromático por folha/componente/estado, distinção marca/funcional/semântica/categoria, preservação das associações existentes coerentes (inclusive amarelo, vermelho e verde), enriquecimento com azul/laranja apenas quando apropriado, abas Dark brancas e filtros com acentos azuis acessíveis, fundos uniformes e IDs/deltas cinza. Contraste recalculado, significados e regras condicionais preservados, testes antes/depois Dark/Light, exceções nativas, tokens versionados e rollback documentados.
+
 ### Relatório final exigido
 
-Entregue uma síntese curta contendo: total de ocorrências inventariadas, numeradas e catalogadas por tipo e folha; cobertura dos campos e filtros; escopos verificados; cobertura de linhagem; resultados de latência por etapa com qualidade e limitações; matriz de elegibilidade e evidências de comparação de KPIs entre cargas, histórico, horários e casos de teste; quantidade de regras canônicas e cobertura validada/parcial/bloqueada; exclusões justificadas; capacidades nativas comprovadas e fallback adotado; mudanças por artefato; resultados dos testes; regressões e correções; estado de cada critério; riscos e bloqueios remanescentes. Diferencie implementação em teste de publicação efetiva. Informe a ação necessária para concluir qualquer pendência. Não declare 100% concluído enquanto houver critérios obrigatórios não verificados.
+Entregue uma síntese curta contendo: total de ocorrências inventariadas, numeradas e catalogadas por tipo e folha; cobertura dos campos e filtros; escopos verificados; cobertura de linhagem; resultados de latência por etapa com qualidade e limitações; matriz de elegibilidade e evidências de comparação de KPIs entre cargas, histórico, horários e casos de teste; matriz cromática por componente/estado com decisões de preservação/adaptação e evidências de contraste/regressão; quantidade de regras canônicas e cobertura validada/parcial/bloqueada; exclusões justificadas; capacidades nativas comprovadas e fallback adotado; mudanças por artefato; resultados dos testes; regressões e correções; estado de cada critério; riscos e bloqueios remanescentes. Diferencie implementação em teste de publicação efetiva. Informe a ação necessária para concluir qualquer pendência. Não declare 100% concluído enquanto houver critérios obrigatórios não verificados.
 
 ## 10. Referências oficiais para revalidação
 
+- AWS — Theme configuration: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_ThemeConfiguration.html
+- AWS — UIColorPalette: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_UIColorPalette.html
+- AWS — DataColorPalette: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_DataColorPalette.html
 - AWS — Using KPIs: https://docs.aws.amazon.com/quick/latest/userguide/kpi.html
 - AWS — ComparisonConfiguration: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_ComparisonConfiguration.html
 - AWS — KPIOptions: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_KPIOptions.html
