@@ -1,20 +1,23 @@
-# CNABX — Índice dos Prompts Mestres
+# CNABX — Histórico de tarefas e Prompts Mestres
 
-Cada Prompt Mestre representa uma solicitação/etapa independente, em ordem cronológica. As revisões dentro de uma etapa não renumeram os demais prompts.
+Cada Prompt Mestre corresponde a uma rodada independente de trabalho, normalmente uma sessão de melhorias. O próximo Mestre parte do estado real do projeto após as rodadas já executadas: não é uma versão cumulativa de todos os prompts anteriores.
 
-| Mestre | Revisão | Escopo | Arquivo |
-|---|---|---|---|
-| I (01) | 1.4 | Identidade visual, branding e nomenclatura | [Abrir Mestre I](CNABX_PROMPT_MESTRE.md) |
-| II (02) | 2.2 | Catálogo de indicadores, Data Mesh, regras e evolução visual | [Abrir Mestre II](CNABX_PROMPT_CATALOGO_INDICADORES.md) |
-| III (03) | 1.7 | Divulgação, autonomia, documentação, arquitetura, SQL, AI Playbook, Impeccable e delta | [Abrir Mestre III](CNABX_PROMPT_DIVULGACAO_COLABORACAO.md) |
+| Mestre | Revisão | Tarefa | Estado informado | Arquivo |
+|---|---|---|---|---|
+| 01 | 1.4 | Identidade visual, branding e nomenclatura | Rodada anterior executada | [Mestre I](CNABX_PROMPT_MESTRE.md) |
+| 02 | 2.2 | Catálogo de indicadores, Data Mesh, regras e evolução visual | Rodada anterior executada | [Mestre II](CNABX_PROMPT_CATALOGO_INDICADORES.md) |
+| 03 | 1.8 | Divulgação, autonomia, documentação, arquitetura, SQL, AI Playbook, Impeccable e ajustes de delta/IDs | Nova tarefa incremental | [Mestre III](CNABX_PROMPT_DIVULGACAO_COLABORACAO.md) |
+
+"Executada" indica o relato do solicitante, não comprovação de homologação de cada recurso. O estado efetivo será descoberto pelo agente no projeto.
 
 ## Política de evolução
 
-- Nova solicitação principal: criar o próximo Prompt Mestre (IV/04, V/05 etc.), ainda que haja sobreposição temática com os anteriores.
-- Complemento à solicitação em andamento: revisar apenas o Mestre correspondente, mantendo sua numeração e registrando a revisão no Git.
-- Mestres anteriores: preservar conteúdo e histórico; não aplicar retroativamente decisões de uma etapa posterior. Restaurar somente quando expressamente solicitado.
-- Cada Mestre deve ser autossuficiente para a própria missão. Consultar o estado real do projeto e resolver preferências conflitantes pelo escopo da etapa executada, sem reescrever os demais prompts.
+- Durante uma mesma rodada ainda não executada, incorporar os complementos somente ao prompt daquela rodada.
+- Depois da execução, congelar o prompt como registro histórico. Novas ideias e melhorias formam a próxima tarefa (04, 05 etc.), mesmo que incidam sobre componentes já tratados. Não alterar retroativamente Mestres anteriores.
+- Uma retomada após intervalo prolongado de solicitações é um sinal forte de nova rodada, salvo indicação de que a tarefa anterior ainda está em andamento. Não exigir uma confirmação a cada retomada.
+- Cada novo Mestre contém exclusivamente os novos requisitos e o contexto necessário para executá-los. Não juntar novamente as tarefas anteriores, nem exigir que o agente as reexecute. O projeto existente é o baseline.
+- Quando um novo requisito incidir sobre algo já implementado, verificar, reaproveitar e alterar apenas o necessário. Se já estiver atendido, validar e preservar.
+- Manter a numeração da rodada, a revisão dentro dela e o assunto descritivo. Os nomes atuais e URLs foram mantidos; a numeração oficial consta neste índice.
 - Este repositório público armazena prompts genéricos, não documentação, queries, credenciais ou dados corporativos.
-- Manter os nomes atuais para preservar os links já compartilhados. A numeração acima é a identificação oficial das etapas.
 
-Para a terceira execução, utilize somente o Mestre III. Ele contém os requisitos acumulados dessa solicitação.
+Para a terceira rodada, utilizar somente o Mestre III. As rodadas I e II não devem ser reexecutadas.
