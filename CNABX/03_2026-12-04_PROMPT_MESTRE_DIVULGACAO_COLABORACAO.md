@@ -513,55 +513,89 @@ Mantenha um único registro de execução, preferencialmente JSON/YAML e resumo 
 O verificador abaixo é uma referência portátil (JavaScript, sem dependências); utilize-o ou adapte-o ao harness existente. Ele verifica estrutura e gate de cobertura, **não comprova veracidade, existência das evidências, corretude semântica ou execução real**. Verifique esses aspectos separadamente contra ferramentas/artefatos do ambiente e os testes da matriz. Execute o verificador contra o manifesto realmente produzido, não apenas contra um exemplo. Não instale Node apenas para isso se houver ferramenta equivalente aprovada.
 
 ```javascript
-function checkManifest(report) {
+function checkManifest(report, plan) {
  const ids=Array.from({length:26},(_,i)=>"R"+String(i+1).padStart(2,"0"));
- const valid=["PENDENTE","FALHOU","PARCIAL","BLOQUEADO","VALIDADO","REUTILIZADO_VALIDADO"];
+ const statuses=new Set(["PENDENTE","FALHOU","PARCIAL","BLOQUEADO","VALIDADO","REUTILIZADO_VALIDADO"]);
  const done=new Set(["VALIDADO","REUTILIZADO_VALIDADO"]);
+ const levels={REVISAO:0,SINTETICO:1,REAL:2};
+ const targetReal=new Set(["R01","R02","R05","R07","R08","R09","R10","R11","R12","R13","R14","R15","R16","R18","R19","R20","R21","R22","R23","R25"]);
  const nonempty=x=>typeof x==="string"&&x.trim().length>0&&!/^(?:TODO|TBD|N\/A|placeholder|\[.*\])$/i.test(x.trim());
+ const validLevel=x=>typeof x==="string"&&Object.prototype.hasOwnProperty.call(levels,x);
  const errors=[],pending=[];
- const seen=new Set();
- const items=Array.isArray(report?.requisitos)?report.requisitos:[];
- for(const x of items){
-   if(!x||typeof x!=="object"){errors.push("Registro inválido");continue}
-   const id=x.id;
-   if(!ids.includes(id)||seen.has(id)){errors.push("ID inesperado/duplicado: "+id);continue}
-   seen.add(id);
-   if(!valid.includes(x.estado)){errors.push(id+" estado inválido");continue}
-   if(!done.has(x.estado)){
-     pending.push(id);
-     if(!nonempty(x.motivo)||!nonempty(x.impacto)||!nonempty(x.proxima_acao))errors.push(id+" pendência sem diagnóstico/ação");
-     continue;
-   }
-   if(!nonempty(x.baseline)||!nonempty(x.versao)||!nonempty(x.ambiente))errors.push(id+" baseline/versão/ambiente ausente");
-   const sub=Array.isArray(x.subcriterios)?x.subcriterios:[];
-   if(!sub.length)errors.push(id+" sem subcritérios");
-   const subids=new Set();
-   for(const c of sub){
-     if(!nonempty(c?.id)||subids.has(c.id)){errors.push(id+" subcritério sem ID/duplicado");continue}
-     subids.add(c.id);
-     if(!["APROVADO","NAO_APLICAVEL"].includes(c.estado)||!nonempty(c.evidencia))errors.push(id+" subcritério não comprovado: "+c.id);
-     if(c.estado==="NAO_APLICAVEL"&&!nonempty(c.justificativa))errors.push(id+" N/A sem justificativa: "+c.id);
-     if(c.estado==="APROVADO"&&(!["REAL","SINTETICO","REVISAO"].includes(c.nivel)||!["REAL","SINTETICO","REVISAO"].includes(c.nivel_exigido)|| (c.nivel_exigido==="REAL"&&c.nivel!=="REAL")||(c.nivel_exigido==="SINTETICO"&&c.nivel==="REVISAO")))errors.push(id+" nível insuficiente: "+c.id);
-   }
-   if(!sub.some(c=>c.estado==="APROVADO"))errors.push(id+" nenhum subcritério aprovado");
-   const tests=Array.isArray(x.testes)?x.testes:[];
-   for(const kind of ["POSITIVO","NEGATIVO"])if(!tests.some(t=>t.tipo===kind))errors.push(id+" teste "+kind+" ausente");
-   for(const t of tests){
-     if(!["POSITIVO","NEGATIVO","REGRESSAO"].includes(t.tipo)||t.resultado!=="APROVADO"||!nonempty(t.esperado)||!nonempty(t.observado)||!nonempty(t.evidencia)||!["REAL","SINTETICO","REVISAO"].includes(t.nivel)||t.versao!==x.versao)errors.push(id+" teste inválido/falho/desatualizado");
-   }
+ const index=(list,label)=>{
+  const map=new Map();
+  if(!Array.isArray(list)){errors.push(label+" ausente/inválido");return map}
+  for(const x of list){
+   if(!x||typeof x!=="object"||!ids.includes(x.id)||map.has(x.id)){errors.push(label+" ID inválido/duplicado: "+x?.id);continue}
+   map.set(x.id,x);
+  }
+  for(const id of ids)if(!map.has(id))errors.push(label+" requisito ausente: "+id);
+  return map;
+ };
+ const planned=index(plan?.requisitos,"Plano");
+ const actual=index(report?.requisitos,"Relatório");
+ if(!["ALVO","SINTETICO"].includes(report?.modo)||report?.modo!==plan?.modo)errors.push("Modo inconsistente");
+ if(!nonempty(plan?.id)||report?.plano_id!==plan.id)errors.push("Referência do plano ausente/incompatível");
+ const target=report?.modo==="ALVO";
+ for(const id of ids){
+  const p=planned.get(id),x=actual.get(id);
+  if(!p||!x)continue;
+  const declared=new Map();
+  if(!Array.isArray(p.subcriterios)||!p.subcriterios.length)errors.push(id+" plano sem subcritérios");
+  for(const c of (Array.isArray(p.subcriterios)?p.subcriterios:[])){
+   if(!nonempty(c?.id)||declared.has(c.id)||!validLevel(c.nivel_exigido)||typeof c.condicional!=="boolean"){errors.push(id+" subcritério planejado inválido");continue}
+   declared.set(c.id,c);
+  }
+  if(target&&targetReal.has(id)&&![...declared.values()].some(c=>c.nivel_exigido==="REAL"&&!c.condicional))errors.push(id+" plano sem verificação real obrigatória");
+  if(!statuses.has(x.estado)){errors.push(id+" estado inválido");continue}
+  if(!done.has(x.estado)){
+   pending.push(id);
+   if(!nonempty(x.motivo)||!nonempty(x.impacto)||!nonempty(x.proxima_acao))errors.push(id+" pendência sem diagnóstico/ação");
+   continue;
+  }
+  if(!nonempty(x.baseline)||!nonempty(x.versao)||!nonempty(x.ambiente))errors.push(id+" baseline/versão/ambiente ausente");
+  const sub=Array.isArray(x.subcriterios)?x.subcriterios:[];
+  const subids=new Set(),approved=new Set();
+  for(const c of sub){
+   if(!nonempty(c?.id)||subids.has(c.id)||!declared.has(c.id)){errors.push(id+" subcritério inesperado/duplicado");continue}
+   subids.add(c.id);
+   const d=declared.get(c.id);
+   if(!nonempty(c.evidencia))errors.push(id+" subcritério sem evidência: "+c.id);
+   if(c.estado==="NAO_APLICAVEL"){
+    if(!d.condicional||!nonempty(c.justificativa))errors.push(id+" N/A indevido: "+c.id);
+   }else if(c.estado==="APROVADO"){
+    approved.add(c.id);
+    if(!validLevel(c.nivel)||levels[c.nivel]<levels[d.nivel_exigido])errors.push(id+" nível insuficiente: "+c.id);
+    if(report.modo==="SINTETICO"&&c.nivel==="REAL")errors.push(id+" fixture marcada REAL");
+   }else errors.push(id+" subcritério não aprovado: "+c.id);
+  }
+  for(const key of declared.keys())if(!subids.has(key))errors.push(id+" subcritério omitido: "+key);
+  if(!approved.size)errors.push(id+" nenhum subcritério aprovado");
+  const tests=Array.isArray(x.testes)?x.testes:[];
+  const covered=new Set();let negative=false;
+  for(const t of tests){
+   if(!t||!["POSITIVO","NEGATIVO","REGRESSAO"].includes(t.tipo)||t.resultado!=="APROVADO"||!nonempty(t.esperado)||!nonempty(t.observado)||!nonempty(t.evidencia)||!validLevel(t.nivel)||t.versao!==x.versao||!Array.isArray(t.subcriterios)||!t.subcriterios.length||t.subcriterios.some(key=>!approved.has(key))||(report.modo==="SINTETICO"&&t.nivel==="REAL")){errors.push(id+" teste inválido/falho/desatualizado");continue}
+   if(t.tipo==="NEGATIVO"){if(t.nivel!=="REVISAO")negative=true}
+   if(t.tipo==="POSITIVO")for(const key of t.subcriterios)if(levels[t.nivel]>=levels[declared.get(key).nivel_exigido])covered.add(key);
+  }
+  if(!negative)errors.push(id+" teste negativo executado ausente");
+  for(const key of approved)if(!covered.has(key))errors.push(id+" subcritério sem teste positivo no nível exigido: "+key);
  }
- for(const id of ids)if(!seen.has(id))errors.push("Requisito ausente: "+id);
  if(report?.seguranca_regressao!=="APROVADO")pending.push("GATE_SEGURANCA_REGRESSAO");
- return {estrutura_valida:errors.length===0,conclusao_integral:errors.length===0&&pending.length===0,erros:errors,pendencias:pending};
+ const all=errors.length===0&&pending.length===0;
+ return {estrutura_valida:errors.length===0,conclusao_fixture:all&&report?.modo==="SINTETICO",conclusao_integral:all&&target,erros:errors,pendencias:pending};
 }
-// Exemplo de uso local (Node.js):
-// const report = JSON.parse(require('node:fs').readFileSync(process.argv[2], 'utf8'));
-// const result = checkManifest(report);
+// Uso local com Node.js, sem dependências externas:
+// const fs = require('node:fs');
+// const report = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+// const plan = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
+// const result = checkManifest(report, plan);
 // console.log(JSON.stringify(result, null, 2));
-// process.exitCode = result.conclusao_integral ? 0 : 1;
+// process.exitCode = (result.conclusao_integral || result.conclusao_fixture) ? 0 : 1;
 ```
 
-O formato de entrada da função é `{seguranca_regressao: "APROVADO" | outro estado, requisitos: [...]}`. Cada registro concluído contém `id`, `estado`, `baseline`, `versao`, `ambiente`, `subcriterios: [{id, estado, nivel, nivel_exigido, evidencia, justificativa?}]` e `testes: [{tipo, resultado, esperado, observado, evidencia, nivel, versao}]`; registros não concluídos contêm também `motivo`, `impacto`, `proxima_acao`. Preserve os demais campos de rastreabilidade no relatório, mesmo que o verificador mínimo não os consuma. Defina nível exigido antes de testar, conforme critérios acima, não depois para facilitar aprovação. Teste o verificador com positivos, negativos, requisito omitido, duplicado, teste não executado, evidência vazia, evidência sintética insuficiente, falha de segurança e resultado de versão anterior. A aprovação estrutural de um relatório bloqueado é possível, mas a conclusão integral deve permanecer falsa. Nunca trate o exemplo do harness como resultado real.
+Plano pré-voo: `{id, modo: "ALVO" | "SINTETICO", requisitos: [{id, subcriterios: [{id, nivel_exigido, condicional}]}]}`. Congele seu conteúdo antes de testar, vincule ID/commit/hash ao relatório e justifique qualquer revisão por nova descoberta, preservando histórico e revalidando o impacto. O plano deve enumerar todos os critérios materiais, não apenas um por R. Relatório: `{modo, plano_id, seguranca_regressao, requisitos: [...]}`; cada registro concluído contém `id`, `estado`, `baseline`, `versao`, `ambiente`, `subcriterios: [{id, estado, nivel, evidencia, justificativa?}]` e `testes: [{tipo, resultado, esperado, observado, evidencia, nivel, versao, subcriterios: [ids]}]`; registros não concluídos também contêm `motivo`, `impacto`, `proxima_acao` e preservam todo progresso/teste já realizado. Vincule cada teste a subcritérios reais. Testes positivos devem cobrir cada subcritério aprovado no nível exigido; negativos devem ser executados de forma segura. O verificador rejeita omissão de IDs do plano, N/A indevido e evidência de versão anterior; exige evidência real mínima nas frentes dependentes do ambiente alvo. A conclusão da fixture nunca habilita conclusão integral. A versão ALVO com metadados inventados ainda pode enganar qualquer verificador estrutural: por isso, confirme a integridade do plano e de todas as evidências por inspeção independente e testes do ambiente antes de declarar sucesso. Teste o verificador com positivos e mutações; não trate dados de teste do próprio verificador como prova de execução no CNABX.
+
 
 ## 8. Referências de mercado para consulta e adaptação
 
