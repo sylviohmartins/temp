@@ -1,6 +1,6 @@
 # PROMPT MESTRE — CNABX | Divulgação, adoção e colaboração
 
-**Versão:** 1.8 · **Natureza:** prompt independente, executável e adaptativo · **Idioma:** português do Brasil.
+**Versão:** 1.9 · **Natureza:** prompt independente, executável e adaptativo · **Idioma:** português do Brasil.
 
 ## 1. Missão
 
@@ -134,6 +134,8 @@ Prepare branch/PR no SISPAG CNAB Data Catalog pelo fluxo autorizado, com invent�
 
 ## 2E. Impeccable — instalação controlada, design system e qualidade visual contínua
 
+**Entregável explícito desta terceira rodada:** aplicação prática do Impeccable ao dashboard existente e à documentação. Inclua-o no plano inicial, na matriz incremental e no relatório final, com estados separados de instalação, carregamento, auditoria, correção e revalidação. Não o omita do resumo de escopo. Não confunda ferramenta instalada com ferramenta aplicada.
+
 Integre a skill oficial Impeccable (https://github.com/pbakaus/impeccable; https://impeccable.style/docs/) como ferramenta de engenharia de design para o CNABX e sua documentação. É obrigação tentar instalar/configurar e aplicar de fato no ambiente autorizado, ou comprovar instalação existente, não apenas citar a skill em um relatório. Sua finalidade é aumentar qualidade visual, usabilidade, legibilidade, acessibilidade, consistência, manutenção e eficiência das tarefas operacionais. Ela não substitui a validação de negócio, testes funcionais, governança nem as limitações nativas do QuickSight. Não prometa design perfeito, nota máxima ou ausência de defeitos sem evidência.
 
 ### 2E.1 Descoberta, procedência, instalação e configuração reproduzível
@@ -249,6 +251,26 @@ A seleção deve ser por rubrica de 0–2 por dimensão: relevância da dor/tare
 - Prefira estrutura: "Precisa [tarefa confirmada]? O CNABX ajuda a [benefício comprovado]. Use o painel na próxima análise. Encontrou [problema/necessidade]? Compartilhe sua sugestão ou, se autorizado, use a documentação e o AI Playbook para investigar e propor melhorias. O CNABX é uma construção de todos." Substitua os marcadores por fatos reais, sem publicar o exemplo.
 - Diferencie linguagem de convite ("Encontrou um campo faltando? Sugira ou ajude a investigar.") de delegação indevida ("Você é responsável por corrigir os dados."). Uma contribuição útil pode ser apenas apontar uma dor.
 - Após divulgação autorizada, proponha acompanhamento leve com métricas agregadas já disponíveis: uso ativo/recorrente, feedback acionável, contribuições de diferentes equipes, primeira contribuição e resolução de necessidades, com baseline e período. Não crie tracking, colete dados individuais ou anuncie resultados sem aprovação e medição; não confunda cliques com valor entregue.
+
+### 3A.1 Gate de impacto: vender o uso e a colaboração, não simplesmente anunciar
+
+O texto deve provocar duas intenções distintas: "quero usar na minha próxima análise" e "quero ajudar a melhorar essa solução". Trate essa dupla intenção como objetivo de comunicação de primeira classe, não como adjetivo genérico ou mera presença das palavras usar/colaborar. O impacto vem de relevância, utilidade concreta, autonomia e pertencimento, nunca de hipérbole ou pressão. O leitor deve reconhecer uma tarefa cotidiana e visualizar o benefício antes de encontrar detalhes de implementação.
+
+- Descubra a demonstração de valor mais convincente realmente disponível: uma pergunta de negócio que o dashboard ajuda a responder, uma investigação que pode começar nele, uma regra que pode ser compreendida pela documentação, ou uma contribuição que pode ser iniciada por uma solicitação simples no AI Playbook. Escolha com evidências; não invente fluxo de uso, velocidade, redução de retrabalho ou autonomia.
+- Construa uma abertura de uma ou duas frases que funcione isoladamente na prévia do canal: situação reconhecível → transformação desejada → CNABX como caminho. Evite começar com "Venho apresentar", "Temos uma novidade", elogios ao autor ou lista de tecnologias. Uma pergunta pode funcionar, mas não é obrigatória. O título deve carregar utilidade ou possibilidade concreta, não clickbait.
+- Venda a colaboração pelo ganho compartilhado: o que hoje é uma dúvida, um campo faltante ou uma dificuldade de análise pode se tornar uma melhoria aproveitável por outras pessoas. Mostre participação em níveis: usar, apontar problema/sugerir, investigar com documentação e IA autorizada, propor mudança revisada. Não exija programação de quem apenas deseja usar e não delegue a responsabilidade institucional ao leitor.
+- Reduza o atrito da primeira ação: um convite contextual ("Na próxima análise de CNAB, comece pelo CNABX", se coerente com o fluxo real) e link direto do dashboard; depois, convite igualmente concreto para sugerir/corrigir/evoluir, com link da documentação e caminho de colaboração confirmado. Se o AI Playbook estiver pronto, destaque que uma solicitação em linguagem natural pode iniciar uma investigação/plano, sem prometer correção automática. Quando não estiver pronto, trate-o como evolução futura ou omita-o.
+- Feche com uma frase de pertencimento e consequência prática, não apenas "o dashboard é de todos". Exemplo de ideia: "Uma melhoria que resolve sua dúvida pode ajudar toda a equipe." Ajuste à voz interna, não faça slogan corporativo sem autorização. Mantenha o convite voluntário, acolha críticas e não use culpa, urgência artificial, popularidade inventada ou alegação de aprovação de lideranças.
+- Produza internamente candidatos de abertura e mensagens completos nos três ângulos anteriores, compare-os também com um baseline informativo simples. Faça revisão comparativa cega à estratégia quando houver avaliador independente autorizado; caso contrário, identifique como avaliação simulada. Não publique várias mensagens nem faça teste A/B real sem autorização. Entregue a melhor mensagem principal e a versão ultracurta previstas na seção 4, com links confirmados.
+- Preserve o limite de tamanho e a naturalidade: não use frases grandiosas, repetição de CTAs, lista de benefícios vagos ou excesso de termos técnicos. Se todos os detalhes não couberem, priorize a dor, benefício, duas ações claras, pertencimento e links; deixe explicações técnicas no AI Playbook/documentação.
+
+### Teste de impacto e decisão de publicação
+
+Além da rubrica de 0–20 anterior, avalie seis dimensões de 0 (ausente/fraco), 1 (parcial) ou 2 (claro e convincente): reconhecimento de uma tarefa relevante na abertura; valor pessoal específico; intenção simulada de primeiro uso (ação identificável); valor coletivo específico de contribuir; contribuição de baixo esforço acessível a não técnicos; autonomia técnica plausível com caminho verificado. Meta proposta: >=11/12 e nenhum zero, sem compensar ausência de intenção de uso ou colaboração; ambas devem pontuar 2. Uma nota só é aceitável com justificativa textual e evidência de cada dimensão. A avaliação não é medição de intenção humana nem garantia de conversão.
+
+Faça também um teste de leitura rápida: depois de ler a mensagem, um leitor deve conseguir responder "Por que vale abrir?", "O que posso investigar?", "Como ajudo mesmo sem programar?", "Qual é o próximo passo?" e "Onde acesso?". Inclua pelo menos uma perspectiva cética e uma pessoa de negócio sem acesso ao código. Se possível, colha feedback de colegas autorizados sem expor dados, sem induzir respostas e sem declarar adoção medida com base em opinião. Reescreva candidatos que apenas anunciem funcionalidades, soem como cobrança, não tenham benefício concreto ou dificultem o primeiro acesso. Bloqueadores de veracidade, links e autorização da seção anterior continuam prevalecendo.
+
+Exemplo sintético de direção editorial (não publicar nem assumir funcionalidades; adaptar ao que for efetivamente comprovado): "Quando surgir uma dúvida sobre o CNAB, por onde começar? O CNABX reúne informações para apoiar suas análises e investigações. Use-o na próxima análise. Encontrou um dado divergente ou sentiu falta de uma visão? Sua sugestão pode se transformar em uma melhoria para todos. A documentação e o AI Playbook ajudam a investigar e propor mudanças com agentes autorizados. Você não precisa programar para contribuir. O CNABX evolui com quem o utiliza." Acrescente os links reais no texto final e substitua qualquer afirmação não comprovada.
 
 ## 4. Contrato de escrita e formatos
 
@@ -380,6 +402,10 @@ Crie cenários sintéticos, separados do texto de produção, com domínios rese
 - Cenário P: documentação/AI Playbook/catalogo em construção; diferencie o que está disponível do que se pretende criar, sem vender autonomia como comprovada.
 - Cenário Q: pessoa de negócio sem acesso ao código; o texto ainda permite usar, sugerir e relatar problema sem exigir IA ou PR.
 - Cenário R: ambas as URLs confirmadas, benefício comprovado e CTA simples; valide mensagem principal e ultracurta, com links dentro de ambas, sem marcadores.
+- Cenário S: mensagem informa recursos e contém links, mas não explica por que alguém desejaria utilizá-los; rejeite no gate de impacto e reescreva a abertura com tarefa e valor concreto.
+- Cenário T: mensagem vende o uso, mas colaboração é vaga ou parece trabalho adicional imposto; rejeite e explicite o benefício compartilhado e uma contribuição de baixo esforço.
+- Cenário U: mensagem convincente só porque inventa eficiência, urgência, depoimentos ou autonomia não comprovada; bloqueie publicação independentemente da nota.
+- Cenário V: leitor não técnico e colaborador técnico reconhecem valor e conseguem agir pelos links confirmados, sem obrigação de programar; compare a utilidade com o baseline informativo e registre as limitações do teste.
 
 Para cada cenário, registre entrada, saída, critérios, resultado e correções. Testes objetivos: contagem de palavras, presença de benefício, uso, feedback, pertencimento, links verificados ou marcador explícito de rascunho, ausência de URL inventada, alegação sem fonte e instrução insegura; verificar que a mensagem principal não depende da leitura do anexo técnico. Faça teste de compreensão simulado (perguntas: o que é? por que usar? onde acessar? como sugerir? como contribuir?). Diferencie simulação de teste com pessoas reais. Se houver capacidade, faça checagens automatizadas de tamanho e links; não apresente validação de estilo como garantia de adoção. Corrija e revalide falhas. Nenhum prompt é infalível: objetivo é maximizar robustez e bloquear publicação quando faltar condição essencial.
 
@@ -409,7 +435,8 @@ Inclua fixtures com carga atual 13:35, anterior válida 12:28, tentativa falha i
 - [ ] Benefícios e funcionalidades sustentados pelas fontes; nada planejado anunciado como entregue.
 - [ ] Texto principal curto, escaneável, natural e com convite concreto ao uso, sugestões e críticas.
 - [ ] Links reais de Dashboard e Documentação inseridos diretamente nas duas versões copiáveis, verificados quanto a destino, acesso, ambiente e perfil; links adicionais de colaboração/AI Playbook/catálogo conforme disponibilidade e autorização. Sem URLs inventadas, destinos de edição ou tokens; se faltar essencial, rascunho explicitamente marcado e envio bloqueado.
-- [ ] Persuasão ética: matriz dor/tarefa→evidência→benefício→ação, pelo menos três ângulos comparados, revisão crítica e rubrica reavaliada; mensagem final objetiva, convite de uso e colaboração com baixo atrito, sem promessas ou prova social sem evidência.
+- [ ] Persuasão ética: matriz dor/tarefa→evidência→benefício→ação, pelo menos três ângulos comparados com baseline informativo, revisão crítica e rubrica reavaliada; mensagem final objetiva, convite de uso e colaboração com baixo atrito, sem promessas ou prova social sem evidência.
+- [ ] Gate de impacto da seção 3A.1: mensagem demonstra valor pessoal e coletivo, abertura relevante, primeiro uso e contribuição simples; ambas as intenções avaliadas separadamente, meta 11/12 e critérios críticos atendidos, com justificativa e evidência. Teste de leitura rápida e revisão cética; resultados simulados não são prova de conversão.
 - [ ] Colaboração coletiva clara, sem dependência exclusiva do autor; contribuições não técnicas são acolhidas.
 - [ ] Incentivo à investigação e melhoria do Data Mesh, campos, dados, views, visuais e documentação; IA somente autorizada e mudanças revisadas.
 - [ ] Versão ultracurta e micro-prompt técnico separados; sem excesso de texto na comunicação principal.
