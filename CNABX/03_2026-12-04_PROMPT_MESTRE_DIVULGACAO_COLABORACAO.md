@@ -1,6 +1,6 @@
 # PROMPT MESTRE — CNABX | Divulgação, adoção e colaboração
 
-**Versão:** 1.9 · **Natureza:** prompt independente, executável e adaptativo · **Idioma:** português do Brasil.
+**Versão:** 2.0 · **Natureza:** prompt independente, executável e adaptativo · **Idioma:** português do Brasil.
 
 ## 1. Missão
 
@@ -20,6 +20,8 @@ Atue como especialista em comunicação interna, escrita persuasiva, adoção de
 O dashboard é de todos: a mensagem deve convidar pessoas de negócio, operações, tecnologia e demais públicos autorizados a usar, questionar, sugerir, criticar, investigar e contribuir. O objetivo de longo prazo é melhorar continuamente a cobertura e qualidade dos dados e a capacidade de investigação, não afirmar que o dashboard ou o Data Mesh já são completos. A divulgação deve ser sustentada por documentação operacional autossuficiente e por um modelo de manutenção coletiva. Eliminar a dependência de uma pessoa não significa eliminar responsáveis institucionais, controles de acesso ou revisão. Não confunda o resultado de uma comunicação com autorização para alterar produção.
 
 Execute: descobrir → auditar a documentação e dependências humanas → completar lacunas autorizadas → validar autonomia e governança → priorizar benefícios → redigir → revisar criticamente → testar com cenários → corrigir → revalidar → entregar. Entregue a mensagem pronta, não apenas recomendações de escrita. Não envie mensagens, publique anúncios, modifique recursos AWS, altere permissões ou distribua links sem autorização específica. No escopo desta missão, prepare e valide melhorias na documentação e nos artefatos de contribuição em branch ou ambiente corporativo autorizado, sem merge/publicação sem a aprovação aplicável. Se o acesso for somente leitura, entregue patch/proposta e registre o bloqueio; não considere a autonomia comprovada.
+
+**Instrução de execução obrigatória:** antes de iniciar qualquer mudança, leia a seção 7A (contrato de execução verificável) e crie o registro de cobertura R01–R26. Ela conecta todos os entregáveis a critérios de aceite e evidências, e governa o fechamento. Não confunda checklist preenchido com teste executado; valide cada subcritério material. Não reexecute os Mestres I e II.
 
 ## 2. Descoberta obrigatória do contexto real
 
@@ -456,6 +458,111 @@ Inclua fixtures com carga atual 13:35, anterior válida 12:28, tentativa falha i
 
 Entregue o relatório de baseline e diff incremental, as versões copiáveis e as notas de validação separadas, além de auditoria de cobertura documental, mapa de dependências humanas e ownership, plano/artefatos de correção, biblioteca AI Playbook com prompts completos e resultados de avaliações, e evidências de handover. Inclua também mapa de arquitetura/recursos, seção Dashboard(s), manifesto SQL e PR/patch do catálogo, relatório de qualidade documental e evidências do laboratório. Mantenha a documentação profunda no ambiente corporativo autorizado; a mensagem de divulgação permanece curta. Não envie evidências internas ao TEMP público. Se faltarem fontes ou acesso, entregue a melhor versão segura possível e indique o que impede o envio. Execute agora; não se limite a descrever o que faria.
 
+## 7A. Contrato de execução verificável — matriz de rastreabilidade, testes e Definition of Done
+
+Este contrato operacional é obrigatório e não amplia o escopo da rodada 03. Leia-o antes de executar. Os IDs R01–R26 são requisitos de execução/teste deste prompt, **não são os IDs visuais do dashboard**. As seções detalhadas anteriores permanecem critérios materiais: a matriz é um índice executável, não substitui subcritérios ou autoriza omiti-los.
+
+### Matriz mínima de requisitos, critérios e evidências
+
+| ID | Seção | Entregável/requisito | Teste positivo / aceite | Teste negativo / edge case | Evidência mínima |
+|---|---|---|---|---|---|
+| R01 | 1, 2 | Escopo incremental e baseline | Inventário/diff vinculado a requisito novo; itens já atendidos preservados; versões de referência. | Detectar reexecução de Mestre anterior, recurso duplicado ou alteração sem requisito. | Baseline, matriz, diff e evidência de não regressão. |
+| R02 | 2 | Descoberta e estado real | Resolver identidade, ambiente, versões, fontes, acessos e canais com evidências; separar publicado, candidato e backlog. | Fonte inacessível, divergente ou link presumido não vira fato confirmado. | Inventário com origem, versão, perfil de acesso e lacunas. |
+| R03 | 3, 3A | Dores e proposta de valor | Matriz público→tarefa/dor→evidência→benefício→ação; comparar três ângulos e baseline. | Promessa não comprovada, ganho inventado ou recurso futuro anunciado deve reprovar. | Matriz, candidatos, evidências e justificativa da seleção. |
+| R04 | 3A.1, 6 | Impacto para uso e colaboração | Aplicar rubricas 18/20 e 11/12, critérios críticos e teste de leitura rápida; leitor identifica benefício e próxima ação. | Mensagem informativa, colaboração vaga, coerção ou promessa falsa deve reprovar mesmo com nota alta. | Notas por dimensão, justificativas textuais, respostas do teste e versão revisada. |
+| R05 | 2, 4 | Links de divulgação | Dashboard e documentação reais no texto principal e ultracurto; verificar rota, ambiente, identidade, acesso e audiência; links adicionais quando pertinentes. | Ausência, link só nas notas, .invalid fora da fixture, edição/admin, token ou destino incorreto bloqueia prontidão. | Textos finais, registro de cada URL e resultado de verificação autorizado. |
+| R06 | 4, 5 | Entregáveis de comunicação | Mensagem principal 80–120 palavras (máx.130), ultracurta 40–65, micro-prompt e notas separados; sem envio automático. | Texto longo, sem CTA, sem links essenciais, ou anexo indispensável para compreender a mensagem não passa. | Contagem reproduzível, rascunhos finais e status pronto/rascunho. |
+| R07 | 3, 5 | Colaboração humana e IA | Fluxo real de feedback, contribuição não técnica e investigação com Devin/Claude autorizados; revisão antes de alteração. | Exigir programação, presumir acesso de IA ou permitir mudança direta em produção deve falhar. | Guia de contribuição, canal verificado e casos de uso por perfil. |
+| R08 | 2A | Documentação self-service | Inventariar tarefas e lacunas; validar guias de uso, campo, investigação, correção, teste, publicação e rollback; reaproveitar conteúdo existente. | Guia que exige informação tácita, omite pré-requisito ou referencia link/versão obsoleta deve falhar. | Matriz tarefa→guia→resultado, diff e teste de reprodução. |
+| R09 | 2B | Ownership e continuidade | Identificar responsáveis institucionais e dependências exclusivas; validar alternativas capacitadas por atividade crítica, com acesso próprio. | Dois nomes sem capacidade comprovada, credencial pessoal ou autor como único executor/aprovador não comprovam redundância. | Matriz de ownership, evidência de acesso/capacidade e plano para lacunas. |
+| R10 | 2B | Cold start sem autor | Executar tarefas de handover com colaborador independente quando possível; provar descoberta, diagnóstico, proposta, testes, falha/rollback e acesso negado. | Assistência indispensável do autor, acesso insuficiente ou ensaio apenas simulado não autoriza alegar autonomia real. | Registro de ensaio por tarefa, participante/perfil autorizado, evidência e limitações. |
+| R11 | 2C | Arquitetura e recursos | Reconciliar inventário de repositório/recursos com fontes, dependências, ambientes e diagramas; validar links/versões. | Componente inventado, recurso omitido do inventário ou fluxo incompatível com configuração deve falhar. | Inventário reconciliado, diagramas versionados e links de origem. |
+| R12 | 2C | Documentação do dashboard | Cobrir folhas, visuais, KPIs, filtros, parâmetros, campos, cálculos, periodicidade, linhagem e limitações no escopo real; referenciar catálogo existente. | Visual/filtro ausente, regra divergente, origem inventada ou documento desatualizado deve falhar. | Matriz de cobertura por elemento e reconciliação com definições reais. |
+| R13 | 2C | Qualidade GitHub Pages | Build e preview candidatos, links/âncoras, navegação, mobile, foco/teclado, contraste e performance comparável; corrigir lacunas autorizadas. | Link quebrado, build falho, overflow, regressão de foco ou resultado de performance sem medição não passa. | Logs, capturas, baseline/candidato, medidas e diff; publicação separada. |
+| R14 | 2D | Inventário e versionamento SQL | Descobrir SQL em arquivos, views, datasets, consultas nomeadas, código e histórico permitido; reconciliar denominador, proveniência, hash e consumidores. | Query omitida, destino TEMP, fonte inventada, duplicata indevida ou literal sensível deve falhar. | Manifesto por consulta, índice, commit/patch no catálogo autorizado e exceções. |
+| R15 | 2D | Corretude e sincronização SQL | Validar dialeto, parâmetros, grain, joins, nulos, distinct, timezone, segurança e equivalência; linkar docs e código à fonte canônica. | Query alterada sem justificativa, duplicação de linhas, mudança de regra ou fonte divergente deve falhar. | Testes/consultas autorizadas, resultados esperados/observados, linter quando aplicável e diff. |
+| R16 | 5A | AI Playbook completo | Gerar P00–P14 completos a partir de base comum, apenas SOLICITAÇÃO obrigatória; navegar e copiar cada um de forma independente. | Módulo faltante, prompt dependente de contexto privado ou instrução de escrita não autorizada deve falhar. | Manifesto dos 15 módulos, arquivos renderizados, testes de geração e links. |
+| R17 | 5A, 6A | Avaliação do AI Playbook | Testar casos simples/híbridos/adversariais, discovery, evidências, diagnóstico, alternativas, visual pertinente, plano, revisão crítica e testes. | Prompt injection, agente inventando fonte, execução indevida ou resposta sem critérios de aceite deve falhar. | Fixtures, resultados por módulo e caso, avaliação de artefatos e trials quando disponíveis. |
+| R18 | 2E.1 | Impeccable — instalar e carregar | Verificar versão/procedência/política, instalação existente ou aprovada, smoke test e carregamento efetivo no provider; hooks consentidos. | Instalado mas não carregado, registry bloqueado, provider incompatível ou hook indevido não comprova aplicação. | Manifesto, saída real de diagnóstico, configuração/diff e procedimento de rollback. |
+| R19 | 2E.2–2E.4 | Impeccable — aplicar e revalidar | Critique/audit baseline, corrigir achados pertinentes, polish e reauditar dashboard/documentação por superfície e testes independentes. | Só mockup, só instalação, recomendação nativa inviável, injeção CSS ou regressão visual/funcional não passa como aplicação real. | Contexto PRODUCT/DESIGN, relatórios antes/depois, matriz de viabilidade e evidências. |
+| R20 | 1, 2E, 2F | Referências (01) | Verificar rótulos em cards, filtros e demais elementos do catálogo no escopo; parênteses, cinza, alinhamento, legibilidade, identidade canônica preservada. | Colchetes, ID ao lado do valor/delta, colisão, alteração de ID ou divergência com catálogo devem falhar. | Inventário ID→rótulo, diff, renderizações Dark/Light e teste de links/associações. |
+| R21 | 2F | Cargas e filtros comparáveis | Descobrir horários/frequência reais e selecionar versão atual e anterior publicada, válida e comparável; mesmos filtros, limites e RLS/CLS. | Tentativa falha, retry, carga não publicada, janela deslocada, filtro assimétrico ou histórico ausente não permite delta. | Histórico/versionamento, queries de seleção e resultados reconciliados por KPI/grupo. |
+| R22 | 2F | Matemática do delta | Validar absoluto/relativo, p.p., duração, zero, nulo, base negativa, arredondamento, distintos, correções/deleções e regras de elegibilidade. | Divisão por zero, nulo convertido em zero, soma de distincts parciais ou percentual incorreto deve falhar. | Tabela de casos esperados/observados e reconciliação com snapshots. |
+| R23 | 2F, 2E | Apresentação compacta do delta | Base anterior · diferença (variação %), sem rótulo repetido; legenda compartilhada de cargas e significado, unidades, N/D, ambos temas e filtros. | Anterior repetido, verde/vermelho automático, horários fictícios ou valores truncados/recalculados incorretamente devem falhar. | POC/renderização nativa autorizada, evidências visuais e regressão de valores. |
+| R24 | 6, 6A | Laboratório e avaliações independentes | Executar harness com baseline e mutações, holdout e trials em sessões limpas se disponíveis; testar casos A–V e extensões Impeccable/delta; separar níveis de evidência. | Gabarito acessível ao agente, teste não executado, grader que aceita mutação, resultado sintético vendido como homologação ou trial inventado deve falhar. | Versões, fixtures, logs, resultados por caso e tipo de avaliação, lacunas e reexecuções. |
+| R25 | 1–7 | Segurança e não regressão | Verificar escopo/autorizações, integridade dos KPIs e filtros, RLS/CLS, ausência de dados restritos, mudanças mínimas, custo/performance e rollback. | Alteração AWS/produção não autorizada, vazamento, regressão de dados ou bypass de acesso bloqueia entrega. | Diff auditado, resultados de regressão, autorizações, evidências sanitizadas e bloqueios. |
+| R26 | 7 | Relatório e decisão final | Todos os requisitos/subcritérios rastreados; estados reais, evidências, testes, lacunas, correções e próximos passos; divulgação apenas pronta quando gates satisfeitos. | Item sem teste, status aprovado sem evidência, pendência omitida ou parcial contabilizado como concluído deve bloquear fechamento. | Matriz de execução preenchida, relatório humano e manifesto verificável; release/merge somente aprovado. |
+
+### Protocolo de execução e fechamento por requisito
+
+1. **Pré-voo e plano rastreável:** leia o prompt inteiro; gere uma matriz inicial com os 26 IDs e subdivida cada um nos critérios materiais aplicáveis (por exemplo R16.P00–P14; R12 por folha/visual/filtro; R14 por SQL; R18 por provider usado; R21–R23 por KPI elegível e grupo de carga). Registre denominadores descobertos, inclusões, exclusões, fonte de verdade, versão/baseline, dependências, ambiente e permissões. Os 26 IDs não são 26 testes nem permitem resumir dezenas de objetos em um check. Não avance apenas por ter enumerado itens.
+2. **Ordem e checkpoints:** descoberta R01–R02 → documentação/ownership/SQL/Playbook e melhorias visuais/delta em sequência orientada por dependências → validação técnica e de autonomia → divulgação com fatos e links confirmados → laboratório/regressão e fechamento. Registre progresso persistente no workspace autorizado por requisito, não apenas na conversa. Se limite de contexto/tempo impedir concluir, mantenha os resultados já verificados, lista exata do que falta e instrução de retomada; não declare sucesso global nem invente execução. Não solicite aprovação a cada leitura/teste permitido; pare no limite de autorização para mudanças sensíveis.
+3. **Testes escritos antes das mudanças:** para cada subcritério material, explicite condição inicial, ação, resultado esperado observável, método de verificação, risco e evidência. Execute pelo menos um caso positivo e um negativo pertinente por R, além dos casos específicos já descritos nas seções (incluindo regressões). Negativos destrutivos, canários e mutações somente em fixture/ambiente isolado; jamais corrompa produção. Quando um teste não puder ser realizado com segurança, registre a lacuna e não contabilize como aprovado. Reutilize suíte existente antes de adicionar novas dependências.
+4. **Verifique o resultado, não a declaração:** faça inspeção pós-ação (releitura de arquivo, hash/diff, resultado SQL, API de leitura, build, navegador, capturas ou ensaio autorizado). Não use existência de arquivo, log de comando iniciado, resposta do agente ou screenshot isolado como prova única. Registre esperado, observado, resultado e referência reproduzível. Para rubricas subjetivas, justifique cada nota com trechos e evidências; prefira avaliador separado, quando disponível, e revisão humana para qualidade e persuasão. Não peça nem registre cadeia de pensamento privada; preserve apenas decisões, ações, resultados e evidências úteis sanitizadas.
+5. **Corrigir e revalidar:** quando um teste falhar, registre causa provável/comprovada, faça a menor correção autorizada e reexecute os testes afetados e regressão relacionada. Não repita tentativas idênticas sem nova evidência. Preserve histórico de falhas e correções. Um teste que passou antes da última mudança relevante precisa ser revalidado; evidência vinculada à versão antiga não valida a nova.
+6. **Níveis de evidência:** REAL (artefato/configuração e comportamento observados no ambiente alvo autorizado, incluindo candidato quando identificado como tal); SINTETICO (fixture/teste isolado); REVISAO (inspeção sem execução suficiente para aquele critério). Registre o nível por teste. Uma fixture valida lógica/avaliador, não implantação; uma revisão não comprova execução de comando. R24 pode ser validado quanto ao harness sintético; trials indisponíveis são subcritérios pendentes quando previstos. Comunicação pode ter avaliação simulada explicitamente rotulada, nunca conversão ou reação real presumida. Exija evidência REAL para afirmações sobre instalação/carregamento efetivos, dashboard real, links/acessos, SQL corporativo, configuração, autonomia demonstrada ou publicação. Não confunda candidato com publicação.
+7. **Estados do requisito:** PENDENTE (não iniciado/não testado), FALHOU (teste falhou sem correção validada), PARCIAL (somente parte dos critérios ou apenas simulação onde é exigido ambiente real), BLOQUEADO (acesso, autorização, dependência ou ferramenta ausente), VALIDADO (todos os subcritérios aplicáveis cumpridos com nível de evidência exigido), REUTILIZADO_VALIDADO (já existia e todos os critérios aplicáveis foram verificados no baseline), NAO_APLICAVEL (apenas subcritério condicional com justificativa e evidência; nenhum dos R01–R26 pode ser omitido ou convertido integralmente em NAO_APLICAVEL para obter aprovação). Não converta bloqueio em aprovação, não use 100% por contagem de arquivos, não silencie falhas.
+8. **Gate de fechamento:** nenhum dos R pode desaparecer, todos precisam de resultado explícito, e os itens não concluídos devem ter motivo, impacto, ação concreta e dependência. A tarefa só é integralmente validada no escopo quando todos os R forem VALIDADO ou REUTILIZADO_VALIDADO com subcritérios concluídos, evidências adequadas, testes positivos/negativos aprovados e regressões/segurança verificadas. Se houver bloqueio, entregue o máximo seguro já realizado, com status parcial/bloqueado; não paralise outros requisitos independentes. Gate de divulgação, merge, deploy e permissões continua independente, conforme seção 7. O agente não está autorizado a publicar automaticamente nem a alterar produção para satisfazer a matriz.
+
+### Formato obrigatório do resultado (portável e verificável)
+
+Mantenha um único registro de execução, preferencialmente JSON/YAML e resumo Markdown gerado dele (ou equivalente no sistema de testes existente). Campos por R: id, estado, seção, baseline, escopo/denominador, subcritérios com resultado e evidência, testes positivos/negativos e regressão com esperado/observado/resultado/nível/referência, artefatos/diff, correções e reexecuções, ambiente alvo e versão, pendências (motivo/impacto/próxima ação). Use referências reais, não segredos nem placeholders na entrega. Para não aplicabilidade de subcritério, registre condição comprovada. Conte por estado e por cobertura de subcritérios aplicáveis (numerador e denominador); não compute porcentagem de sucesso a partir de requisitos apenas listados. Entregue um quadro compacto R01–R26 com estado, evidência principal e pendência, e detalhes no artefato técnico. O status do relatório e da mensagem de divulgação são diferentes do status de publicação.
+
+### Autoverificação determinística mínima do manifesto
+
+O verificador abaixo é uma referência portátil (JavaScript, sem dependências); utilize-o ou adapte-o ao harness existente. Ele verifica estrutura e gate de cobertura, **não comprova veracidade, existência das evidências, corretude semântica ou execução real**. Verifique esses aspectos separadamente contra ferramentas/artefatos do ambiente e os testes da matriz. Execute o verificador contra o manifesto realmente produzido, não apenas contra um exemplo. Não instale Node apenas para isso se houver ferramenta equivalente aprovada.
+
+```javascript
+function checkManifest(report) {
+ const ids=Array.from({length:26},(_,i)=>"R"+String(i+1).padStart(2,"0"));
+ const valid=["PENDENTE","FALHOU","PARCIAL","BLOQUEADO","VALIDADO","REUTILIZADO_VALIDADO"];
+ const done=new Set(["VALIDADO","REUTILIZADO_VALIDADO"]);
+ const nonempty=x=>typeof x==="string"&&x.trim().length>0&&!/^(?:TODO|TBD|N\/A|placeholder|\[.*\])$/i.test(x.trim());
+ const errors=[],pending=[];
+ const seen=new Set();
+ const items=Array.isArray(report?.requisitos)?report.requisitos:[];
+ for(const x of items){
+   if(!x||typeof x!=="object"){errors.push("Registro inválido");continue}
+   const id=x.id;
+   if(!ids.includes(id)||seen.has(id)){errors.push("ID inesperado/duplicado: "+id);continue}
+   seen.add(id);
+   if(!valid.includes(x.estado)){errors.push(id+" estado inválido");continue}
+   if(!done.has(x.estado)){
+     pending.push(id);
+     if(!nonempty(x.motivo)||!nonempty(x.impacto)||!nonempty(x.proxima_acao))errors.push(id+" pendência sem diagnóstico/ação");
+     continue;
+   }
+   if(!nonempty(x.baseline)||!nonempty(x.versao)||!nonempty(x.ambiente))errors.push(id+" baseline/versão/ambiente ausente");
+   const sub=Array.isArray(x.subcriterios)?x.subcriterios:[];
+   if(!sub.length)errors.push(id+" sem subcritérios");
+   const subids=new Set();
+   for(const c of sub){
+     if(!nonempty(c?.id)||subids.has(c.id)){errors.push(id+" subcritério sem ID/duplicado");continue}
+     subids.add(c.id);
+     if(!["APROVADO","NAO_APLICAVEL"].includes(c.estado)||!nonempty(c.evidencia))errors.push(id+" subcritério não comprovado: "+c.id);
+     if(c.estado==="NAO_APLICAVEL"&&!nonempty(c.justificativa))errors.push(id+" N/A sem justificativa: "+c.id);
+     if(c.estado==="APROVADO"&&(!["REAL","SINTETICO","REVISAO"].includes(c.nivel)||!["REAL","SINTETICO","REVISAO"].includes(c.nivel_exigido)|| (c.nivel_exigido==="REAL"&&c.nivel!=="REAL")||(c.nivel_exigido==="SINTETICO"&&c.nivel==="REVISAO")))errors.push(id+" nível insuficiente: "+c.id);
+   }
+   if(!sub.some(c=>c.estado==="APROVADO"))errors.push(id+" nenhum subcritério aprovado");
+   const tests=Array.isArray(x.testes)?x.testes:[];
+   for(const kind of ["POSITIVO","NEGATIVO"])if(!tests.some(t=>t.tipo===kind))errors.push(id+" teste "+kind+" ausente");
+   for(const t of tests){
+     if(!["POSITIVO","NEGATIVO","REGRESSAO"].includes(t.tipo)||t.resultado!=="APROVADO"||!nonempty(t.esperado)||!nonempty(t.observado)||!nonempty(t.evidencia)||!["REAL","SINTETICO","REVISAO"].includes(t.nivel)||t.versao!==x.versao)errors.push(id+" teste inválido/falho/desatualizado");
+   }
+ }
+ for(const id of ids)if(!seen.has(id))errors.push("Requisito ausente: "+id);
+ if(report?.seguranca_regressao!=="APROVADO")pending.push("GATE_SEGURANCA_REGRESSAO");
+ return {estrutura_valida:errors.length===0,conclusao_integral:errors.length===0&&pending.length===0,erros:errors,pendencias:pending};
+}
+// Exemplo de uso local (Node.js):
+// const report = JSON.parse(require('node:fs').readFileSync(process.argv[2], 'utf8'));
+// const result = checkManifest(report);
+// console.log(JSON.stringify(result, null, 2));
+// process.exitCode = result.conclusao_integral ? 0 : 1;
+```
+
+O formato de entrada da função é `{seguranca_regressao: "APROVADO" | outro estado, requisitos: [...]}`. Cada registro concluído contém `id`, `estado`, `baseline`, `versao`, `ambiente`, `subcriterios: [{id, estado, nivel, nivel_exigido, evidencia, justificativa?}]` e `testes: [{tipo, resultado, esperado, observado, evidencia, nivel, versao}]`; registros não concluídos contêm também `motivo`, `impacto`, `proxima_acao`. Preserve os demais campos de rastreabilidade no relatório, mesmo que o verificador mínimo não os consuma. Defina nível exigido antes de testar, conforme critérios acima, não depois para facilitar aprovação. Teste o verificador com positivos, negativos, requisito omitido, duplicado, teste não executado, evidência vazia, evidência sintética insuficiente, falha de segurança e resultado de versão anterior. A aprovação estrutural de um relatório bloqueado é possível, mas a conclusão integral deve permanecer falsa. Nunca trate o exemplo do harness como resultado real.
+
 ## 8. Referências de mercado para consulta e adaptação
 
 - InnerSource Commons — Standard Base Documentation: https://patterns.innersourcecommons.org/p/base-documentation
@@ -525,3 +632,14 @@ Use estas referências como princípios adaptáveis, não como comprovação de 
 - Anthropic — boas práticas de prompting: https://platform.claude.com/docs/pt-BR/build-with-claude/prompt-engineering/claude-prompting-best-practices
 
 Use os modelos de marketing como heurísticas adaptáveis, não como comprovação de ganhos de adoção; preserve a ética, a evidência e o contexto corporativo.
+
+### Referências de engenharia de prompts, avaliações e rastreabilidade (revisão 2.0)
+
+- OpenAI — Evaluation best practices: https://developers.openai.com/api/docs/guides/evaluation-best-practices
+- OpenAI — Testing Agent Skills Systematically with Evals: https://developers.openai.com/blog/eval-skills
+- OpenAI — Prompt engineering: https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic — Demystifying evals for AI agents: https://www.anthropic.com/research/demystifying-evals-for-ai-agents
+- Anthropic — Building strong safety evaluations: https://www.anthropic.com/research/building-strong-safety-evaluations
+- Microsoft — Requirements traceability: https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops
+
+Aplique os princípios de testes orientados ao resultado, verificadores independentes, rubricas calibradas, casos adversariais, rastreabilidade e avaliação contínua. Não dependa de API ou dashboard de avaliação descontinuado; use o runtime/harness aprovado disponível. As referências são guias metodológicos, não evidência de que o CNABX passou nos testes.
