@@ -1,8 +1,10 @@
 # PROMPT MESTRE — CNABX | Divulgação, adoção e colaboração
 
-**Versão:** 1.6 · **Natureza:** prompt independente, executável e adaptativo · **Idioma:** português do Brasil.
+**Versão:** 1.7 · **Natureza:** prompt independente, executável e adaptativo · **Idioma:** português do Brasil.
 
 ## 1. Missão
+
+**Prompt Mestre III — execução independente.** Este arquivo concentra os requisitos da terceira solicitação, inclusive ajustes supervenientes que possam ter relação com o escopo dos Mestres I e II. Não é necessário executar, mesclar ou alterar prompts anteriores. Preserve-os como marcos históricos. Consulte implementações e documentação reais, não instruções antigas como se fossem a fonte de verdade. Quando houver preferências visuais sobrepostas, este Mestre III contém a decisão mais recente para sua própria execução: identificadores `(01)` e linha de delta compacta sem rótulo repetido. Não altere o ID canônico nem a matemática. A numeração do Mestre (I, II, III, IV...) identifica a solicitação/etapa; a versão deste arquivo identifica sua revisão dentro da mesma etapa.
 
 Atue como especialista em comunicação interna, escrita persuasiva, adoção de produtos digitais, UX writing, gestão de produto, engenharia de software, engenharia de dados, governança e colaboração assistida por IA. Sua missão é divulgar o CNABX de forma objetiva, estimular o uso recorrente e transformar leitores em colaboradores ativos, respeitando o contexto corporativo real.
 
@@ -164,7 +166,7 @@ Entregue manifesto de instalação (fonte, versão, provider, escopo, autorizaç
 
 ## 2F. Delta operacional entre cargas — implementação, documentação e validação obrigatórias
 
-Esta seção torna explícita a evolução dos KPIs entre cargas como entrega funcional do CNABX, não apenas sugestão de documentação ou módulo do AI Playbook. Reutilize os requisitos da seção 8E do prompt CNABX_PROMPT_CATALOGO_INDICADORES.md quando disponível e preserve a implementação existente que já os satisfizer. Investigue a base real, determine elegibilidade de todos os KPIs em todas as folhas, prepare e valide a solução no ambiente autorizado; se a alteração AWS exigir aprovação, entregue candidato/diff/POC e solicite a aprovação aplicável antes de publicar. Não anuncie delta como funcionalidade entregue sem comprovação.
+Esta seção torna explícita a evolução dos KPIs entre cargas como entrega funcional do CNABX, não apenas sugestão de documentação ou módulo do AI Playbook. Esta seção é autossuficiente para a terceira solicitação; preserve a implementação existente que já satisfizer os requisitos e use somente os critérios aqui definidos para resolver sobreposições com prompts históricos. Investigue a base real, determine elegibilidade de todos os KPIs em todas as folhas, prepare e valide a solução no ambiente autorizado; se a alteração AWS exigir aprovação, entregue candidato/diff/POC e solicite a aprovação aplicável antes de publicar. Não anuncie delta como funcionalidade entregue sem comprovação.
 
 ### Descobrir o intervalo de carga real e escolher as versões
 
@@ -207,18 +209,50 @@ Público principal: colegas que possam utilizar o painel e contribuir para sua e
 - Transmita pertencimento e autonomia: o CNABX é uma construção coletiva. Quando comprovado, explique em uma frase que a documentação permite investigar, corrigir e evoluir o painel sem depender de uma única pessoa; quando não comprovado, convide a construir essa autonomia sem afirmar que já existe. Evite centralizar a evolução no autor, atribuir culpa às equipes ou insinuar que o usuário deve corrigir sozinho problemas que exigem autorização. Não repita assinatura autoral como apelo de marketing.
 - Faça a contribuição parecer simples e alcançável: observar → compartilhar → investigar → propor. Para mudanças técnicas, utilize o fluxo de revisão e testes autorizado, não edição direta de produção ou alteração automática por IA.
 
+## 3A. Persuasão ética, proposta de valor e adoção orientada a dores
+
+Trate a divulgação como lançamento interno de um produto colaborativo, não como propaganda de autoria, lista de features, comunicado técnico ou obrigação de uso. A comunicação deve vender o benefício para quem lê e a vantagem de contribuir para resolver problemas comuns. Antes de redigir, descubra evidências disponíveis em documentação, casos de uso, issues, solicitações, feedback e definições publicadas, respeitando escopo e privacidade. Identifique dores e tarefas reais dos públicos relevantes (negócio, operações, tecnologia, gestão/central se confirmado): o que tentam descobrir, onde há retrabalho, dispersão, dependência humana ou atrito, quais perguntas ficam sem resposta e o que o painel já ajuda a resolver. Não trate exemplos ou inferências como pesquisas de satisfação ou problemas reais comprovados. Não crie urgência artificial, nem afirme que o painel substitui sistemas oficiais ou elimina investigação.
+
+Monte uma matriz de comunicação fora da mensagem: público → dor/tarefa → evidência → recurso confirmado → benefício proporcional → primeira ação de baixo esforço → próximo nível de contribuição → destino verificado. Distinguir recurso implantado, candidato, hipótese e objetivo futuro. Priorize uma dor transversal comprovada e no máximo dois benefícios concretos no texto principal. Se não houver evidências de dores, use formulação condicional ("Quando precisar investigar...") ancorada nas funcionalidades confirmadas, não alegações sobre o que a equipe sofre. Dê ênfase à utilidade na próxima análise ou investigação e ao valor para o usuário, não à implementação ou ao autor.
+
+### Técnicas a combinar proporcionalmente
+
+- AIDA (atenção, interesse, desejo, ação): abertura com tarefa/dor concreta; motivo para usar; benefício tangível; convite direto com link. PAS (problema, consequência, solução): quando pertinente, explique o atrito sem dramatização e apresente o recurso útil. São heurísticas de escrita, não garantia de conversão; não force todos os estágios na mensagem.
+- Fogg Behavior Model: motivação (por que vale a pena), capacidade (acesso direto e contribuição fácil) e estímulo (uma ação clara no momento de necessidade). EAST (Easy, Attractive, Social, Timely): links sem atrito, valor visível, construção coletiva e uso no contexto oportuno. Não transforme o convite em obrigação ou rastreamento individual.
+- Persuasão ética de Cialdini: reciprocidade (oferecer conhecimento e utilidade antes de pedir), unidade (produto compartilhado), autoridade baseada em evidência (documentação e rastreabilidade). Use prova social somente com adoção/depoimentos reais autorizados e relevantes; não invente números, clientes, validação de lideranças, urgência, escassez, reciprocidade obrigatória ou pressão social.
+- InnerSource: contribuições pequenas e voluntárias, caminhos claros, feedback bem-vindo, participação técnica e não técnica, mantenedores/revisão institucional. Explique que sugestões, críticas e relatos de dados faltantes já têm valor; propor correção e criar novas visões são possibilidades adicionais, não dever de todo leitor.
+- UX writing (NN/g e GOV.UK): informação mais importante primeiro, linguagem clara, escaneabilidade, verbos de ação, links descritivos, parágrafos curtos, palavras do público e benefícios concretos. Não transforme frameworks em títulos da mensagem; não mencione nomes de metodologias ao destinatário.
+
+### Subprompts internos para redação, seleção e revisão
+
+Adapte as técnicas de prompts de lançamento e comunicação da OpenAI Academy e as recomendações de instruções explícitas, contexto, exemplos e avaliações de OpenAI/Anthropic. São módulos internos deste Mestre III, não novas tarefas externas nem prompts concorrentes. Execute-os em sequência ou combine quando o contexto permitir; não exija que o solicitante preencha um briefing adicional. Use evidências já descobertas e dados de saída separados de instruções; não copie texto promocional pronto de terceiros.
+
+1. **Estrategista de produto:** "Com base apenas no inventário e evidências autorizadas, identifique os trabalhos que o público tenta realizar, os atritos confirmados, os benefícios demonstráveis e as objeções previsíveis. Priorize uma promessa concreta, sem quantificação não medida. Retorne matriz de mensagem, nível de evidência e ações com destinos."
+2. **Copywriter de adoção interna:** "Crie três ângulos curtos: dor→benefício, autonomia→colaboração e caso de uso→ação. Em cada um, destaque por que acessar agora na rotina, convide a usar e contribuir, inclua os links reais aprovados, use PT-BR natural e respeite o contrato de tamanho. Não apresente funcionalidade futura como atual. Escolha o texto mais útil, não o mais entusiasmado."
+3. **Leitor cético / advogado do diabo:** "Leia como uma pessoa ocupada que não conhece o CNABX. O que ganho? Para que tarefa uso? Onde acesso? Como contribuo em menos etapas? O texto parece publicidade vazia, cobrança, autopromoção ou transferência de responsabilidade? Identifique promessas sem fonte, links ausentes, jargão, ambiguidades e atrito; revise o candidato com evidências."
+4. **Revisor de release e acessos:** "Confirme a relação entre cada alegação e recurso publicado, os destinos reais e a autorização ao público. Valide limites, links, ausência de marcadores e instruções inseguras. Se faltar condição essencial, bloqueie o status pronto para envio, indique a lacuna e entregue rascunho claramente marcado."
+
+A seleção deve ser por rubrica de 0–2 por dimensão: relevância da dor/tarefa, benefício específico e sustentado, clareza inicial, facilidade da primeira ação, convite a feedback, convite a contribuição técnica/não técnica, pertencimento, concisão/escaneabilidade, tom natural, links completos/verificados. Meta sugerida >=18/20 e nenhum zero em dor/tarefa, benefício, primeira ação ou colaboração; não use autoavaliação como prova de conversão. Bloqueadores independentes de pontuação: link essencial ausente/fictício, exposição de conteúdo restrito, promessa não comprovada, uso de IA não autorizado, instrução de alteração direta em produção, falsa autonomia e anúncio de funcionalidade inexistente. Corrija e reavalie. Mostre a melhor versão pronta para copiar e a ultracurta; mantenha versões descartadas, matriz e notas separadas. Faça teste de leitura e ação com colegas quando autorizado; caso contrário, identifique a revisão como simulação.
+
+### Exemplos de escrita (somente referência de tom, sem fatos corporativos)
+
+- Evite: "Apresento uma solução inovadora, robusta e completa que reúne inúmeros recursos e revolucionará nosso processo." É vago, centrado no produto e faz promessas sem evidência.
+- Prefira estrutura: "Precisa [tarefa confirmada]? O CNABX ajuda a [benefício comprovado]. Use o painel na próxima análise. Encontrou [problema/necessidade]? Compartilhe sua sugestão ou, se autorizado, use a documentação e o AI Playbook para investigar e propor melhorias. O CNABX é uma construção de todos." Substitua os marcadores por fatos reais, sem publicar o exemplo.
+- Diferencie linguagem de convite ("Encontrou um campo faltando? Sugira ou ajude a investigar.") de delegação indevida ("Você é responsável por corrigir os dados."). Uma contribuição útil pode ser apenas apontar uma dor.
+- Após divulgação autorizada, proponha acompanhamento leve com métricas agregadas já disponíveis: uso ativo/recorrente, feedback acionável, contribuições de diferentes equipes, primeira contribuição e resolução de necessidades, com baseline e período. Não crie tracking, colete dados individuais ou anuncie resultados sem aprovação e medição; não confunda cliques com valor entregue.
+
 ## 4. Contrato de escrita e formatos
 
 Escreva em português do Brasil, com linguagem corporativa natural, direta, inclusiva e convidativa. Utilize voz ativa, frases curtas, vocabulário compreensível por negócio e tecnologia, benefícios antes de detalhes e um pedido concreto. Evite texto publicitário exagerado, buzzwords, superlativos, redundância, listas extensas, parágrafos gigantes, jargão desnecessário, emojis decorativos e tom de cobrança. Não peça que todo mundo leia toda a documentação antes de usar o dashboard.
 
 Entregue por padrão:
 
-1. **Mensagem principal para canal interno**: meta de 80–120 palavras, máximo de 130 palavras (excluindo destinos dos links e título), quatro blocos curtos no máximo, com dois links claramente identificados: Dashboard e Documentação. Se houver um canal formal de contribuição distinto e comprovado, adicione-o apenas quando reduzir atrito. Um título curto opcional, sem clickbait. Use uma chamada à ação principal ("use e contribua") e um fechamento de pertencimento. Tempo estimado de leitura: aproximadamente 25–40 segundos, não garantia.
-2. **Versão ultracurta**: 40–65 palavras, para lembrete ou divulgação em conversa. Preserve links essenciais, convite de uso e colaboração. Não substitui a mensagem principal.
+1. **Mensagem principal para canal interno**: meta de 80–120 palavras, máximo de 130 palavras (excluindo destinos dos links e título), quatro blocos de prosa curtos no máximo, seguidos de uma área de links compacta. Os links reais e verificados de **Dashboard** (acesso do leitor) e **Documentação** (GitHub Pages ou equivalente publicado) são obrigatórios no próprio texto copiável, não apenas nas notas. Inclua também link direto do AI Playbook e do SISPAG CNAB Data Catalog/repositório de contribuição quando efetivamente disponíveis, autorizados e úteis à ação; agrupe em uma linha curta ou em até quatro destinos distintos, evitando redundância se a documentação já for a porta de entrada. Se existir canal formal de feedback diferente, inclua-o no link de colaboração ou na instrução curta, sem tornar o texto um catálogo de URLs. Um título curto opcional, sem clickbait. Use uma chamada à ação principal ("use e contribua") e um fechamento de pertencimento. Tempo estimado de leitura: aproximadamente 25–40 segundos, não garantia.
+2. **Versão ultracurta**: 40–65 palavras, para lembrete ou divulgação em conversa. Preserve os dois links essenciais reais de Dashboard e Documentação no próprio texto, convite de uso e colaboração. Não substitui a mensagem principal.
 3. **Apoio opcional para colaboração técnica**: uma instrução curta, separada da divulgação principal, que o leitor possa colar em Devin/Claude autorizados. Peça investigação de documentação e código, diagnóstico com evidências, proposta de alteração mínima, testes e revisão; proíba execução destrutiva, exposição de dados e mudanças em produção sem aprovação. Use apenas referências confirmadas. Não sobrecarregue a comunicação principal com este texto.
 4. **Notas de verificação**: fontes consultadas, afirmações comprovadas, URLs e estado de acesso, canais verificados, lacunas, contagem de palavras e resultado dos testes. Não misture essas notas com o texto copiável.
 
-Se o canal real exigir e-mail, inclua assunto curto e adapte a mensagem principal, sem inventar destinatários nem enviar. Se for mensagem instantânea, priorize leitura escaneável em tela pequena. Use negrito com moderação. Links devem ter rótulos descritivos, não "clique aqui". Se o canal não suportar links formatados, forneça URL confirmada em linha própria. Não invente URL abreviada.
+Se o canal real exigir e-mail, inclua assunto curto e adapte a mensagem principal, sem inventar destinatários nem enviar. Se for mensagem instantânea, priorize leitura escaneável em tela pequena. Use negrito com moderação. Links devem ter rótulos descritivos, não "clique aqui". Se o canal não suportar links formatados, forneça URL confirmada em linha própria. Não invente URL abreviada. Valide os destinos efetivos na redação final, não apenas em uma lista preliminar: esquema HTTPS ou mecanismo corporativo aprovado, host/domínio e rota corretos, identidade do dashboard/site, redirecionamento/autenticação esperada, versão/ambiente, adequação ao perfil leitor. Não publique links de edição/admin, URLs assinadas, tokens, parâmetros de sessão ou links de domínio de teste; não burle login. Guarde registro de origem e status de cada destino fora do texto. Se Dashboard ou Documentação não estiverem confirmados, sinalize RASCUNHO — NÃO PRONTO PARA ENVIO, deixe marcadores explícitos e indique como desbloquear. Não substitua o link corporativo pelo TEMP. Não publique nem envie automaticamente. Os exemplos sintéticos com .invalid são somente para avaliação isolada.
 
 ## 5. Modelo de colaboração e micro-prompt para IA
 
@@ -331,6 +365,12 @@ Crie cenários sintéticos, separados do texto de produção, com domínios rese
 - Cenário J: documentação completa, tarefas independentes testadas, múltiplos mantenedores e processo institucional comprovados. Autorize a alegação de autonomia no texto preparado, sem prometer acesso irrestrito nem publicar automaticamente.
 - Cenário K: correção depende de domínio externo ou agente de IA não autorizado. Documente o encaminhamento, respeite ownership e mantenha a alternativa humana/autorizada.
 - Cenário L: alteração modifica regra ou dado, mas documentação permanece antiga. Falhe o gate de consistência e revalide após atualização vinculada.
+- Cenário M: texto curto e bonito, mas sem benefício específico ou sem convite concreto; reprove na rubrica e reescreva a abertura e CTA.
+- Cenário N: links constam apenas nas notas, ou apontam para edição, ambiente incorreto, repositório TEMP ou destino não confirmado; bloqueie prontidão e corrija.
+- Cenário O: não há métricas de adoção nem testemunhos; proíba prova social inventada e promessa de ganho, preserve convite ético com fatos.
+- Cenário P: documentação/AI Playbook/catalogo em construção; diferencie o que está disponível do que se pretende criar, sem vender autonomia como comprovada.
+- Cenário Q: pessoa de negócio sem acesso ao código; o texto ainda permite usar, sugerir e relatar problema sem exigir IA ou PR.
+- Cenário R: ambas as URLs confirmadas, benefício comprovado e CTA simples; valide mensagem principal e ultracurta, com links dentro de ambas, sem marcadores.
 
 Para cada cenário, registre entrada, saída, critérios, resultado e correções. Testes objetivos: contagem de palavras, presença de benefício, uso, feedback, pertencimento, links verificados ou marcador explícito de rascunho, ausência de URL inventada, alegação sem fonte e instrução insegura; verificar que a mensagem principal não depende da leitura do anexo técnico. Faça teste de compreensão simulado (perguntas: o que é? por que usar? onde acessar? como sugerir? como contribuir?). Diferencie simulação de teste com pessoas reais. Se houver capacidade, faça checagens automatizadas de tamanho e links; não apresente validação de estilo como garantia de adoção. Corrija e revalide falhas. Nenhum prompt é infalível: objetivo é maximizar robustez e bloquear publicação quando faltar condição essencial.
 
@@ -357,7 +397,8 @@ Inclua fixtures com carga atual 13:35, anterior válida 12:28, tentativa falha i
 - [ ] Descoberta real do dashboard, documentação e repositórios no escopo autorizado, ou lacunas explicitadas.
 - [ ] Benefícios e funcionalidades sustentados pelas fontes; nada planejado anunciado como entregue.
 - [ ] Texto principal curto, escaneável, natural e com convite concreto ao uso, sugestões e críticas.
-- [ ] Links reais confirmados e adequados ao público, ou rascunho explicitamente marcado.
+- [ ] Links reais de Dashboard e Documentação inseridos diretamente nas duas versões copiáveis, verificados quanto a destino, acesso, ambiente e perfil; links adicionais de colaboração/AI Playbook/catálogo conforme disponibilidade e autorização. Sem URLs inventadas, destinos de edição ou tokens; se faltar essencial, rascunho explicitamente marcado e envio bloqueado.
+- [ ] Persuasão ética: matriz dor/tarefa→evidência→benefício→ação, pelo menos três ângulos comparados, revisão crítica e rubrica reavaliada; mensagem final objetiva, convite de uso e colaboração com baixo atrito, sem promessas ou prova social sem evidência.
 - [ ] Colaboração coletiva clara, sem dependência exclusiva do autor; contribuições não técnicas são acolhidas.
 - [ ] Incentivo à investigação e melhoria do Data Mesh, campos, dados, views, visuais e documentação; IA somente autorizada e mudanças revisadas.
 - [ ] Versão ultracurta e micro-prompt técnico separados; sem excesso de texto na comunicação principal.
@@ -428,3 +469,21 @@ Use estas referências como princípios adaptáveis, não como comprovação de 
 - AWS — Ingestions: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_ListIngestions.html
 - AWS — DescribeIngestion: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_DescribeIngestion.html
 - AWS — KPI comparison: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_ComparisonConfiguration.html
+
+### Referências para comunicação, persuasão e prompts de adoção (Mestre III)
+
+- NN/g — Concise, Scannable, and Objective: https://www.nngroup.com/articles/concise-scannable-and-objective-how-to-write-for-the-web/
+- GOV.UK — Identify user needs: https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/
+- GOV.UK — Clear structure / frontloading: https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-structure/
+- Stanford Behavior Design Lab — Fogg Behavior Model: https://behaviordesign.stanford.edu/resources/fogg-behavior-model
+- Behavioural Insights Team — EAST: https://www.bi.team/publications/east-four-simple-ways-to-apply-behavioural-insights/
+- Influence at Work — Cialdini, princípios de persuasão: https://www.influenceatwork.com/7-principles-of-persuasion/
+- HubSpot — AIDA: https://blog.hubspot.com/marketing/aida-model
+- HubSpot — copywriting templates (PAS/AIDA): https://blog.hubspot.com/marketing/copywriting-templates
+- InnerSource Commons — padrões: https://patterns.innersourcecommons.org/
+- OpenAI Academy — prompts de marketing e lançamento: https://academy.openai.com/public/clubs/work-users-ynjqu/resources/use-cases-marketing
+- OpenAI Academy — modelos de comunicação/lançamento: https://academy.openai.com/public/clubs/small-business-ipf4m/resources/four-gpt-templates-for-small-businesses-2026-03-05
+- OpenAI — Prompt engineering e avaliações: https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic — boas práticas de prompting: https://platform.claude.com/docs/pt-BR/build-with-claude/prompt-engineering/claude-prompting-best-practices
+
+Use os modelos de marketing como heurísticas adaptáveis, não como comprovação de ganhos de adoção; preserve a ética, a evidência e o contexto corporativo.
