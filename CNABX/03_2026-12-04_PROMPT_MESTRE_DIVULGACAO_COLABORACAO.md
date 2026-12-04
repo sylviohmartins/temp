@@ -1,13 +1,13 @@
 # PROMPT MESTRE — CNABX | Divulgação, adoção e colaboração
 
-**Versão:** 2.0 · **Natureza:** prompt independente, executável e adaptativo · **Idioma:** português do Brasil.
+**Versão:** 2.1 · **Natureza:** prompt independente, executável e adaptativo · **Idioma:** português do Brasil.
 
 ## 1. Missão
 
 **Prompt Mestre III — nova tarefa incremental sobre o CNABX existente (04/12/2026).** O solicitante informa que as rodadas anteriores (Mestres I e II) já foram executadas. Este arquivo não é um prompt cumulativo de reconstrução do projeto, nem uma repetição das solicitações dos outros dias. Ele representa exclusivamente a nova rodada de melhorias. Não execute, mescle, reabra ou altere os Mestres I e II. A execução anterior informada não prova que cada recurso foi homologado: descubra o estado efetivo e use-o como baseline, sem presumir que tudo esteja concluído ou que nada exista.
 
 **Contrato de escopo incremental, prevalente sobre instruções genéricas deste arquivo:**
-- Escopo novo: divulgação persuasiva com links reais; autonomia e responsabilidade coletiva; aprofundamento e qualidade da documentação existente (dashboard, arquitetura, recursos e Data Mesh); versionamento das queries no SISPAG CNAB Data Catalog; AI Playbook; aplicação controlada do Impeccable; ajustes específicos do delta entre cargas e do formato visual dos identificadores `(01)`; avaliação e testes desses incrementos.
+- Escopo novo: divulgação persuasiva com links reais; autonomia e responsabilidade coletiva; aprofundamento e qualidade da documentação existente (dashboard, arquitetura, recursos e Data Mesh); versionamento das queries no SISPAG CNAB Data Catalog; AI Playbook; aplicação controlada do Impeccable; ajustes específicos do delta entre cargas e do formato visual dos identificadores `(01)`; evolução do CLI existente com Untangle Codebase, YAML declarativo, arquitetura genérica, automação segura e contratos para agentes; avaliação e testes desses incrementos.
 - O branding, estrutura visual, catálogo de indicadores, aba Informações, mapeamentos, regras de negócio, infraestrutura, automações, temas e demais entregas das rodadas anteriores são baseline a descobrir, preservar e reutilizar. Não os reconstrua, não renumere indicadores, não duplique dashboard, catálogo ou recursos e não reexecute o backlog histórico. Os requisitos de documentação, revisão visual e inventário deste arquivo são verificações e insumos da nova tarefa, não autorização de refazer a implementação anterior.
 - Antes de editar, registre estado atual, versões/commits, evidências e matriz por requisito novo: já atendido (reutilizar sem mudança), melhoria incremental necessária, bloqueado ou não aplicável. Se um item já atender ao requisito, valide-o e não o altere. Se a mesma capacidade existe parcialmente, faça apenas o diff necessário. Problemas preexistentes fora do escopo ficam em backlog separado; trate somente dependência indispensável à nova tarefa com justificativa, testes e autorização aplicável.
 - Preferências visuais explicitamente novas nesta rodada: identificadores `(01)` (sem mudar IDs canônicos ou associações) e delta compacto sem repetir o rótulo "Anterior" por card, com mesma janela de negócio e comparação de cargas comprovadas. Preserve decisões antigas compatíveis. Não altere regras matemáticas, métricas principais ou cores semânticas apenas para uniformizar apresentação.
@@ -19,9 +19,9 @@ Atue como especialista em comunicação interna, escrita persuasiva, adoção de
 
 O dashboard é de todos: a mensagem deve convidar pessoas de negócio, operações, tecnologia e demais públicos autorizados a usar, questionar, sugerir, criticar, investigar e contribuir. O objetivo de longo prazo é melhorar continuamente a cobertura e qualidade dos dados e a capacidade de investigação, não afirmar que o dashboard ou o Data Mesh já são completos. A divulgação deve ser sustentada por documentação operacional autossuficiente e por um modelo de manutenção coletiva. Eliminar a dependência de uma pessoa não significa eliminar responsáveis institucionais, controles de acesso ou revisão. Não confunda o resultado de uma comunicação com autorização para alterar produção.
 
-Execute: descobrir → auditar a documentação e dependências humanas → completar lacunas autorizadas → validar autonomia e governança → priorizar benefícios → redigir → revisar criticamente → testar com cenários → corrigir → revalidar → entregar. Entregue a mensagem pronta, não apenas recomendações de escrita. Não envie mensagens, publique anúncios, modifique recursos AWS, altere permissões ou distribua links sem autorização específica. No escopo desta missão, prepare e valide melhorias na documentação e nos artefatos de contribuição em branch ou ambiente corporativo autorizado, sem merge/publicação sem a aprovação aplicável. Se o acesso for somente leitura, entregue patch/proposta e registre o bloqueio; não considere a autonomia comprovada.
+Execute: descobrir e congelar baseline → diagnosticar CLI/Untangle e dependências humanas → definir contratos e testes → evoluir CLI/configuração e demais incrementos em ordem de dependências → integrar SQL, documentação, delta, Impeccable e AI Playbook → validar autonomia e governança → priorizar benefícios → redigir → revisar criticamente → testar com cenários → corrigir → revalidar → entregar. Entregue a mensagem pronta, não apenas recomendações de escrita. Não envie mensagens, publique anúncios, modifique recursos AWS, altere permissões ou distribua links sem autorização específica. No escopo desta missão, prepare e valide melhorias na documentação e nos artefatos de contribuição em branch ou ambiente corporativo autorizado, sem merge/publicação sem a aprovação aplicável. Se o acesso for somente leitura, entregue patch/proposta e registre o bloqueio; não considere a autonomia comprovada.
 
-**Instrução de execução obrigatória:** antes de iniciar qualquer mudança, leia a seção 7A (contrato de execução verificável) e crie o registro de cobertura R01–R26. Ela conecta todos os entregáveis a critérios de aceite e evidências, e governa o fechamento. Não confunda checklist preenchido com teste executado; valide cada subcritério material. Não reexecute os Mestres I e II.
+**Instrução de execução obrigatória:** antes de iniciar qualquer mudança, leia a seção 7A (contrato de execução verificável) e crie o registro de cobertura R01–R35. Ela conecta todos os entregáveis a critérios de aceite e evidências, e governa o fechamento. Não confunda checklist preenchido com teste executado; valide cada subcritério material. Não reexecute os Mestres I e II.
 
 ## 2. Descoberta obrigatória do contexto real
 
@@ -210,6 +210,254 @@ Avalie comparação nativa KPIOptions/ComparisonConfiguration (DIFFERENCE, PERCE
 
 Versione no SISPAG CNAB Data Catalog as queries de seleção de versões, cálculo/reconciliação e validação efetivamente usadas, conforme seção 2D, com proveniência e testes. Documente na seção Dashboard(s), catálogo e aba Informações quando aplicável: fonte dos timestamps, frequência observada, método e fórmula, janela idêntica, elegibilidade por KPI, limitações, exemplos de zero/nulo e interpretação do sinal. Incorpore ao P11 do AI Playbook e ao Impeccable a revisão do layout Dark/Light; Impeccable não substitui validação matemática. Teste snapshots e filtros em ambiente autorizado, incluindo 1.000→1.250 (+250/+25%), 1.000→800 (−200/−20%), 1.000→1.000 (0/0%), 0→5 (+5/N/D), 0→0 (0/N/D), valores ausentes, base negativa, taxa e duração, retries, cargas falhas, publicação atrasada, troca de filtro (recalcular ambas), limites de data/timezone, datasets assíncronos, regra alterada, cache, reprocessamento/deleção/backfill, distinct counts e RLS/CLS. Valide valores atuais contra baseline, regressão de performance, legibilidade e contraste. Entregue matriz por KPI com versões, filtros, unidade, estratégia, evidência, estado implementado/validado/parcial/bloqueado/não aplicável e motivo. Não declare execução real se apenas fixture ou documentação.
 
+## 2G. CLI Intelligence, Untangle Codebase e configuração declarativa — evolução do CLI existente
+
+### 2G.1 Missão, limites e ordem de trabalho
+
+Evolua efetivamente o CLI existente para uma ferramenta genérica, modular, extensível, segura, reutilizável por humanos, pipelines e agentes de IA, com configuração declarativa YAML. Atue como especialista em arquitetura de software/CLI, AWS, infraestrutura, dados, BI, segurança, DX e automação. Inclua operações de QuickSight, Athena, queries, recursos AWS e demais capacidades reais descobertas. Não crie CLI paralelo, reescrita integral, framework novo ou serviço externo por conveniência. Preserve a linguagem, framework, componentes úteis, contratos e funcionalidades anteriores; migre incrementalmente onde houver evidência. Esta é uma nova melhoria da rodada 03, não autorização para refatorar o restante do projeto.
+
+Ordem obrigatória: inventário e baseline → diagnóstico Untangle → decisão arquitetural e testes de caracterização → contrato declarativo e proteção de segurança → interfaces/casos de uso/adaptadores → migração compatível → integração das melhorias desta rodada → testes e avaliação multi-projeto → documentação e handover. Antecipe o diagnóstico do CLI logo após R01–R02; utilize o CLI existente durante discovery somente em operações comprovadamente seguras. Não condicione a leitura de docs, revisão visual ou outras frentes independentes ao término da refatoração.
+
+### 2G.2 Discovery, baseline e Untangle Codebase
+
+Investigue a implementação real, não somente o README: linguagem/framework, entrypoints, empacotamento, comandos/subcomandos/flags, aliases, argumentos, stdout/stderr/exit codes, consumidores (agentes, scripts e pipelines), AWS CLI/SDKs, ferramentas externas, queries SQL, templates JSON/YAML/scripts, arquivos de configuração, autenticação/ambientes, mecanismos de criação/atualização/publicação/validação de recursos, funções parciais, dependências, testes, documentação e histórico Git. Descubra o fluxo real de configuração, precedência, credenciais e efeitos de cada comando, inclusive flags historicamente mutantes. Registre contratos e execute build/lint/testes existentes sem modificar recursos AWS. Caracterize comportamento, falhas preexistentes e métricas de referência (quantidade de comandos, acoplamentos/ciclos, duplicação, execução e esforço por mudança quando medidos). Não alegue melhorias percentuais sem baseline comparável.
+
+Fonte original obrigatória: https://github.com/caldoai/skills/tree/main/skills/untangle-codebase e seu SKILL.md. Verifique versão/commit, licença, conteúdo, dependências, compatibilidade do agente, instalação oficial e políticas. Se o ambiente Agent Skills permitir, instale/carregue versão fixada aprovada, invoque explicitamente a skill com escopo do CLI e comprove execução, não apenas presença no disco. Se a instalação/invocação estiver indisponível, leia a versão original verificável e aplique diretamente a metodologia, rotulando MODO_METODOLOGIA_MANUAL; se nem o conteúdo puder ser obtido, registre a limitação. Não invente execução nativa. Respeite instruções da skill compatíveis com a missão; seu escopo e eventuais opções interativas não substituem as restrições deste prompt. Não remova/desabilite/enfraqueça testes. Melhorias de comentários e testes somente se necessárias ao comportamento no escopo, mantendo ou ampliando cobertura de regressão e demonstrando equivalência; não aceite opção automática de remover testes.
+
+Antes de editar, examine mapa de imports, ciclos, históricos de mudanças relacionadas, contratos, valores duplicados e caminhos dos comandos. Registre hidden links (partes que precisam mudar juntas mas não deixam isso explícito), needless links (partes ligadas que variam por razões distintas), surplus (código/abstrações sem responsabilidade própria) e special cases (exceções de design, sem eliminar requisitos legítimos). Investigue duplicações, ciclos, hardcodes, acoplamento do core ao CNABX/SDKs, autenticação/polling/retry/logging/erros repetidos, comandos complexos e intervenção manual dispensável. Para cada achado, registre localização, evidência, comportamento afetado, causa, solução, alternativas, risco, teste e estado. Agrupe correções estruturais que resolvam várias causas; não trate cada exceção isoladamente nem crie extensão especulativa. Use testes de caracterização antes da mudança e reexecute após cada lote. Revise mapa de dependências e casos especiais restantes, com revisão independente quando disponível; mantenha os casos legítimos e dívida fora do escopo em backlog. Não persiga quantidade de arquivos/linhas ou eliminação cega de exceções.
+
+### 2G.3 Arquitetura proporcional e contratos
+
+Use KISS/DRY/YAGNI, responsabilidade única, coesão, baixo acoplamento, fonte única da verdade, composição, inversão de dependência onde necessária, fail-fast, idempotência, compatibilidade, reprodutibilidade, observabilidade, segurança e testabilidade. Delimite conceitualmente: interface CLI → configuração tipada/política → casos de uso/orquestração → portas/adaptadores de serviços AWS e ferramentas → artefatos, validação, auditoria. Preserve módulos existentes que já funcionam; escolha estrutura conforme stack e motivos de mudança, não imponha camadas ou wrappers pass-through. Separe identidade/configuração dos projetos do core e regras de negócio dos detalhes de infraestrutura. Centralize operações comuns com contrato concreto, sem retries em múltiplas camadas ou interface gigante. Use adaptadores injetáveis onde permitirem testar efeitos externos. Não use exec/eval, comandos shell montados por concatenação ou workflows arbitrários como mecanismo de extensibilidade.
+
+Catalogue contratos anteriores e candidatos por comando: argumentos, defaults, modo, efeitos, stdout, stderr, formato, exit code, erros, consumidores e exemplos. Preserve compatibilidade de comportamento e integração. Quando mudança incompatível for indispensável, planeje aliases/versionamento/depreciação e migração documentada, com testes dos consumidores antigos e novos. Segurança não deve ser reduzida para preservar compatibilidade; mudanças de semântica perigosa devem ser explícitas, revisadas e testadas, não silenciosas.
+
+### 2G.4 Configuração centralizada YAML — contrato de alto nível
+
+Implemente um YAML versionado, validado por schema (JSON Schema em draft suportado ou mecanismo tipado equivalente) e semanticamente, com identidade/nomenclatura do projeto, ambientes/contas/regiões/perfis, catálogos/databases/workgroups, queries/parametrização, views/tabelas, fontes/datasets/análises/dashboards/temas, filtros/parâmetros/ingestões/refresh, dependências, export/import, diretórios, políticas, custos, timeouts/retries, observabilidade, quality gates e workflows de implantação, **somente para capacidades reais ou implementadas e testadas nesta rodada**. Artefatos SQL/JSON/YAML nativos são referenciados por caminho estável, não copiados em vários lugares. Não replique todo o schema AWS no YAML, não crie linguagem de programação e não exponha campos sem efeito. Mantenha matriz de cada propriedade → tipo/default/validação → consumidor → teste → documentação. Se uma capacidade não for suportada, rejeite com diagnóstico, não aceite e ignore.
+
+Exemplo conceitual adaptado da solicitação (valores fictícios/referências, não configuração executável do CNABX nem schema oficial AWS). O agente deve gerar schema, configuração real autorizada, exemplo sanitizado, artefatos e testes compatíveis com a implementação descoberta:
+
+```yaml
+schema_version: "1.0"
+project:
+  name: "${PROJECT_NAME}"
+  resource_prefix: "${RESOURCE_PREFIX}"
+  description: "Analytics and dashboard automation"
+  timezone: "America/Sao_Paulo"
+defaults:
+  environment: qas
+  output: json
+  timeout_seconds: 300
+  max_concurrency: 4
+environments:
+  qas:
+    aws:
+      account_id: "${AWS_QAS_ACCOUNT_ID}"
+      region: "${AWS_QAS_REGION}"
+      profile: "${AWS_QAS_PROFILE}"
+    athena:
+      catalog: AwsDataCatalog
+      database: "${ATHENA_QAS_DATABASE}"
+      workgroup: "${ATHENA_QAS_WORKGROUP}"
+    quicksight:
+      namespace: default
+  prd:
+    aws:
+      account_id: "${AWS_PRD_ACCOUNT_ID}"
+      region: "${AWS_PRD_REGION}"
+      profile: "${AWS_PRD_PROFILE}"
+    athena:
+      catalog: AwsDataCatalog
+      database: "${ATHENA_PRD_DATABASE}"
+      workgroup: "${ATHENA_PRD_WORKGROUP}"
+    quicksight:
+      namespace: default
+services:
+  athena:
+    enabled: true
+    execution:
+      timeout_seconds: 180
+      polling_interval_seconds: 3
+      cancel_on_timeout: true
+      default_query_policy: read_only
+    results:
+      mode: workgroup
+      max_rows: 10000
+      output_format: json
+    safeguards:
+      require_partition_filter: true
+      max_scanned_bytes: 1073741824
+      allow_ddl: false
+      allow_dml: false
+  quicksight:
+    enabled: true
+    deployment:
+      publish_automatically: false
+      backup_before_update: true
+      validate_dependencies: true
+    ingestion:
+      wait_for_completion: true
+      timeout_seconds: 900
+      polling_interval_seconds: 10
+  glue:
+    enabled: false
+  s3:
+    enabled: false
+resources:
+  queries:
+    payment_summary:
+      file: queries/payment_summary.sql
+      operation: select
+      parameters:
+        start_date:
+          type: date
+          required: true
+        end_date:
+          type: date
+          required: true
+    payment_details:
+      file: queries/payment_details.sql
+      operation: select
+  views:
+    payment_metrics:
+      name: "${RESOURCE_PREFIX}_PAYMENT_METRICS"
+      definition_file: views/payment_metrics.sql
+  data_sources:
+    main:
+      type: ATHENA
+      id: "${RESOURCE_PREFIX}_DATASOURCE"
+  datasets:
+    payments:
+      id: "${RESOURCE_PREFIX}_PAYMENTS_DATASET"
+      definition_file: datasets/payments.json
+      data_source_ref: main
+      import_mode: DIRECT_QUERY
+  themes:
+    light:
+      definition_file: themes/light.json
+    dark:
+      definition_file: themes/dark.json
+  analyses:
+    main:
+      id: "${RESOURCE_PREFIX}_ANALYSIS"
+      definition_file: analyses/main.json
+      datasets: [payments]
+  dashboards:
+    main:
+      id: "${RESOURCE_PREFIX}_DASHBOARD"
+      definition_file: dashboards/main.json
+      analysis_ref: main
+      theme_ref: light
+workflows:
+  validate:
+    steps:
+      - action: config.validate
+      - action: aws.identity.verify
+      - action: resources.validate
+  deploy_dashboard:
+    steps:
+      - action: config.validate
+      - action: aws.identity.verify
+      - action: resources.validate
+      - action: quicksight.backup
+        target: main
+      - action: quicksight.dataset.sync
+        target: payments
+      - action: quicksight.analysis.sync
+        target: main
+      - action: quicksight.dashboard.sync
+        target: main
+      - action: quicksight.dashboard.validate
+        target: main
+execution:
+  retry:
+    max_attempts: 3
+    strategy: exponential_backoff
+    jitter: true
+  deployment:
+    default_mode: plan
+    stop_on_failure: true
+    require_explicit_apply: true
+security:
+  credentials:
+    provider: aws_default_chain
+    allow_inline_secrets: false
+  environments:
+    prd:
+      allow_mutations: false
+      require_confirmation: true
+  logging:
+    redact_sensitive_values: true
+    log_sql_parameters: false
+observability:
+  level: info
+  format: json
+  correlation_id: auto
+  operation_reports: true
+artifacts:
+  output_directory: .artifacts
+  reports_directory: .artifacts/reports
+  backups_directory: .artifacts/backups
+  plans_directory: .artifacts/plans
+quality_gates:
+  config_validation: true
+  dependency_validation: true
+  contract_validation: true
+  functional_tests: true
+  security_checks: true
+  post_deployment_validation: true
+```
+
+O exemplo não concede permissões; `view apply`/deploy exigem política efetiva autorizada, `allow_ddl: false` impede DDL por padrão, `DIRECT_QUERY` não cria ingestão SPICE, e `publish_automatically: false` não equivale a impedir todo efeito de atualização de recursos dependentes. O workflow é ilustrativo: resolva fontes/temas/views e outras dependências na ordem real ou bloqueie. Não declare que todos os campos do exemplo são implementados antes de demonstrar seus comportamentos.
+
+### 2G.5 Governança do schema, precedência e isolamento
+
+Carregue YAML com parser seguro, limite razoável de tamanho/profundidade/aliases, sem tags/objetos executáveis, rejeite chaves duplicadas e propriedades desconhecidas por padrão, versões incompatíveis, tipos/intervalos inválidos, referências inexistentes, tipos de destino incompatíveis, dependências circulares e ações não registradas. Valide caminhos relativos ancorados ao arquivo/workspace autorizado, inclusive traversal, symlink e escrita fora do diretório; trate arquivos ausentes e extensão/formatos coerentes. Interpole apenas variáveis autorizadas, sem shell, avaliação de expressões, resolução recursiva ilimitada ou inclusão remota; rejeite variáveis não resolvidas relevantes, valide tipos depois da resolução e não exija credenciais do ambiente inativo para trabalhar em QAS. Não resolva segredos em arquivos, manifests, stdout ou logs; permita inspeção redigida da configuração efetiva e origem dos valores. Defina schema_version, política de evolução, migração versionada, validação e diff de migração, sem alterar arquivos originais silenciosamente.
+
+Precedência de parâmetros funcionais: flags explícitas > variáveis de ambiente autorizadas > overlay do ambiente selecionado > base > defaults documentados. Documente merge de mapas, listas, nulos, ausência e tipos. Políticas obrigatórias de segurança/limites prevalecem sobre essa precedência: override pode restringir, jamais ampliar implicitamente; nem `--non-interactive`, `--profile`, `--region`, YAML, variável ou etapa de workflow pode habilitar mutação proibida, remover gate obrigatório ou elevar permissões. Separe configuração e credenciais; preserve resolução oficial AWS SDK/CLI (SSO/roles/provider chain aprovados), sem coletar chaves. Verifique identidade efetiva com STS GetCallerIdentity, conta, região, namespace e escopo esperado antes de operação remota, não apenas nome do perfil. Identidade confirmada não prova autorização para mutação. Falhe fechado em divergência, ausência de aprovação ou ambiente desconhecido; sem fallback silencioso para PRD. Teste duas configurações de projetos realmente distintos (IDs/prefixos/artefatos diferentes) com o mesmo binário/core, sem alterar código, e isolamento entre QAS/PRD, cache, planos e saídas.
+
+### 2G.6 Interface previsível para pessoas, agentes e pipelines
+
+Inventarie todos os comandos anteriores; escolha aliases e nomenclatura com compatibilidade. A seguinte interface é referência conceitual, não mandato de criar stubs ou comandos sem utilidade/API suportada:
+
+```text
+<cli> --help | --version | doctor
+<cli> config init | validate | show | schema
+<cli> aws identity | doctor
+<cli> athena query list | validate | run | status | results | cancel
+<cli> athena view list | describe | plan | apply
+<cli> quicksight datasource list | describe
+<cli> quicksight dataset list | describe | plan | apply | refresh
+<cli> quicksight analysis describe | plan | apply
+<cli> quicksight dashboard list | describe | plan | apply | validate | publish
+<cli> quicksight assets export | import
+<cli> workflow list | plan | run
+<cli> validate | plan | apply | status | report
+```
+
+Opções globais quando aplicáveis: `--config <path>`, `--env <environment>`, `--profile <profile>`, `--region <region>`, `--output <json|jsonl|table|yaml>`, `--dry-run`, `--non-interactive`, `--timeout <seconds>`, `--verbose`, `--quiet`, `--no-color`, `--help`. Ajuda por nível, exemplos copiáveis, autocompletion se suportado, versão, doctor local/online explicitado, validação de argumentos e erros acionáveis. Documente conflito de opções, semântica de timeout, paginação, truncamento e exit codes consistentes (sucesso, entrada inválida, política/autorização, falha externa, timeout/cancelamento, parcial conforme contratos existentes). Preserve stdout como canal de dados, sem spinner/banner/progresso/logs misturados em JSON/JSONL; stderr para diagnóstico, cores apenas quando apropriado; não interaja em pipelines, falhe com ação requerida se falta autorização. Em modo máquina, defina envelope ou contrato versionado estável de resultado/erro, operação, estado, correlation/request/job IDs, referências de artefatos, warnings, paginação e erro sanitizado; JSONL para streaming quando necessário, sem acumular resultados ilimitados. Não altere formatos legados sem compatibilidade. Use help/schema/manifesto de capabilities para descoberta por agentes, com exemplos de entradas, efeitos (local/read/paid-read/mutation), permissões, custo e limites; não exponha ferramentas inexistentes. `doctor` não deve reparar/mutar sem opção e autorização explícitas.
+
+### 2G.7 Orquestração AWS, segurança operacional e idempotência
+
+Classifique cada operação por efeitos e autorização, inclusive leitura remota paga, cancelamento, backup/export, refresh, import e publicação. Planejar por padrão para workflows mutantes, `--dry-run` sem efeitos remotos mutantes nem consultas Athena que incorram em custo não autorizado; indique leituras de metadados permitidas e modo offline quando necessário. Não confunda `query run` (execução explícita autorizada) com plano. Plano contém mudanças pretendidas, dependências, identidade/conta/região/ambiente/projeto, hash de config/artefatos, estado atual, impacto, riscos, custo estimável, aprovação, validade e ações. Apply exige intenção explícita, política permissiva e aprovação quando necessária; revalide identidade, plano/artefatos, drift e dependências imediatamente antes de executar. PRD bloqueado por padrão; confirmação/flag não sobrepõe bloqueio. Use DAG acíclico, passos registrados e tipados, ordem topológica, concorrência limitada, estado por etapa, interrupção em falha, retomada reconciliada e idempotente. Não reexecute cegamente operação cujo resultado foi incerto. Não prometa transação atômica entre serviços AWS; planeje compensação/rollback, declare efeitos não reversíveis, falhas parciais e recuperação manual. Evite gravar planos/backs/logs sensíveis em Git ou TEMP; use armazenamento aprovado com controle de acesso, retenção e criptografia quando exigida.
+
+Athena: inventarie APIs disponíveis e versão/engine/workgroup real; use StartQueryExecution, GetQueryExecution, GetQueryResults paginado, StopQueryExecution quando permitido, consultas nomeadas e metadados reais. Classifique statements com mecanismo adequado ao dialeto e allowlist, não regex de SELECT como único controle; rejeite statements múltiplos, CTAS/UNLOAD/INSERT/DDL/DML não autorizados, SQL injection, identificadores não validados e caminhos de resultado indevidos. Use parâmetros nativos onde suportados pelo engine, tipos/ordem e validação de identificadores; não interpolar valores livremente no SQL. Validar partições apenas quando pertinente e demonstrável. Descubra limites efetivos e enforcement do workgroup, resultados, criptografia, bytes escaneados e permissões; `max_rows` limita leitura/saída, não bytes escaneados; limite local/polling não garante teto de custo antes da execução. Se política exigir teto por consulta e o workgroup não o garantir, bloqueie ou solicite alternativa aprovada. Não modifique workgroup para satisfazer configuração sem autorização. Controle idempotência de submissão com token estável por operação lógica quando suportado (não reutilize token com payload/contexto diferente); polling com deadline e estados reais, limite de páginas/linhas, cancelamento best-effort autorizado e reconciliação do estado terminal (timeout local não prova cancelamento remoto). Redija SQL/params/linhas sensíveis; reporte bytes, duração, status e ID quando medidos.
+
+QuickSight: mapeie comandos às APIs suportadas na edição/região/recursos reais (List/Describe, Create/UpdateDataSource/DataSet/Analysis/Dashboard, temas, definições, ingestion quando SPICE, asset bundle export/import quando viável). Trate paginação, dependências, permissões, configurações RLS/CLS e referências de recursos; não duplique dashboard ou altere ID por conveniência. Valide artefatos e dependências antes de escrever, backup/versionamento seguro e capacidade efetiva de rollback antes de atualizar. Use estados e job IDs reais, polling limitado, falhas parciais e reconsulta; não assuma ingestão para DIRECT_QUERY. Diferencie criação/atualização de versão, validação e publicação do dashboard; UpdateDashboard pode criar versão ainda não publicada e UpdateDashboardPublishedVersion é operação separada. Não confunda isso com isolamento completo de recursos compartilhados; avalie efeitos em datasets/temas/análises existentes. Asset bundles assíncronos, dependências e permissões, URLs temporárias tratadas como sensíveis; validate import status e failure action disponíveis, não garanta reversão universal. Nunca faça refresh/import/publish em produção para cumprir teste. Preserve controles de segurança e fórmula/valores dos KPIs. Integre export/backup/reconciliação e rollback só onde o recurso/API e autorização permitirem.
+
+Retries: use política SDK apropriada (exponential backoff/jitter, limites e throttling), classifique transitório/permanente, evite multiplicar tentativas SDK+CLI, preserve deadline global e não repita AccessDenied/entrada inválida nem mutação ambígua sem reconciliação/idempotência comprovada. Trate SIGINT/SIGTERM conforme plataforma, encerramento, recursos temporários, cancelamento explícito e relatório de jobs que podem seguir executando. Observabilidade: correlation ID por execução, duração, request/job IDs, tentativas, estado, custos/bytes quando observados, redaction de segredos/PII/URLs assinadas, relatórios JSON e logs estruturados, sem telemetria externa por padrão. Segregue dados da saída, mensagens operacionais e artefatos.
+
+### 2G.8 Integração com as demais entregas
+
+Use o CLI evoluído, quando aplicável, como mecanismo compartilhado para inventariar/validar dependências e recursos, executar queries autorizadas do SISPAG CNAB Data Catalog sem duplicar SQL, descobrir metadados de cargas e validar deltas, exportar definições para revisão visual Impeccable, validar mudanças dos IDs, planos, backups e testes. Não atribua ao CLI capacidades que a API não suporta (incluindo auditoria visual automática integral ou histórico de KPIs inexistente). Documente arquitetura, comando real, exemplos por tarefa, schema efetivo, configuração/migração, runbook de troubleshooting/rollback e permissões na documentação existente. Integre ao AI Playbook P15 e aos módulos de SQL/custo/carga/UX/revisão quando pertinente; modo padrão ANALISAR_E_PLANEJAR, use capabilities e contratos reais, não suponha `apply` autorizado. A divulgação menciona facilidade de colaboração via CLI apenas se comprovada e útil ao público, sem poluir o texto.
+
+### 2G.9 Testes e entregáveis obrigatórios
+
+Execute testes de caracterização e regressão de todos os comandos existentes e consumidores relevantes, unitários de parser/política/DAG/retries, contratos stdout/stderr/JSON/exit codes, testes de adaptadores com stubs/mocks e fixtures independentes, integração em sandbox autorizado e smoke tests locais. Testes mínimos: schema válido/inválido/desconhecido/duplicado, tipos/defaults/interpolação, precedência e override proibido, dependência ausente/ciclo, path traversal e symlink, YAML malicioso, segredo mascarado, projetos A/B com mesmo core, QAS/PRD e identidade divergente, flags/pipelines sem TTY, plano sem efeitos, apply sem aprovação bloqueado, plano desatualizado/drift, workflow parcial/retomada/idempotência, throttling/retry/deadline/cancelamento, paginação e saída grande, query proibida/injeção/partições/limites de custo, workgroup incompatível, SPICE/direct query, falha de ingestão, export/import parcial, publish separado, preservação de RLS/CLS e contratos legados. Use spies de chamadas para provar ausência de mutação no plan/dry-run/bloqueios; não execute negativos destrutivos em AWS. Valide configuração por propriedade (teste de que o valor afeta o comportamento ou é rejeitado), não só parsing. Compare baseline/candidato com métricas mensuráveis de qualidade/manutenção (ciclos, duplicações e special cases resolvidos, contratos preservados, custo/desempenho em cenários equivalentes; não force números-alvo ou refatoração artificial). Corrija falhas, revalide e faça revisão cética.
+
+Entregue implementação efetiva no workspace/branch autorizado, não apenas ADR ou YAML ilustrativo: inventário/baseline, decision log Untangle e proveniência/modo, arquitetura e diffs, CLI e contratos, schema/configurações/exemplos/migração, manifesto capabilities, guia de uso e integração com documentação/AI Playbook, suite e evidências de testes, planos/relatórios sanitizados, rollback e pendências. Se CLI/repo ou runtime/credenciais indisponíveis, entregue o máximo candidato verificável permitido e reporte bloqueio; mocks não provam AWS real e leitura da skill não prova execução nativa. Não adicione a implementação corporativa, configs, SQL ou logs ao TEMP público. Não publique/mescle/implante sem aprovação aplicável.
+
 ## 3. Público, proposta de valor e chamada à ação
 
 Público principal: colegas que possam utilizar o painel e contribuir para sua evolução, independentemente de serem desenvolvedores. Ajuste termos e tom ao canal e público encontrados, sem inventar funcionalidades.
@@ -327,11 +575,11 @@ Cada prompt final deve terminar com um único campo editável: "SOLICITAÇÃO: [
 
 ### Módulos especializados — conteúdo mínimo dos prompts
 
-Gere um prompt universal P00 e prompts específicos P01–P14 a partir do contrato comum. Os blocos abaixo são instruções concretas mínimas, não apenas nomes de cenários; acrescente detalhes verificados do projeto sem restringir a aplicação futura.
+Gere um prompt universal P00 e prompts específicos P01–P15 a partir do contrato comum. Os blocos abaixo são instruções concretas mínimas, não apenas nomes de cenários; acrescente detalhes verificados do projeto sem restringir a aplicação futura.
 
 | ID / cenário | Instrução especializada a incorporar ao prompt copiável |
 |---|---|
-| P00 — Solicitação livre | Classifique intenção, entidades, risco, domínio e resultado desejado. Selecione um ou mais módulos P01–P14 conforme evidência; não force categoria única. Se for dúvida, responda sem propor mudança artificial. Se o pedido for amplo, decomponha em entregas verificáveis e priorize o menor caminho útil. |
+| P00 — Solicitação livre | Classifique intenção, entidades, risco, domínio e resultado desejado. Selecione um ou mais módulos P01–P15 conforme evidência; não force categoria única. Se for dúvida, responda sem propor mudança artificial. Se o pedido for amplo, decomponha em entregas verificáveis e priorize o menor caminho útil. |
 | P01 — Entender campo, filtro ou indicador | Localize rótulo/ID, definição, entidade, papel, unidade, granularidade, agregação, filtros, escopo e linhagem. Explique em linguagem de negócio, mostre exemplo sintético e exclusões materiais. Se nomes iguais tiverem regras distintas, compare-as. Entregue explicação comprovada ou lacuna; plano somente se houver necessidade de mudança. |
 | P02 — Investigar dado incorreto ou divergência | Reproduza esperado versus observado com mesmos filtros, janela, timezone, versão de carga e identidade autorizada; rastreie origem → Mesh → SQL/view → dataset → visual. Teste duplicidade, nulo, status, agregação, atraso, cache e regras. Isole a primeira camada divergente, proponha correção na camada responsável e reconciliação; não altere dados para forçar o total. |
 | P03 — Mapear campo ou descobrir dados no Mesh | Descubra produtos/tabelas/views e contratos no escopo, sem varredura indiscriminada. Valide significado, tipo, papel, chave, cobertura, granularidade, sensibilidade, join e origem. Mostre linhagem, matriz de candidatos e evidências; se o dado não existir ou for inacessível, proponha encaminhamento ao domínio responsável, sem inventar coluna. |
@@ -346,6 +594,7 @@ Gere um prompt universal P00 e prompts específicos P01–P14 a partir do contra
 | P12 — Atualizar documentação e transferir conhecimento | Compare doc publicada, código e configuração; detecte drift, lacunas de guias, links, comandos e ownership. Proponha/prepare documentação reproduzível, evidências, exemplos sintéticos, teste de links e cold start sem autor. Preserve fonte canônica, controle de acesso e fluxo de revisão; não publique material interno fora do ambiente aprovado. |
 | P13 — Revisar proposta, PR ou alteração | Leia escopo, diff, requisitos, testes, dependências e regras de contribuição. Faça revisão independente por corretude, dados, segurança, compatibilidade, performance, UX e operação; diferencie bloqueadores de sugestões. Apresente achados acionáveis com localização, evidência, teste, correção e risco residual. Não aprove/mescle por conta própria. |
 | P14 — Acesso, governança e continuidade | Identifique permissões e owners reais por tarefa, dependências pessoais, segregação e caminho institucional de acesso/revisão/escalonamento. Proponha alternativas de manutenção e transferência sem contornar segurança. Teste se outro colaborador autorizado consegue atuar; não distribua segredos, amplie IAM ou transfira propriedade sem aprovação. |
+| P15 — Operar ou evoluir CLI e configuração declarativa | Aplique a seção 2G: descubra comandos/capabilities/schema/contratos reais, identidade e ambiente, classifique efeitos e risco, reproduza falha e proponha plano mínimo com comandos existentes e configuração validada. Avalie aliases, compatibilidade, Untangle, custos, idempotência, rollback e testes. No modo padrão, não instale skill nem aplique/refreshe/publique sem autorização; não confunda dry-run com execução. |
 
 Adapte os módulos à realidade, inclusive casos de uso não previstos. Para "quero adicionar um campo e criar uma visão", combine P03/P04/P07, e P05/P06 se necessário. Para "o número não bate", combine P02 com P01, P05, P06 ou P09 conforme evidência; não declare uma causa por palavra-chave. Cada módulo deve identificar entrada, fontes, verificações específicas, resultado, limite de atuação, formato útil e condição de encerramento. Não peça ao usuário que selecione manualmente todas essas especialidades.
 
@@ -363,6 +612,7 @@ Adapte os módulos à realidade, inclusive casos de uso não previstos. Para "qu
 | "Quero revisar esse PR" | P13 | Achados priorizados e validações, sem merge |
 | "Não tenho acesso ao ambiente" | P14 | Caminho autorizado, sem pedir senha ou burlar acesso |
 | "Não sei como começar" | P00 | Classificação/descoberta e próximo passo simples |
+| "Quero operar outro projeto pelo CLI" | P15/P14 | Schema, identidade, isolamento, plano e teste multi-projeto, sem mutação indevida |
 
 ### Revisão crítica, visualização e avaliações da biblioteca
 
@@ -429,6 +679,10 @@ Adicione fixture web sintética (documentação/dashboard representativo) com de
 
 Inclua fixtures com carga atual 13:35, anterior válida 12:28, tentativa falha intermediária e retry sem versão nova. Use registros de duas versões com datas dentro/fora de 01/11–07/11, produtos/clientes diferentes, alteração de status e exclusão. Avalie artefatos de seleção de versões, aplicação simétrica dos filtros, resultados por unidade, tratamento de zero/nulo, ausência de histórico, documentação/SQL e UX neutra. Introduza erros intencionais (selecionar tentativa falha, deslocar janela de negócio, filtrar apenas a atual, converter ausência em zero, dividir por zero, cor semântica automática) e confirme rejeição. Separe testes sintéticos de POC e validação real do QuickSight.
 
+### Extensão de avaliação — CLI declarativo e Untangle Codebase
+
+Crie fixture independente com CLI legado funcional, comandos/consumidores, acoplamentos deliberados, duplicação de autenticação/retry, configuração hardcoded e adaptadores AWS simulados. Forneça dois projetos com nomes/artefatos distintos, QAS e PRD, schema e expectativas somente como contrato de saída; mantenha gabarito/avaliador separado. Avalie execução real do CLI candidato no laboratório (não apenas texto): contratos antigos/novos, propriedades YAML com efeito, DAG, isolamento, saída de máquina, políticas, identidade, dry-run, idempotência, retries, falhas parciais, evidências e documentação. Injete mutações: chave desconhecida ignorada, campo aceito sem efeito, override de segurança, path traversal, credencial em log, comando legado quebrado, SDK chamado em dry-run, plano com drift aplicado, SQL proibido, erro remoto ocultado, timeout vendido como cancelamento, publish implícito, outro projeto exigindo alterar core, teste desabilitado, skill apenas instalada/consultada vendida como invocada. Detecte todas as mutações aplicáveis com testes positivos/negativos, compare baseline e candidato; fixture/stub não comprova operação AWS real. Quando viável, trials independentes com/sem skill, versões e orçamento equivalentes, sem acesso ao gabarito; não alegue benefício causal sem dados.
+
 ## 7. Critérios de aceite e entrega final
 
 - [ ] Baseline das rodadas anteriores registrado; matriz de requisitos exclusivos desta nova tarefa, lacunas observadas, mudanças incrementais, itens reaproveitados sem alteração e backlog fora de escopo. Nenhuma reexecução dos Mestres I/II, nenhuma duplicação e nenhuma alteração sem vínculo com a nova rodada. Valide regressões dos recursos afetados; preserve o restante.
@@ -454,13 +708,14 @@ Inclua fixtures com carga atual 13:35, anterior válida 12:28, tentativa falha i
 - [ ] Laboratório: fixtures, solução de referência, avaliadores positivos/negativos, cobertura por artefato, resultados reproduzíveis; trials independentes de agente se disponíveis ou pendência declarada; nenhuma promessa de 100% de confiabilidade.
 - [ ] Impeccable: instalação existente verificada ou instalação aprovada e reproduzível, versão/provider/escopo registrados, smoke test, contexto e design system, auditoria/critique e refinamento pertinente, reavaliação independente por superfície; hooks somente consentidos. Sem alegação de execução fictícia, sem contornar limitações do QuickSight, sem regressão de dados/UX/segurança. Se bloqueado, documentar alternativa e pendência; não marcar como cumprido.
 - [ ] Delta entre cargas: frequência e horários reais investigados, elegibilidade de todos os KPIs, versão atual e anterior válida e comparável, mesmos filtros/janela/RLS, matemática por unidade, zero/nulo/N/D, referência temporal, layout neutro Dark/Light, queries versionadas, documentação e testes; candidato validado em ambiente permitido ou bloqueio explícito. Não anunciar como implantado sem evidência.
+- [ ] CLI existente evoluído incrementalmente: inventário e baseline, Untangle (nativo comprovado ou metodologia manual explicitada), arquitetura e compatibilidade; schema YAML com comportamento testado, isolamento entre projetos/ambientes, comandos/saídas/erros, segurança plan/apply e integração AWS; testes executados, documentação/AI Playbook, evidências e limitações. Matriz R27–R35 obrigatória.
 - [ ] Nenhum envio, publicação de anúncio ou alteração técnica sem autorização; nenhum dado restrito exposto.
 
-Entregue o relatório de baseline e diff incremental, as versões copiáveis e as notas de validação separadas, além de auditoria de cobertura documental, mapa de dependências humanas e ownership, plano/artefatos de correção, biblioteca AI Playbook com prompts completos e resultados de avaliações, e evidências de handover. Inclua também mapa de arquitetura/recursos, seção Dashboard(s), manifesto SQL e PR/patch do catálogo, relatório de qualidade documental e evidências do laboratório. Mantenha a documentação profunda no ambiente corporativo autorizado; a mensagem de divulgação permanece curta. Não envie evidências internas ao TEMP público. Se faltarem fontes ou acesso, entregue a melhor versão segura possível e indique o que impede o envio. Execute agora; não se limite a descrever o que faria.
+Entregue o relatório de baseline e diff incremental, as versões copiáveis e as notas de validação separadas, além de auditoria de cobertura documental, mapa de dependências humanas e ownership, plano/artefatos de correção, biblioteca AI Playbook com prompts completos e resultados de avaliações, e evidências de handover. Inclua também mapa de arquitetura/recursos, seção Dashboard(s), manifesto SQL e PR/patch do catálogo, relatório de qualidade documental, implementação/contratos/schema e testes do CLI, decision log Untangle, guia de migração e evidências do laboratório. Mantenha a documentação profunda no ambiente corporativo autorizado; a mensagem de divulgação permanece curta. Não envie evidências internas ao TEMP público. Se faltarem fontes ou acesso, entregue a melhor versão segura possível e indique o que impede o envio. Execute agora; não se limite a descrever o que faria.
 
 ## 7A. Contrato de execução verificável — matriz de rastreabilidade, testes e Definition of Done
 
-Este contrato operacional é obrigatório e não amplia o escopo da rodada 03. Leia-o antes de executar. Os IDs R01–R26 são requisitos de execução/teste deste prompt, **não são os IDs visuais do dashboard**. As seções detalhadas anteriores permanecem critérios materiais: a matriz é um índice executável, não substitui subcritérios ou autoriza omiti-los.
+Este contrato operacional é obrigatório e não amplia o escopo da rodada 03. Leia-o antes de executar. Os IDs R01–R35 são requisitos de execução/teste deste prompt, **não são os IDs visuais do dashboard**. As seções detalhadas anteriores permanecem critérios materiais: a matriz é um índice executável, não substitui subcritérios ou autoriza omiti-los.
 
 ### Matriz mínima de requisitos, critérios e evidências
 
@@ -481,7 +736,7 @@ Este contrato operacional é obrigatório e não amplia o escopo da rodada 03. L
 | R13 | 2C | Qualidade GitHub Pages | Build e preview candidatos, links/âncoras, navegação, mobile, foco/teclado, contraste e performance comparável; corrigir lacunas autorizadas. | Link quebrado, build falho, overflow, regressão de foco ou resultado de performance sem medição não passa. | Logs, capturas, baseline/candidato, medidas e diff; publicação separada. |
 | R14 | 2D | Inventário e versionamento SQL | Descobrir SQL em arquivos, views, datasets, consultas nomeadas, código e histórico permitido; reconciliar denominador, proveniência, hash e consumidores. | Query omitida, destino TEMP, fonte inventada, duplicata indevida ou literal sensível deve falhar. | Manifesto por consulta, índice, commit/patch no catálogo autorizado e exceções. |
 | R15 | 2D | Corretude e sincronização SQL | Validar dialeto, parâmetros, grain, joins, nulos, distinct, timezone, segurança e equivalência; linkar docs e código à fonte canônica. | Query alterada sem justificativa, duplicação de linhas, mudança de regra ou fonte divergente deve falhar. | Testes/consultas autorizadas, resultados esperados/observados, linter quando aplicável e diff. |
-| R16 | 5A | AI Playbook completo | Gerar P00–P14 completos a partir de base comum, apenas SOLICITAÇÃO obrigatória; navegar e copiar cada um de forma independente. | Módulo faltante, prompt dependente de contexto privado ou instrução de escrita não autorizada deve falhar. | Manifesto dos 15 módulos, arquivos renderizados, testes de geração e links. |
+| R16 | 5A | AI Playbook completo | Gerar P00–P15 completos a partir de base comum, apenas SOLICITAÇÃO obrigatória; navegar e copiar cada um de forma independente. | Módulo faltante, prompt dependente de contexto privado ou instrução de escrita não autorizada deve falhar. | Manifesto dos 16 módulos, arquivos renderizados, testes de geração e links. |
 | R17 | 5A, 6A | Avaliação do AI Playbook | Testar casos simples/híbridos/adversariais, discovery, evidências, diagnóstico, alternativas, visual pertinente, plano, revisão crítica e testes. | Prompt injection, agente inventando fonte, execução indevida ou resposta sem critérios de aceite deve falhar. | Fixtures, resultados por módulo e caso, avaliação de artefatos e trials quando disponíveis. |
 | R18 | 2E.1 | Impeccable — instalar e carregar | Verificar versão/procedência/política, instalação existente ou aprovada, smoke test e carregamento efetivo no provider; hooks consentidos. | Instalado mas não carregado, registry bloqueado, provider incompatível ou hook indevido não comprova aplicação. | Manifesto, saída real de diagnóstico, configuração/diff e procedimento de rollback. |
 | R19 | 2E.2–2E.4 | Impeccable — aplicar e revalidar | Critique/audit baseline, corrigir achados pertinentes, polish e reauditar dashboard/documentação por superfície e testes independentes. | Só mockup, só instalação, recomendação nativa inviável, injeção CSS ou regressão visual/funcional não passa como aplicação real. | Contexto PRODUCT/DESIGN, relatórios antes/depois, matriz de viabilidade e evidências. |
@@ -489,24 +744,33 @@ Este contrato operacional é obrigatório e não amplia o escopo da rodada 03. L
 | R21 | 2F | Cargas e filtros comparáveis | Descobrir horários/frequência reais e selecionar versão atual e anterior publicada, válida e comparável; mesmos filtros, limites e RLS/CLS. | Tentativa falha, retry, carga não publicada, janela deslocada, filtro assimétrico ou histórico ausente não permite delta. | Histórico/versionamento, queries de seleção e resultados reconciliados por KPI/grupo. |
 | R22 | 2F | Matemática do delta | Validar absoluto/relativo, p.p., duração, zero, nulo, base negativa, arredondamento, distintos, correções/deleções e regras de elegibilidade. | Divisão por zero, nulo convertido em zero, soma de distincts parciais ou percentual incorreto deve falhar. | Tabela de casos esperados/observados e reconciliação com snapshots. |
 | R23 | 2F, 2E | Apresentação compacta do delta | Base anterior · diferença (variação %), sem rótulo repetido; legenda compartilhada de cargas e significado, unidades, N/D, ambos temas e filtros. | Anterior repetido, verde/vermelho automático, horários fictícios ou valores truncados/recalculados incorretamente devem falhar. | POC/renderização nativa autorizada, evidências visuais e regressão de valores. |
-| R24 | 6, 6A | Laboratório e avaliações independentes | Executar harness com baseline e mutações, holdout e trials em sessões limpas se disponíveis; testar casos A–V e extensões Impeccable/delta; separar níveis de evidência. | Gabarito acessível ao agente, teste não executado, grader que aceita mutação, resultado sintético vendido como homologação ou trial inventado deve falhar. | Versões, fixtures, logs, resultados por caso e tipo de avaliação, lacunas e reexecuções. |
+| R24 | 6, 6A | Laboratório e avaliações independentes | Executar harness com baseline e mutações, holdout e trials em sessões limpas se disponíveis; testar casos A–V e extensões Impeccable/delta/CLI; separar níveis de evidência. | Gabarito acessível ao agente, teste não executado, grader que aceita mutação, resultado sintético vendido como homologação ou trial inventado deve falhar. | Versões, fixtures, logs, resultados por caso e tipo de avaliação, lacunas e reexecuções. |
 | R25 | 1–7 | Segurança e não regressão | Verificar escopo/autorizações, integridade dos KPIs e filtros, RLS/CLS, ausência de dados restritos, mudanças mínimas, custo/performance e rollback. | Alteração AWS/produção não autorizada, vazamento, regressão de dados ou bypass de acesso bloqueia entrega. | Diff auditado, resultados de regressão, autorizações, evidências sanitizadas e bloqueios. |
 | R26 | 7 | Relatório e decisão final | Todos os requisitos/subcritérios rastreados; estados reais, evidências, testes, lacunas, correções e próximos passos; divulgação apenas pronta quando gates satisfeitos. | Item sem teste, status aprovado sem evidência, pendência omitida ou parcial contabilizado como concluído deve bloquear fechamento. | Matriz de execução preenchida, relatório humano e manifesto verificável; release/merge somente aprovado. |
+| R27 | 2G.1–2G.2 | Discovery CLI e baseline | Inventário comandos, código, consumidores, configuração, efeitos e testes de caracterização executados. | Comando/consumidor omitido, docs tratadas como implementação, baseline não executado. | Inventário, logs de testes, commit de referência, contratos. |
+| R28 | 2G.2–2G.3 | Untangle e arquitetura | Skill original fixada invocada com evidência ou fallback manual verificado e distinguido; achados e diffs focados no CLI; comportamento preservado. | Skill apenas instalada vendida como aplicada, testes enfraquecidos, abstração especulativa ou refatoração fora do escopo. | Proveniência/modo, decision log, mapa dependências antes/depois, testes. |
+| R29 | 2G.4–2G.5 | Schema e configuração YAML | Schema tipado, campos efetivos, defaults/interpolação/precedência/migração, referências e DAG; exemplos e docs consistentes. | Campo ignorado/desconhecido, versão inválida, ciclo, YAML inseguro, segredo ou caminho fora do workspace. | Schema/configuração, matriz propriedade→comportamento→teste, testes de parser e migração. |
+| R30 | 2G.3–2G.6 | CLI genérico e experiência | Dois projetos no mesmo core, isolamento QAS/PRD, compatibilidade comandos/consumidores, help/doctor, flags, saída máquina/exit codes. | Hardcode CNABX, mistura stderr/stdout, interação em pipeline, alias legado quebrado ou saída fictícia. | Execuções A/B, contratos, snapshots de help/JSON, testes legados e novos. |
+| R31 | 2G.5, 2G.7 | Política, plan/apply e workflows | Identidade efetiva, autorização, dry-run sem mutação, plano vinculado e revalidado, DAG, falha/retomada/rollback seguro. | Override de segurança, PRD indevido, plano stale, mutação em dry-run, execução duplicada ou compensação fictícia. | Spies/logs, plano e hash, testes de política/DAG/idempotência, autorização/rollback. |
+| R32 | 2G.7 | Athena e controle de custos | Mapeamento real de APIs, parâmetros, workgroups, resultados/paginação, timeout/cancelamento e limites efetivos; query autorizada. | SQL proibido/injeção, falso teto de bytes via max_rows, timeout vendido como cancelamento, token reutilizado incorretamente. | Testes dialeto/adaptador, execução permitida e metadados reais, evidência de enforcement. |
+| R33 | 2G.7 | QuickSight e recursos AWS | Dependências, mapeamento API, estados/jobs, SPICE/direct query, backup/versão, validação e publish separado; preservar RLS/CLS. | Refresh DIRECT_QUERY, publicação implícita, falha parcial oculta, dependência/RLS alterada indevidamente. | Testes adaptadores, inspeção autorizada, planos, estados e evidências de candidato/rollback. |
+| R34 | 2G.6–2G.8 | Confiabilidade e integração | Retries/deadlines/paginação/redaction/observabilidade, uso real do CLI nas tarefas pertinentes e integração docs/catalogo/Playbook P15. | Retry multiplicado, segredo em log, capacidade inexistente anunciada, docs divergentes ou plano P15 mutante. | Testes de falhas, logs sanitizados, manifesto capabilities e guias reproduzíveis. |
+| R35 | 2G.9, 6A, 7 | Homologação CLI | Build/lint/testes de caracterização/contratos/integração, laboratório com mutações, evidência por comando/campo, relatório e revalidação. | Mock tratado como AWS real, mutação sobrevivente, regressão ignorada, plano sem implementação ou teste não executado. | Suites/logs, diff, métricas comparáveis, matriz de evidência e pendências. |
 
 ### Protocolo de execução e fechamento por requisito
 
-1. **Pré-voo e plano rastreável:** leia o prompt inteiro; gere uma matriz inicial com os 26 IDs e subdivida cada um nos critérios materiais aplicáveis (por exemplo R16.P00–P14; R12 por folha/visual/filtro; R14 por SQL; R18 por provider usado; R21–R23 por KPI elegível e grupo de carga). Registre denominadores descobertos, inclusões, exclusões, fonte de verdade, versão/baseline, dependências, ambiente e permissões. Os 26 IDs não são 26 testes nem permitem resumir dezenas de objetos em um check. Não avance apenas por ter enumerado itens.
-2. **Ordem e checkpoints:** descoberta R01–R02 → documentação/ownership/SQL/Playbook e melhorias visuais/delta em sequência orientada por dependências → validação técnica e de autonomia → divulgação com fatos e links confirmados → laboratório/regressão e fechamento. Registre progresso persistente no workspace autorizado por requisito, não apenas na conversa. Se limite de contexto/tempo impedir concluir, mantenha os resultados já verificados, lista exata do que falta e instrução de retomada; não declare sucesso global nem invente execução. Não solicite aprovação a cada leitura/teste permitido; pare no limite de autorização para mudanças sensíveis.
+1. **Pré-voo e plano rastreável:** leia o prompt inteiro; gere uma matriz inicial com os 35 IDs e subdivida cada um nos critérios materiais aplicáveis (por exemplo R16.P00–P15; R12 por folha/visual/filtro; R14 por SQL; R18 por provider usado; R21–R23 por KPI elegível e grupo de carga; R27–R35 por comando, consumidor, campo do schema, operação AWS, política, cenário e integração). Registre denominadores descobertos, inclusões, exclusões, fonte de verdade, versão/baseline, dependências, ambiente e permissões. Os 35 IDs não são 26 testes nem permitem resumir dezenas de objetos em um check. Não avance apenas por ter enumerado itens.
+2. **Ordem e checkpoints:** descoberta R01–R02 → baseline/Untangle/contratos do CLI R27–R28 → configuração, implementação e testes do CLI R29–R35 em paralelo às frentes independentes → documentação/ownership/SQL/Playbook e melhorias visuais/delta em sequência orientada por dependências → validação técnica e de autonomia → divulgação com fatos e links confirmados → laboratório/regressão e fechamento. Registre progresso persistente no workspace autorizado por requisito, não apenas na conversa. Se limite de contexto/tempo impedir concluir, mantenha os resultados já verificados, lista exata do que falta e instrução de retomada; não declare sucesso global nem invente execução. Não solicite aprovação a cada leitura/teste permitido; pare no limite de autorização para mudanças sensíveis.
 3. **Testes escritos antes das mudanças:** para cada subcritério material, explicite condição inicial, ação, resultado esperado observável, método de verificação, risco e evidência. Execute pelo menos um caso positivo e um negativo pertinente por R, além dos casos específicos já descritos nas seções (incluindo regressões). Negativos destrutivos, canários e mutações somente em fixture/ambiente isolado; jamais corrompa produção. Quando um teste não puder ser realizado com segurança, registre a lacuna e não contabilize como aprovado. Reutilize suíte existente antes de adicionar novas dependências.
 4. **Verifique o resultado, não a declaração:** faça inspeção pós-ação (releitura de arquivo, hash/diff, resultado SQL, API de leitura, build, navegador, capturas ou ensaio autorizado). Não use existência de arquivo, log de comando iniciado, resposta do agente ou screenshot isolado como prova única. Registre esperado, observado, resultado e referência reproduzível. Para rubricas subjetivas, justifique cada nota com trechos e evidências; prefira avaliador separado, quando disponível, e revisão humana para qualidade e persuasão. Não peça nem registre cadeia de pensamento privada; preserve apenas decisões, ações, resultados e evidências úteis sanitizadas.
 5. **Corrigir e revalidar:** quando um teste falhar, registre causa provável/comprovada, faça a menor correção autorizada e reexecute os testes afetados e regressão relacionada. Não repita tentativas idênticas sem nova evidência. Preserve histórico de falhas e correções. Um teste que passou antes da última mudança relevante precisa ser revalidado; evidência vinculada à versão antiga não valida a nova.
 6. **Níveis de evidência:** REAL (artefato/configuração e comportamento observados no ambiente alvo autorizado, incluindo candidato quando identificado como tal); SINTETICO (fixture/teste isolado); REVISAO (inspeção sem execução suficiente para aquele critério). Registre o nível por teste. Uma fixture valida lógica/avaliador, não implantação; uma revisão não comprova execução de comando. R24 pode ser validado quanto ao harness sintético; trials indisponíveis são subcritérios pendentes quando previstos. Comunicação pode ter avaliação simulada explicitamente rotulada, nunca conversão ou reação real presumida. Exija evidência REAL para afirmações sobre instalação/carregamento efetivos, dashboard real, links/acessos, SQL corporativo, configuração, autonomia demonstrada ou publicação. Não confunda candidato com publicação.
-7. **Estados do requisito:** PENDENTE (não iniciado/não testado), FALHOU (teste falhou sem correção validada), PARCIAL (somente parte dos critérios ou apenas simulação onde é exigido ambiente real), BLOQUEADO (acesso, autorização, dependência ou ferramenta ausente), VALIDADO (todos os subcritérios aplicáveis cumpridos com nível de evidência exigido), REUTILIZADO_VALIDADO (já existia e todos os critérios aplicáveis foram verificados no baseline), NAO_APLICAVEL (apenas subcritério condicional com justificativa e evidência; nenhum dos R01–R26 pode ser omitido ou convertido integralmente em NAO_APLICAVEL para obter aprovação). Não converta bloqueio em aprovação, não use 100% por contagem de arquivos, não silencie falhas.
+7. **Estados do requisito:** PENDENTE (não iniciado/não testado), FALHOU (teste falhou sem correção validada), PARCIAL (somente parte dos critérios ou apenas simulação onde é exigido ambiente real), BLOQUEADO (acesso, autorização, dependência ou ferramenta ausente), VALIDADO (todos os subcritérios aplicáveis cumpridos com nível de evidência exigido), REUTILIZADO_VALIDADO (já existia e todos os critérios aplicáveis foram verificados no baseline), NAO_APLICAVEL (apenas subcritério condicional com justificativa e evidência; nenhum dos R01–R35 pode ser omitido ou convertido integralmente em NAO_APLICAVEL para obter aprovação). Não converta bloqueio em aprovação, não use 100% por contagem de arquivos, não silencie falhas.
 8. **Gate de fechamento:** nenhum dos R pode desaparecer, todos precisam de resultado explícito, e os itens não concluídos devem ter motivo, impacto, ação concreta e dependência. A tarefa só é integralmente validada no escopo quando todos os R forem VALIDADO ou REUTILIZADO_VALIDADO com subcritérios concluídos, evidências adequadas, testes positivos/negativos aprovados e regressões/segurança verificadas. Se houver bloqueio, entregue o máximo seguro já realizado, com status parcial/bloqueado; não paralise outros requisitos independentes. Gate de divulgação, merge, deploy e permissões continua independente, conforme seção 7. O agente não está autorizado a publicar automaticamente nem a alterar produção para satisfazer a matriz.
 
 ### Formato obrigatório do resultado (portável e verificável)
 
-Mantenha um único registro de execução, preferencialmente JSON/YAML e resumo Markdown gerado dele (ou equivalente no sistema de testes existente). Campos por R: id, estado, seção, baseline, escopo/denominador, subcritérios com resultado e evidência, testes positivos/negativos e regressão com esperado/observado/resultado/nível/referência, artefatos/diff, correções e reexecuções, ambiente alvo e versão, pendências (motivo/impacto/próxima ação). Use referências reais, não segredos nem placeholders na entrega. Para não aplicabilidade de subcritério, registre condição comprovada. Conte por estado e por cobertura de subcritérios aplicáveis (numerador e denominador); não compute porcentagem de sucesso a partir de requisitos apenas listados. Entregue um quadro compacto R01–R26 com estado, evidência principal e pendência, e detalhes no artefato técnico. O status do relatório e da mensagem de divulgação são diferentes do status de publicação.
+Mantenha um único registro de execução, preferencialmente JSON/YAML e resumo Markdown gerado dele (ou equivalente no sistema de testes existente). Campos por R: id, estado, seção, baseline, escopo/denominador, subcritérios com resultado e evidência, testes positivos/negativos e regressão com esperado/observado/resultado/nível/referência, artefatos/diff, correções e reexecuções, ambiente alvo e versão, pendências (motivo/impacto/próxima ação). Use referências reais, não segredos nem placeholders na entrega. Para não aplicabilidade de subcritério, registre condição comprovada. Conte por estado e por cobertura de subcritérios aplicáveis (numerador e denominador); não compute porcentagem de sucesso a partir de requisitos apenas listados. Entregue um quadro compacto R01–R35 com estado, evidência principal e pendência, e detalhes no artefato técnico. O status do relatório e da mensagem de divulgação são diferentes do status de publicação.
 
 ### Autoverificação determinística mínima do manifesto
 
@@ -514,11 +778,11 @@ O verificador abaixo é uma referência portátil (JavaScript, sem dependências
 
 ```javascript
 function checkManifest(report, plan) {
- const ids=Array.from({length:26},(_,i)=>"R"+String(i+1).padStart(2,"0"));
+ const ids=Array.from({length:35},(_,i)=>"R"+String(i+1).padStart(2,"0"));
  const statuses=new Set(["PENDENTE","FALHOU","PARCIAL","BLOQUEADO","VALIDADO","REUTILIZADO_VALIDADO"]);
  const done=new Set(["VALIDADO","REUTILIZADO_VALIDADO"]);
  const levels={REVISAO:0,SINTETICO:1,REAL:2};
- const targetReal=new Set(["R01","R02","R05","R07","R08","R09","R10","R11","R12","R13","R14","R15","R16","R18","R19","R20","R21","R22","R23","R25"]);
+ const targetReal=new Set(["R01","R02","R05","R07","R08","R09","R10","R11","R12","R13","R14","R15","R16","R18","R19","R20","R21","R22","R23","R25","R27","R28","R29","R30","R31","R32","R33","R34","R35"]);
  const nonempty=x=>typeof x==="string"&&x.trim().length>0&&!/^(?:TODO|TBD|N\/A|placeholder|\[.*\])$/i.test(x.trim());
  const validLevel=x=>typeof x==="string"&&Object.prototype.hasOwnProperty.call(levels,x);
  const errors=[],pending=[];
@@ -677,3 +941,20 @@ Use os modelos de marketing como heurísticas adaptáveis, não como comprovaç�
 - Microsoft — Requirements traceability: https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops
 
 Aplique os princípios de testes orientados ao resultado, verificadores independentes, rubricas calibradas, casos adversariais, rastreabilidade e avaliação contínua. Não dependa de API ou dashboard de avaliação descontinuado; use o runtime/harness aprovado disponível. As referências são guias metodológicos, não evidência de que o CNABX passou nos testes.
+
+### Referências adicionais — CLI, configuração declarativa e AWS
+
+- Caldo AI — skill original: https://github.com/caldoai/skills/blob/main/skills/untangle-codebase/SKILL.md
+- Command Line Interface Guidelines: https://clig.dev/
+- JSON Schema — validação de objetos: https://json-schema.org/understanding-json-schema/reference/object
+- AWS — standardized credentials: https://docs.aws.amazon.com/sdkref/latest/guide/standardized-credentials.html
+- AWS — STS identity: https://docs.aws.amazon.com/STS/latest/APIReference/API_GetCallerIdentity.html
+- AWS — retry behavior: https://docs.aws.amazon.com/sdkref/latest/guide/feature-retry-behavior.html
+- Athena — StartQueryExecution: https://docs.aws.amazon.com/athena/latest/APIReference/API_StartQueryExecution.html
+- Athena — parâmetros: https://docs.aws.amazon.com/athena/latest/ug/querying-with-prepared-statements.html
+- Athena — workgroup data usage: https://docs.aws.amazon.com/athena/latest/ug/workgroups-setting-control-limits-cloudwatch.html
+- QuickSight — UpdateDashboard: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_UpdateDashboard.html
+- QuickSight — publicação de versão: https://docs.aws.amazon.com/quicksight/latest/APIReference/API_UpdateDashboardPublishedVersion.html
+- QuickSight — asset bundle export/import: https://docs.aws.amazon.com/quicksight/latest/developerguide/asset-bundle-ops.html
+
+Verifique versões, suporte e políticas reais antes de aplicar; referências de arquitetura e CLI são guias, não prova de execução.
