@@ -1,23 +1,27 @@
-# CNABX — Histórico de tarefas e Prompts Mestres
+# CNABX — Prompts Mestres por rodada
 
-Cada Prompt Mestre corresponde a uma rodada independente de trabalho, normalmente uma sessão de melhorias. O próximo Mestre parte do estado real do projeto após as rodadas já executadas: não é uma versão cumulativa de todos os prompts anteriores.
+## Próximo prompt a executar: 03
 
-| Mestre | Revisão | Tarefa | Estado informado | Arquivo |
+**[ABRIR PROMPT 03 — 04/12/2026](03_2026-12-04_PROMPT_MESTRE_DIVULGACAO_COLABORACAO.md)**
+
+Execute somente o prompt da rodada atual. Os anteriores são histórico, não pré-requisitos para reexecução.
+
+| Prompt | Data da rodada (Brasília) | Estado | Revisão | Tarefa |
 |---|---|---|---|---|
-| 01 | 1.4 | Identidade visual, branding e nomenclatura | Rodada anterior executada | [Mestre I](CNABX_PROMPT_MESTRE.md) |
-| 02 | 2.2 | Catálogo de indicadores, Data Mesh, regras e evolução visual | Rodada anterior executada | [Mestre II](CNABX_PROMPT_CATALOGO_INDICADORES.md) |
-| 03 | 1.9 | Divulgação persuasiva (uso e colaboração), autonomia, documentação, arquitetura, SQL, AI Playbook, aplicação do Impeccable e ajustes de delta/IDs | Nova tarefa incremental | [Mestre III](CNABX_PROMPT_DIVULGACAO_COLABORACAO.md) |
+| [01](01_2026-12-02_PROMPT_MESTRE_IDENTIDADE_VISUAL.md) | 02/12/2026 | Executado (informado) | 1.4 | Identidade visual, branding e nomenclatura |
+| [02](02_2026-12-03_PROMPT_MESTRE_CATALOGO_INDICADORES.md) | 03/12/2026 | Executado (informado) | 2.2 | Catálogo de indicadores, Data Mesh e evolução visual |
+| [03](03_2026-12-04_PROMPT_MESTRE_DIVULGACAO_COLABORACAO.md) | 04/12/2026 | **A EXECUTAR — ATUAL** | 1.9 | Divulgação persuasiva, autonomia, documentação, arquitetura, SQL, AI Playbook, Impeccable e delta/IDs |
 
-"Executada" indica o relato do solicitante, não comprovação de homologação de cada recurso. O estado efetivo será descoberto pelo agente no projeto.
+As datas identificam as rodadas de elaboração/publicação, confirmadas no histórico Git (02, 03 e 04/12, horário de Brasília). O horário/data exatos da execução externa dos prompts 01 e 02 não foram registrados. Estado "executado" significa execução informada ou presumida conforme a política abaixo; não significa homologação técnica comprovada.
 
-## Política de evolução
+## Política de evolução e identificação
 
-- Durante uma mesma rodada ainda não executada, incorporar os complementos somente ao prompt daquela rodada.
-- Depois da execução, congelar o prompt como registro histórico. Novas ideias e melhorias formam a próxima tarefa (04, 05 etc.), mesmo que incidam sobre componentes já tratados. Não alterar retroativamente Mestres anteriores.
-- Uma retomada após intervalo prolongado de solicitações é um sinal forte de nova rodada, salvo indicação de que a tarefa anterior ainda está em andamento. Não exigir uma confirmação a cada retomada.
-- Cada novo Mestre contém exclusivamente os novos requisitos e o contexto necessário para executá-los. Não juntar novamente as tarefas anteriores, nem exigir que o agente as reexecute. O projeto existente é o baseline.
-- Quando um novo requisito incidir sobre algo já implementado, verificar, reaproveitar e alterar apenas o necessário. Se já estiver atendido, validar e preservar.
-- Manter a numeração da rodada, a revisão dentro dela e o assunto descritivo. Os nomes atuais e URLs foram mantidos; a numeração oficial consta neste índice.
-- Este repositório público armazena prompts genéricos, não documentação, queries, credenciais ou dados corporativos.
+- Nome de arquivo: `NN_AAAA-MM-DD_PROMPT_MESTRE_ASSUNTO.md`, sendo NN a sequência crescente e a data o início da nova rodada. Não renomear por causa de uma revisão dentro da mesma rodada.
+- Durante a mesma sessão de solicitações, complementar somente o prompt atual ainda não executado.
+- Após uma pausa de várias horas ou dias, presumir que o prompt anterior foi executado e abrir a próxima rodada numerada, salvo indicação contrária ou pedido explícito de continuar a anterior. Não exigir confirmação rotineira. A presunção é organizacional, não evidência de implantação ou homologação.
+- Se a execução for informada explicitamente, atualizar o estado imediatamente. Registrar data de execução efetiva quando conhecida, sem inventá-la. Quando presumida, identificar o estado como "executado (presumido)".
+- Congelar os prompts de rodadas executadas. Uma nova rodada contém exclusivamente novas tarefas sobre o estado existente, ainda que haja sobreposição de componentes; não reaplicar os prompts anteriores. Validar e reaproveitar o que já atende ao requisito.
+- Em toda nova rodada, atualizar o destaque "Próximo prompt a executar" e a tabela. Deve existir apenas um prompt atual. O próximo será 04, com a data da nova rodada.
+- A numeração é da rodada, não da versão interna. Manter revisões internas apenas para rastrear alterações antes da execução.
+- Este repositório público contém prompts genéricos, não documentação, queries, credenciais ou dados corporativos.
 
-Para a terceira rodada, utilizar somente o Mestre III. As rodadas I e II não devem ser reexecutadas.
