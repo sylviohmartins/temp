@@ -10,7 +10,7 @@ Execute somente o prompt da rodada atual. Os anteriores são histórico, não pr
 |---|---|---|---|---|
 | [01](01_2026-12-02_PROMPT_MESTRE_IDENTIDADE_VISUAL.md) | 02/12/2026 | Executado (informado) | 1.4 | Identidade visual, branding e nomenclatura |
 | [02](02_2026-12-03_PROMPT_MESTRE_CATALOGO_INDICADORES.md) | 03/12/2026 | Executado (informado) | 2.2 | Catálogo de indicadores, Data Mesh e evolução visual |
-| [03](03_2026-12-04_PROMPT_MESTRE_DIVULGACAO_COLABORACAO.md) | 04/12/2026 | **A EXECUTAR — ATUAL** | 2.0 | Divulgação persuasiva, autonomia, documentação, arquitetura, SQL, AI Playbook, Impeccable e delta/IDs |
+| [03](03_2026-12-04_PROMPT_MESTRE_DIVULGACAO_COLABORACAO.md) | 04/12/2026 | **A EXECUTAR — ATUAL** | 2.1 | Divulgação persuasiva, autonomia, documentação, arquitetura, SQL, AI Playbook, Impeccable, delta/IDs, CLI Intelligence, Untangle Codebase e YAML declarativo |
 
 As datas identificam as rodadas de elaboração/publicação, confirmadas no histórico Git (02, 03 e 04/12, horário de Brasília). O horário/data exatos da execução externa dos prompts 01 e 02 não foram registrados. Estado "executado" significa execução informada ou presumida conforme a política abaixo; não significa homologação técnica comprovada.
 
