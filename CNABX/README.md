@@ -6,7 +6,7 @@ Cada Prompt Mestre corresponde a uma rodada independente de trabalho, normalment
 |---|---|---|---|---|
 | 01 | 1.4 | Identidade visual, branding e nomenclatura | Rodada anterior executada | [Mestre I](CNABX_PROMPT_MESTRE.md) |
 | 02 | 2.2 | Catálogo de indicadores, Data Mesh, regras e evolução visual | Rodada anterior executada | [Mestre II](CNABX_PROMPT_CATALOGO_INDICADORES.md) |
-| 03 | 1.8 | Divulgação, autonomia, documentação, arquitetura, SQL, AI Playbook, Impeccable e ajustes de delta/IDs | Nova tarefa incremental | [Mestre III](CNABX_PROMPT_DIVULGACAO_COLABORACAO.md) |
+| 03 | 1.9 | Divulgação persuasiva (uso e colaboração), autonomia, documentação, arquitetura, SQL, AI Playbook, aplicação do Impeccable e ajustes de delta/IDs | Nova tarefa incremental | [Mestre III](CNABX_PROMPT_DIVULGACAO_COLABORACAO.md) |
 
 "Executada" indica o relato do solicitante, não comprovação de homologação de cada recurso. O estado efetivo será descoberto pelo agente no projeto.
 
