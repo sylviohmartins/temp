@@ -322,6 +322,12 @@
           "description": "persistência, revisão, audit e export",
           "mandatory": true,
           "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R19.3",
+          "description": "estado de continuidade mínimo, schema estrito, plano e artefatos vinculados, rejeitar caminhos/chaves inválidos e conclusão forjada",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
         }
       ]
     },
@@ -389,6 +395,12 @@
         {
           "id": "R22.3",
           "description": "workflow durável, estado completo, entrega e revisão, rejeitar falso sucesso, ciclo, approval falso e retry incerto",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R22.4",
+          "description": "checkpoint, interrupção real, retomada em clone limpo, offline, confirmação remota e watchdog opcional sem efeitos não autorizados",
           "mandatory": true,
           "min_level": "CANDIDATE"
         }
@@ -463,6 +475,12 @@
         {
           "id": "R26.2",
           "description": "ACL por objeto, segredo, redaction e injection",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R26.3",
+          "description": "revisão e scanner de todos os commits a publicar, escopo de arquivos, destino autorizado, divergência e revogação; não confiar em texto persistido",
           "mandatory": true,
           "min_level": "CANDIDATE"
         }
@@ -647,6 +665,12 @@
           "description": "reutilizar store/protocolo, restore, fencing, crash após efeito, revogação e isolamento distribuído",
           "mandatory": true,
           "min_level": "TARGET"
+        },
+        {
+          "id": "R36.4",
+          "description": "handoff e takeover autenticado, leases/fencing e CAS no store existente; dois agentes reais autorizados e efeitos reconciliados",
+          "mandatory": true,
+          "min_level": "TARGET"
         }
       ]
     },
@@ -822,6 +846,12 @@
         {
           "id": "R45.3",
           "description": "descoberta, instalação seletiva, coexistência das duas skills e avaliação de adapters sem duplicação",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R45.4",
+          "description": "skill de continuidade seletiva, coexistência com mission-control e sem duplicação de estado, store ou protocolo",
           "mandatory": true,
           "min_level": "CANDIDATE"
         }
@@ -1203,6 +1233,12 @@
         {
           "id": "R66.3",
           "description": "comparação pareada rota fixa/adaptativa e execução direta/delegada; qualidade, tokens, latência, custo por sucesso",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R66.4",
+          "description": "comparar Git incremental e continuidade estruturada em trabalho longo e handoffs; perda, retrabalho, latência, custo/tokens reais e qualidade",
           "mandatory": true,
           "min_level": "TARGET"
         }

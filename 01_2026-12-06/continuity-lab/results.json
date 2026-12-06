@@ -1,0 +1,56 @@
+{
+  "scope": "synthetic reference and packaging regression; no real agent runtime or corporate homologation",
+  "revision": "1.11",
+  "requirements": 66,
+  "criteria": 152,
+  "previous_criteria_preserved": 146,
+  "original_zip_hashes_verified": 48,
+  "original_tests_reexecuted": 15,
+  "original_negative_cases_accepted": 4,
+  "original_benchmark_reexecuted": false,
+  "prior_files_unchanged": 953,
+  "changed_previous_files": [
+    "PROMPT_MESTRE_01.md",
+    "README.md",
+    "acceptance/README.md",
+    "acceptance/minimum_contract.json",
+    "acceptance/verify_package.py",
+    "adaptive-execution-lab/test_policy.py",
+    "agent/INPUTS.json",
+    "agent/SKILLS.json",
+    "agent/START_HERE.md",
+    "communication-lab/tests/test_integration.py"
+  ],
+  "suites": [
+    {
+      "suite": "continuity",
+      "exit": 0,
+      "output": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.203s\n\nOK\n"
+    },
+    {
+      "suite": "adaptive",
+      "exit": 0,
+      "output": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "suite": "decisions",
+      "exit": 0,
+      "output": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.009s\n\nOK\n"
+    },
+    {
+      "suite": "qualification",
+      "exit": 0,
+      "output": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.436s\n\nOK\n"
+    },
+    {
+      "suite": "protocol",
+      "exit": 0,
+      "output": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.110s\n\nOK\n"
+    },
+    {
+      "suite": "communication",
+      "exit": 0,
+      "output": "................................\n----------------------------------------------------------------------\nRan 32 tests in 0.601s\n\nOK\n"
+    }
+  ]
+}

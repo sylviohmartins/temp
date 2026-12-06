@@ -13,3 +13,5 @@ python -B acceptance/test_qualification.py e python -B acceptance/check_qualific
 R24.3/R38.3: executar communication-lab e testes de integração da skill, revisar semanticamente os rascunhos e comprovar invocação/fallback e isolamento na execução real. Não confundir resultado literal com aprovação semântica.
 
 Roteamento e missões: seção 17.9, agent/SKILLS.json e adaptive-execution-lab/README.md. Execute python -B adaptive-execution-lab/test_policy.py; a prova local não homologa runtime ou execução distribuída. Preserve os critérios anteriores e valide os 11 adicionais no mesmo gate.
+
+Continuidade: seção 17.10, agent/SKILLS.json e continuity-lab/README.md. Execute python -B continuity-lab/test_policy.py; os seis critérios adicionais são parte dos mesmos gates. Provas locais não homologam runtime, ACL ou coordenação distribuída.

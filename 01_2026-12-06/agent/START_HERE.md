@@ -11,8 +11,10 @@ python -B acceptance/test_decisions.py
 python -B acceptance/test_qualification.py
 ~~~
 
-Resolva o caminho da base por agent/INPUTS.json e copie para workspace novo separado. Congele plano com acceptance/minimum_contract.json (146 mínimos); não remova critérios nem rebaixe evidência. Execute os laboratórios e o produto real conforme o prompt. Utilize o patch experimental quando compatível, não como substituto da implementação. Organize especialistas A–F e registre fallback se não houver delegação real. Execute os dois gates finais. Não declare homologação integral com testes parciais ou sintéticos. Consulte documentação técnica e registros legais somente quando necessários. Segurança, autorizações e critérios prevalecem.
+Resolva o caminho da base por agent/INPUTS.json e copie para workspace novo separado. Congele plano com acceptance/minimum_contract.json (152 mínimos); não remova critérios nem rebaixe evidência. Execute os laboratórios e o produto real conforme o prompt. Utilize o patch experimental quando compatível, não como substituto da implementação. Organize especialistas A–F e registre fallback se não houver delegação real. Execute os dois gates finais. Não declare homologação integral com testes parciais ou sintéticos. Consulte documentação técnica e registros legais somente quando necessários. Segurança, autorizações e critérios prevalecem.
 
 Na etapa de redação e revisão, use agent/SKILLS.json e seção 15.2; valide R24.3 e R38.3. Não carregue a skill para diagnosticar nem o laboratório na operação. As etapas e os gates anteriores permanecem.
 
 Roteamento e missões: seção 17.9, agent/SKILLS.json e adaptive-execution-lab/README.md. Execute python -B adaptive-execution-lab/test_policy.py; a prova local não homologa runtime ou execução distribuída. Preserve os critérios anteriores e valide os 11 adicionais no mesmo gate.
+
+Continuidade: seção 17.10, agent/SKILLS.json e continuity-lab/README.md. Execute python -B continuity-lab/test_policy.py; os seis critérios adicionais são parte dos mesmos gates. Provas locais não homologam runtime, ACL ou coordenação distribuída.
