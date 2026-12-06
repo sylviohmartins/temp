@@ -1,4 +1,0 @@
-environments:
-  - id: staging
-    label: Homologação
-    tier: nonproduction

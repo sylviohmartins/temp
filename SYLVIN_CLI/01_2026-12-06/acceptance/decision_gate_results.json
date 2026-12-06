@@ -1,5 +1,0 @@
-{
-  "scope": "synthetic checker tests; no agent or product execution",
-  "output": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.008s\n\nOK\n",
-  "passed": 13
-}

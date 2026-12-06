@@ -1,9 +1,0 @@
-{
-  "id": "S17",
-  "stage": "semantic",
-  "code": "reference_missing",
-  "valid": false,
-  "base": "valid/websphere-shared-host",
-  "replace": "logs.yaml",
-  "reason": "O vínculo de logs referencia contexto de outra organização."
-}

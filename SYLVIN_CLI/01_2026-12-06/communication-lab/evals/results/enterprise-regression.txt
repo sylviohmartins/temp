@@ -1,2 +1,0 @@
-{"scope": "SYNTHETIC; reference adapter not SylvIN or live enterprise services", "candidate": "/usr/bin/python3", "passed": 100, "total": 100}
-

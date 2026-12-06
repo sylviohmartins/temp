@@ -1,7 +1,0 @@
-presets:
-  - id: was-default
-    kind: logs
-    version: 1
-    params:
-      format: was
-      auth: {ref: exemplo/secret/indevido}

@@ -1,2 +1,0 @@
-Fictional customer reference: fake-orders-03
-Requested check: processing status.

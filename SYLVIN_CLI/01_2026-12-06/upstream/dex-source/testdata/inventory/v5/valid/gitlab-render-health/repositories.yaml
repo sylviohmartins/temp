@@ -1,7 +1,0 @@
-project_repositories:
-  - id: portal-primary
-    project_ref: portal
-    repository_ref: repository/portal-source
-    role: primary
-    subdirectory: .
-    actions: [read]

@@ -1,9 +1,0 @@
-{
-  "id": "S30",
-  "stage": "preflight",
-  "valid": false,
-  "base": "valid/gitlab-render-health",
-  "operation": "deployment.deploy",
-  "provider": "render",
-  "reason": "Somente se o adapter de deploy Render não estiver compilado; cenário condicionado à matriz de capabilities."
-}

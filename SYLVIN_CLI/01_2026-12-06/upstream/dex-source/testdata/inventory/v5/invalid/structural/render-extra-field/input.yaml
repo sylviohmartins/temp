@@ -1,6 +1,0 @@
-integrations:
-  - id: render-main
-    provider: render
-    connection_ref: render-api
-    spec:
-      url_magic: indevido

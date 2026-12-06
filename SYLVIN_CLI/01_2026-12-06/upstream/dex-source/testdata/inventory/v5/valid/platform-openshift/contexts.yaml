@@ -1,3 +1,0 @@
-contexts:
-  - project_ref: api
-    environment_ref: production

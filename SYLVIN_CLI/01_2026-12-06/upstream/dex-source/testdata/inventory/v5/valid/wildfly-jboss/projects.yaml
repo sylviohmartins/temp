@@ -1,4 +1,0 @@
-projects:
-  - id: pedidos
-    label: Pedidos
-    kind: application

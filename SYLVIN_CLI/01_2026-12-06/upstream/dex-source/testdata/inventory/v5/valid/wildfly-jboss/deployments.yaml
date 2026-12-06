@@ -1,9 +1,0 @@
-deployment_bindings:
-  - id: pedidos-wildfly
-    context_ref: exemplo/pedidos/staging
-    target_ref: deployment-target/pedidos-wildfly
-    actions: [status]
-  - id: pedidos-jboss
-    context_ref: exemplo/pedidos/staging
-    target_ref: deployment-target/pedidos-jboss
-    actions: [status]

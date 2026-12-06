@@ -1,8 +1,0 @@
-schema_version: '1.0'
-type: policy
-project_id: cnab
-source_ref: synthetic_fixture
-content:
-  external_network: false
-  mutations: false
-  allowed_mode: PLAN

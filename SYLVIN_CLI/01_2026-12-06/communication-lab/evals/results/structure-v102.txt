@@ -1,9 +1,0 @@
-{
-  "name": "persuasive-communication",
-  "description_chars": 363,
-  "skill_lines": 33,
-  "skill_bytes": 5560,
-  "linked_files": 11,
-  "pass": true
-}
-

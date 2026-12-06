@@ -1,5 +1,0 @@
-connections:
-  - id: servidor
-    transport: sftp
-    endpoint: {host: host.example.org, port: 22}
-    auth: {method: token, ref: exemplo/ssh/token}

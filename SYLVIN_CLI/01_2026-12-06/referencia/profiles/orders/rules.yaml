@@ -1,7 +1,0 @@
-schema_version: '1.0'
-type: rules
-project_id: orders
-source_ref: synthetic_fixture
-content:
-  terminal_success_event: order_confirmed
-  missing_evidence: INCONCLUSIVE

@@ -1,6 +1,0 @@
-resources:
-  - id: was-hml-01
-    kind: host
-    spec:
-      hostname: was-hml-01.example.org
-      os: linux
