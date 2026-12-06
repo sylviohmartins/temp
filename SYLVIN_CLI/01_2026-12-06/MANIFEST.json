@@ -1,28 +1,28 @@
 {
   "round": "01",
-  "revision": "1.5",
+  "revision": "1.6",
   "date": "2026-12-06",
-  "scope": "single authorized DEX snapshot and synthetic labs; not deployment",
+  "scope": "single DEX snapshot and synthetic labs; not deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 156272,
-      "sha256": "aae72ab10a49f8db5b426a43f53383621d2c7a9f354794bb430b483f4a421fac"
+      "bytes": 160899,
+      "sha256": "a42c5bc73a9cbf3d9c36038731cb72f847982e222548848fbbd6c610b51a0ede"
     },
     {
       "path": "README.md",
-      "bytes": 1611,
-      "sha256": "dddabc0a6c2370d5101e020dfa22e21ad7a342be52707619662f15ffb829941e"
+      "bytes": 1751,
+      "sha256": "0776c7ab6f4cbb41ee643ab8fb63f71b2994c6a5400b04f3b65e71a995d48932"
     },
     {
       "path": "acceptance/README.md",
       "bytes": 1275,
-      "sha256": "e58795dc7f2cba019243c71b51a9c1bfcb764a2448cb82430eb4be90349a13f5"
+      "sha256": "a75f0fcdef764c90ade5d606f54e31bbd9c5e3e230565993931704db9171dbfb"
     },
     {
       "path": "acceptance/check_decisions.py",
       "bytes": 3768,
-      "sha256": "4929db5cbcd4cb509548650d833f5f50485ee1fdb0bb2bcb87c388bf218ebbd9"
+      "sha256": "7c80e9d1dbec1455168b96144b7ce659393a72432861fb7960db0db1f2471c32"
     },
     {
       "path": "acceptance/decision_gate_results.json",
@@ -36,8 +36,8 @@
     },
     {
       "path": "acceptance/verify_package.py",
-      "bytes": 1895,
-      "sha256": "d926d6cd134c8d753b2743954bc6b85a26344492ef8e2f715158bb77a2ec20c0"
+      "bytes": 2007,
+      "sha256": "04a0a58325c09d0fb2dc9eb7ed31a4359334c9fa99e6258720e6125129228289"
     },
     {
       "path": "acceptance/visual_contract.json",
@@ -46,8 +46,8 @@
     },
     {
       "path": "agent/START_HERE.md",
-      "bytes": 1657,
-      "sha256": "b9257d9d32b73dc9da37fdc0e0f05df2edcb97f530a9429ebde68040b46d7d0b"
+      "bytes": 1840,
+      "sha256": "450024bc538ae86947aa1632f9fb9991e62e8eaa827169fe99dc23438510c1b3"
     },
     {
       "path": "enterprise-lab/README.md",
@@ -673,6 +673,26 @@
       "path": "laboratorio/requirements.txt",
       "bytes": 123,
       "sha256": "8a23197362053c30a8e321819ceb52761f628d6043c75fa7e6c5f08239efba2a"
+    },
+    {
+      "path": "protocol-lab/README.md",
+      "bytes": 4209,
+      "sha256": "f1a5f3fe6e44cca919cf813983d61e3c06a3f6a5e67dbcff3fbd5a6fc2a83bfe"
+    },
+    {
+      "path": "protocol-lab/registry.py",
+      "bytes": 2717,
+      "sha256": "bc17d659b7901b9c8273cb08c2b71d889df881a1de1f9d0a3ecd904039c615ab"
+    },
+    {
+      "path": "protocol-lab/results.json",
+      "bytes": 397,
+      "sha256": "7ba32a2ca40021420ddffc4602bd4e4d81c6e7b0c2f9b7ac4af2ce0d400d5280"
+    },
+    {
+      "path": "protocol-lab/test_registry.py",
+      "bytes": 3454,
+      "sha256": "da687a001d0ef4f75e06d75515f3057ae818bedc92d6063e1773989d40496cb7"
     },
     {
       "path": "referencia/DESIGN.md",
