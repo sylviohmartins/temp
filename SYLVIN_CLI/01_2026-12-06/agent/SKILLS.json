@@ -65,7 +65,7 @@
     {
       "name": "mission-control",
       "path": "skills/mission-control/SKILL.md",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "phases": {
         "compound_plan": "plan",
         "coordinate_mission": "coordinate",

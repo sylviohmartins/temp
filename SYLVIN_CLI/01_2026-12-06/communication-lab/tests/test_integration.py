@@ -95,7 +95,7 @@ class Integration(unittest.TestCase):
    z=run(args+["--execute"]);self.assertEqual(z.returncode,0,z.stderr)
    rows=[json.loads(x) for x in (p/"out.jsonl").read_text().splitlines()];self.assertEqual(len(rows),5);self.assertFalse(any("error" in x for x in rows));self.assertTrue(all(x["output"]["adapter_kind"]=="fixture" for x in rows))
  def test_minimum_criteria(self):
-  c=json.loads((R/"acceptance/minimum_contract.json").read_text());self.assertEqual(len(c["requirements"]),66);self.assertEqual(sum(len(q["criteria"]) for q in c["requirements"]),152)
+  c=json.loads((R/"acceptance/minimum_contract.json").read_text());self.assertEqual(len(c["requirements"]),66);self.assertEqual(sum(len(q["criteria"]) for q in c["requirements"]),156)
   ids={x["id"]:x for q in c["requirements"] for x in q["criteria"]}
   self.assertEqual(ids["R24.3"]["min_level"],"CANDIDATE");self.assertEqual(ids["R38.3"]["min_level"],"TARGET")
 if __name__=="__main__":unittest.main()

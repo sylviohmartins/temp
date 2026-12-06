@@ -45,5 +45,5 @@ class Integration(unittest.TestCase):
    self.assertEqual(set(x["phases"])&set(x["excluded_phases"]),set())
  def test_contract(self):
   root=Path(__file__).resolve().parents[1];c=json.loads((root/"acceptance/minimum_contract.json").read_text())
-  self.assertEqual(len(c["requirements"]),66);self.assertEqual(sum(len(q["criteria"]) for q in c["requirements"]),152)
+  self.assertEqual(len(c["requirements"]),66);self.assertEqual(sum(len(q["criteria"]) for q in c["requirements"]),156)
 if __name__=="__main__":unittest.main()

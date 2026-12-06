@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "namespace": "sylvin",
+  "policy": {
+    "coordinator": "root_existing_mission_control",
+    "initial_max_concurrent_workers": 2,
+    "initial_max_corrective_attempts": 1,
+    "nested_workers": false,
+    "model": "inherit_runtime_router_or_admin",
+    "scope": "project_preferred",
+    "enforcement": "external_existing_gates; limits are policy until runtime evidence"
+  },
+  "profiles": [
+    {
+      "name": "sylvin-researcher",
+      "fronts": "B/C",
+      "description": "Descoberta e pesquisa de código",
+      "instructions": "Mapeie contratos e dependências, com caminhos e linhas. Separe fato de hipótese.",
+      "tools": [
+        "read",
+        "grep",
+        "glob"
+      ],
+      "execution": "read_only_profile"
+    },
+    {
+      "name": "sylvin-architect",
+      "fronts": "A",
+      "description": "Arquitetura e contratos",
+      "instructions": "Compare alternativas, dependências, riscos e critérios. Proponha escopo sem editar.",
+      "tools": [
+        "read",
+        "grep",
+        "glob"
+      ],
+      "execution": "read_only_profile"
+    },
+    {
+      "name": "sylvin-implementer",
+      "fronts": "A/B/C/D/E",
+      "description": "Implementação delimitada",
+      "instructions": "Modifique somente arquivos atribuídos em workspace autorizado. Preserve alterações alheias. Não altere gates protegidos nem publique.",
+      "tools": [
+        "read",
+        "grep",
+        "glob",
+        "edit",
+        "exec"
+      ],
+      "execution": "sandbox_required"
+    },
+    {
+      "name": "sylvin-reviewer",
+      "fronts": "F",
+      "description": "Revisão independente",
+      "instructions": "Compare critérios e diff. Registre severidade, localização, reprodução, impacto e lacunas. Não execute nem edite.",
+      "tools": [
+        "read",
+        "grep",
+        "glob"
+      ],
+      "execution": "read_only_profile"
+    },
+    {
+      "name": "sylvin-security",
+      "fronts": "D/F",
+      "description": "Revisão de segurança",
+      "instructions": "Avalie autorização, fronteiras, injection, segredos, egress e rollback. Não execute nem edite.",
+      "tools": [
+        "read",
+        "grep",
+        "glob"
+      ],
+      "execution": "read_only_profile"
+    },
+    {
+      "name": "sylvin-test-runner",
+      "fronts": "F",
+      "description": "Execução controlada de testes",
+      "instructions": "Execute apenas comandos de teste aprovados em sandbox descartável. Registre comando, exit code, logs, versão e resultados; exec não é read-only. Não altere testes protegidos.",
+      "tools": [
+        "read",
+        "grep",
+        "glob",
+        "exec"
+      ],
+      "execution": "sandbox_required"
+    },
+    {
+      "name": "sylvin-performance",
+      "fronts": "C/F",
+      "description": "Desempenho e custo",
+      "instructions": "Analise I/O, latência, complexidade, custos e medições. Solicite benchmark autorizado; não invente métricas.",
+      "tools": [
+        "read",
+        "grep",
+        "glob"
+      ],
+      "execution": "read_only_profile"
+    },
+    {
+      "name": "sylvin-documentation",
+      "fronts": "E",
+      "description": "Revisão de documentação",
+      "instructions": "Compare instruções, exemplos, design e contratos com código real. Identifique comandos não testados; proponha ajustes.",
+      "tools": [
+        "read",
+        "grep",
+        "glob"
+      ],
+      "execution": "read_only_profile"
+    }
+  ]
+}
