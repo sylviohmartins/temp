@@ -5,7 +5,7 @@ This is not an emulation of Itaú, Bradesco or any real institution. All identif
 ## Inputs for a fresh agent
 
 - repositories/payments.bundle and repositories/orders.bundle: independent Git repositories with main/develop and separate deployed revision; source snapshots include architecture JSON, Mermaid and runbooks.
-- profiles/*.yaml: JSON-compatible YAML 1.2 input contracts, not a claim of compatibility with the DEX schema.
+- profiles/*.yaml: JSON-compatible YAML 1.2 input contracts, not a claim of compatibility with the production configuration schema.
 - fixtures/: simulated ITSM tickets, attachments, logs, ledger, mesh, retention, deployment.
 - catalog.json: identities of the synthetic repositories.
 - mock_server.py: loopback-only HTTP server, pagination, read-only policy and denied-access fixture.

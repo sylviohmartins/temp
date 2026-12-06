@@ -1,23 +1,18 @@
-# SylvIN CLI — rodada 01 · 06/12/2026 · revisão 1.7
+# SylvIN CLI — rodada 01 · 06/12/2026 · revisão 1.8
 
-**Único prompt atual:** [PROMPT_MESTRE_01.md](PROMPT_MESTRE_01.md). Leia [agent/START_HERE.md](agent/START_HERE.md).
-O pacote tem uma única base DEX: milestone/25-tui-foundation, commit ad97cb577894a37eb9adfe5ef418b7b4fda33758. Não há histórico DEX multibranch, versões antigas ou prompts anteriores dentro da rodada ativa. A autorização de adaptação foi declarada pelo proprietário; preserve segurança e direitos de terceiros.
+**Execute [PROMPT_MESTRE_01.md](PROMPT_MESTRE_01.md).** Comece em [agent/START_HERE.md](agent/START_HERE.md). O mapa [agent/INPUTS.json](agent/INPUTS.json) identifica a base única congelada e os insumos operacionais. Preserve licenças, integridade, compatibilidade e segurança.
 
-| Caminho | Finalidade |
+| Insumo | Uso |
 |---|---|
-| upstream/dex-source/ | Único snapshot DEX autorizado |
-| upstream/SELECTION.json e PROVENANCE.md | Origem e seleção encerrada |
-| referencia/ | Baseline visual, perfis, testes; notas DEX históricas apenas como evidência |
-| laboratorio/ | Laboratórios anteriores e resultados sintéticos |
-| enterprise-lab/ | Dois repos fictícios, diagramas, perfis, fixtures, avaliador |
-| knowledge/AI_MASTERY_DECISIONS.md | Síntese seletiva do anexo AI Mastery |
-| hosting/ | Pages e fallback visual |
-| acceptance/ | Integridade, contrato visual, checker de decisões e testes |
-| MANIFEST.json | SHA-256 do pacote |
-Execute python -B acceptance/verify_package.py e python -B acceptance/test_decisions.py. Congele plano de 66 requisitos; analise cada subcritério, decida, implemente quando aplicável, valide e registre recusas/pendências. Os bundles do enterprise-lab são apenas repositórios de teste, não alternativas do DEX. Não reexecute benchmarks históricos indiscriminadamente. Resultados sintéticos não homologam integração real. CNABX permanece independente.
+| agent/INPUTS.json | Caminhos, identidade da base e entradas da execução |
+| referencia/ | Design, naming, HTML, capturas, contratos e perfis |
+| knowledge/ENGINEERING_DECISIONS.md | Decisões de engenharia e eficiência |
+| laboratorio/ | Extração, assincronismo e colaboração |
+| enterprise-lab/ | Importação de projetos, arquitetura e investigação |
+| protocol-lab/ | Protocolo sequencial, idempotência e concorrência |
+| qualification-lab/ | Patch experimental, três ambientes, avaliador e resultados |
+| hosting/ | Implantação e fallback com fidelidade visual |
+| acceptance/ | 66 requisitos, 133 critérios mínimos, verificadores e testes |
+| MANIFEST.json | Integridade do pacote |
 
-[Protocolo SylvIN — contrato e laboratório](protocol-lab/README.md): numeração global de cases e runs, sem reset, DV e concorrência.
-
-## Homologação 1.7
-
-[Qualification Lab](qualification-lab/README.md) contém patch Go experimental, avaliador 3 ambientes, resultados e [cobertura](qualification-lab/COVERAGE.md). O prompt é a fonte de verdade. Leia acceptance/minimum_contract.json (133 mínimos) e check_qualification.py; nenhum requisito do produto inteiro está homologado. Preserve design e snapshot.
+Use somente os arquivos pertinentes a cada fase. Os registros de origem, referências técnicas e resultados históricos ficam disponíveis para consulta sob demanda, sem tarefas de pesquisa ou reconstrução da origem. Não reexecute versões anteriores. Não confunda fixtures ou evidências parciais com homologação. CNABX permanece independente.

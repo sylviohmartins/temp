@@ -1,6 +1,6 @@
 > Artefatos de prova de conceito histórica, preservados como insumo. A autoridade é PROMPT_MESTRE_01.md atual na raiz; não execute revisões históricas como novas missões. Resultados da rodada 1.7 em qualification-lab/evidence/.
 
-# CNABTrace — Laboratório sintético inicial
+# Laboratório de extração, investigação e coordenação
 
 Este material é uma prova de conceito local, independente do CNABX, para orientar a implementação pelo agente. Não é uma integração corporativa, ferramenta forense certificada ou versão pronta para produção. Os casos, entidades, grupos, arquivos e logs são fictícios. Não use anexos de clientes ou documentos não confiáveis neste harness: os parsers ilustrativos não possuem todo o isolamento necessário à produção.
 
@@ -35,12 +35,12 @@ A API simulada coletou cinco incidentes, cinco anotações e 11 anexos em três 
 
 ## Próxima rodada no agente
 
-Leia o prompt mestre independente anexado. Descubra Brain e o ambiente real, execute as fases e valide todos os R01–R41 no nível de evidência adequado. Não use os resultados locais como homologação do ambiente corporativo. Reutilize o laboratório criticamente, expanda fixtures e mantenha o avaliador/gabarito separado da entrada em trials independentes. Não modifique CNABX. Não publique dados, artefatos ou segredos corporativos em repositório público. A decisão de nome, tecnologias, instalação, deploy e ações no ServiceNow está sujeita ao contexto e à autorização.
+Leia o prompt mestre independente anexado. Descubra Brain e o ambiente real, execute as fases e valide todos os R01–R66 no nível de evidência adequado. Não use os resultados locais como homologação do ambiente corporativo. Reutilize o laboratório criticamente, expanda fixtures e mantenha o avaliador/gabarito separado da entrada em trials independentes. Não modifique CNABX. Não publique dados, artefatos ou segredos corporativos em repositório público. A decisão de nome, tecnologias, instalação, deploy e ações no ServiceNow está sujeita ao contexto e à autorização.
 
 
-## Revisão 1.1 — SylvIN CLI e CNABTrace
+## Coordenação multiusuário
 
-O novo prompt mestre amplia a rodada 01, mantendo o CNABX independente. Execute também:
+Execute também:
 
 ```bash
 python collaboration_lab.py

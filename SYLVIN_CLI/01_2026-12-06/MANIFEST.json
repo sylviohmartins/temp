@@ -1,23 +1,23 @@
 {
   "round": "01",
-  "revision": "1.7",
+  "revision": "1.8",
   "date": "2026-12-06",
-  "scope": "single DEX snapshot, experimental patch and synthetic qualification; not corporate deployment",
+  "scope": "operational package; fixed base, contracts, synthetic labs and evidence; not corporate deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 169599,
-      "sha256": "e26b72a20285b0162eff404dc3889952b7dee04d6bc5af32cd860bb702a9a145"
+      "bytes": 160796,
+      "sha256": "83e5e6fd072814413240d7a805f5bec05ddcd64accd2be6c65d76d81667553d7"
     },
     {
       "path": "README.md",
-      "bytes": 2127,
-      "sha256": "17de9ee8132fb2b6a288b90d358ac41b5d369c4a7e992133a2e9c9ace657c09e"
+      "bytes": 1426,
+      "sha256": "9796aacab800de18e782af0f4fa84ba42c0d8a71c02978a5f4891418a71e034b"
     },
     {
       "path": "acceptance/README.md",
-      "bytes": 2440,
-      "sha256": "6a1b796066fcb63207067b5afc6e4561bf7817ffebc2f9c9fe864beccfeff4ba"
+      "bytes": 2462,
+      "sha256": "81222c73b40627384a209cdbebba4848482a5b851a4a43b49c21328432803701"
     },
     {
       "path": "acceptance/check_decisions.py",
@@ -36,8 +36,8 @@
     },
     {
       "path": "acceptance/minimum_contract.json",
-      "bytes": 28390,
-      "sha256": "7ec822d2ae5c03bc227d27b12d38a04dbbd597659600abd53504e8bc728fcc23"
+      "bytes": 28432,
+      "sha256": "301658364dd7725105d4dbac6bd8a7fa2ea4a871df2dc29e2e6df1a592d1219d"
     },
     {
       "path": "acceptance/test_decisions.py",
@@ -51,8 +51,8 @@
     },
     {
       "path": "acceptance/verify_package.py",
-      "bytes": 2318,
-      "sha256": "848f6ba1db244cd4048fa262daa59db5ac0e8c3c33ec3c8400645c24c33d5c88"
+      "bytes": 2435,
+      "sha256": "8ee761ebef03abb59e876ef19b425261eeaa4f2fd62d042769657e7c808d0e24"
     },
     {
       "path": "acceptance/visual_contract.json",
@@ -60,14 +60,19 @@
       "sha256": "9cc09398eea9ab6156d3aed533faec5cd920a8147a26608660600a1cd5f14b69"
     },
     {
+      "path": "agent/INPUTS.json",
+      "bytes": 1828,
+      "sha256": "3456545f51266d80270ba632b7a5b09162fc722e425c601605eabf85ee5e0df3"
+    },
+    {
       "path": "agent/START_HERE.md",
-      "bytes": 2240,
-      "sha256": "71bdde13ef993c74cc3df4c8f28d649a9c77cf4346cbce3b817bb818aa3c8c38"
+      "bytes": 1623,
+      "sha256": "b205aa9ac871962ad515dfe4c9227f885a62d8be2972fff64a88bdd5b230fdda"
     },
     {
       "path": "enterprise-lab/README.md",
-      "bytes": 3504,
-      "sha256": "fa79fe829d00ee7f8c4e506602cf07c4181f8f7b78547e59611b36815a9437ea"
+      "bytes": 3525,
+      "sha256": "9fe26be071360b4201259033c1fb31688ce04b4d6efd0969632de5144925e896"
     },
     {
       "path": "enterprise-lab/catalog.json",
@@ -425,14 +430,19 @@
       "sha256": "ab154164ac9724adbc4075d148d164eed5ae0126b35472d3178c12634058cd1e"
     },
     {
-      "path": "knowledge/AI_MASTERY_DECISIONS.md",
-      "bytes": 2663,
-      "sha256": "95e49a17a0df30173bb0eab3950c6fc423dc33d65aa23b6061db46081ad5c86a"
+      "path": "knowledge/ENGINEERING_DECISIONS.md",
+      "bytes": 2019,
+      "sha256": "2e0409584ee1a655cea204df3bb77286c26fd324bbed79f11e78813fbeaf8b8b"
+    },
+    {
+      "path": "knowledge/TECHNICAL_REFERENCES.md",
+      "bytes": 7671,
+      "sha256": "251cd2af8d0ec55629d385471fd054a49205b921aefb6f7c0327569f61e6c7dc"
     },
     {
       "path": "laboratorio/README.md",
-      "bytes": 6788,
-      "sha256": "dc061c916e2eb4b0ebf7cc109c13338b24127a78d7d74ad453d97f735c92e621"
+      "bytes": 6717,
+      "sha256": "cf5e1bf225a449eaf572dccc038587363586379a9384c1f8d00c0f2fc2b93462"
     },
     {
       "path": "laboratorio/async_lab.py",
@@ -716,8 +726,8 @@
     },
     {
       "path": "qualification-lab/README.md",
-      "bytes": 4314,
-      "sha256": "16fe5fcfceba0f1c865fd41d3b8dd0f629f7c1b80e1a2505400672f89fe5160d"
+      "bytes": 4318,
+      "sha256": "dc681ace0327bffc6cf05e49ff63725f1c1e720263a0853966ae63b9eae18a49"
     },
     {
       "path": "qualification-lab/candidate.patch",
@@ -750,6 +760,11 @@
       "sha256": "5cf3e395ca6725a5b37ebf1cfade346a4ac65435ab87fc0e9af512a7aac76310"
     },
     {
+      "path": "qualification-lab/evidence/engineering-benchmark-notes.md",
+      "bytes": 2663,
+      "sha256": "95e49a17a0df30173bb0eab3950c6fc423dc33d65aa23b6061db46081ad5c86a"
+    },
+    {
       "path": "qualification-lab/evidence/enterprise-rerun.log",
       "bytes": 144,
       "sha256": "f288cf6afeabddcfbcbae413b379c720760fcc8617fd540e50be640e056e1672"
@@ -778,6 +793,11 @@
       "path": "qualification-lab/evidence/initial.json",
       "bytes": 133508,
       "sha256": "d6c50f959dfe88fb2e5888a50ec977cc0c6e502b271f57ef9a5e5fa08e42311a"
+    },
+    {
+      "path": "qualification-lab/evidence/operational-review-v18.json",
+      "bytes": 474,
+      "sha256": "51a58969868311354d824ef8d2b333f7d3208971e7f35997bdc9699727c27d14"
     },
     {
       "path": "qualification-lab/evidence/protocol-rerun.log",
@@ -816,8 +836,8 @@
     },
     {
       "path": "referencia/DESIGN.md",
-      "bytes": 3747,
-      "sha256": "d10daa4fb3accb6f6d55424adaabae16065d93b3e6515f59bc24faffdd614585"
+      "bytes": 3608,
+      "sha256": "481c9bd54e750201b80d3fef40c4746ecae01ee317c5f6751739c76eddabb767"
     },
     {
       "path": "referencia/DEX_BASELINE.md",
@@ -831,8 +851,8 @@
     },
     {
       "path": "referencia/README.md",
-      "bytes": 2477,
-      "sha256": "2306a750be4b0e8abe2a6f5e1a7d3758a3b280afab6c46eb1d18db04899a62e9"
+      "bytes": 1011,
+      "sha256": "8ca95f05d548f2757274d6523e2b8deae9868d95c3abd3d4898aae0682d1550f"
     },
     {
       "path": "referencia/overview.html",

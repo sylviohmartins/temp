@@ -523,7 +523,7 @@
       "criteria": [
         {
           "id": "R31.1",
-          "description": "DEX, namespaces, contratos e ferramentas genéricas",
+          "description": "base de código, namespaces, contratos e ferramentas genéricas",
           "mandatory": true,
           "min_level": "CANDIDATE"
         },
@@ -863,7 +863,7 @@
       "criteria": [
         {
           "id": "R51.1",
-          "description": "replicação DEX, executável, contratos, imports, CI e docs",
+          "description": "evolução e migração da base, executável, contratos, imports, CI e docs",
           "mandatory": true,
           "min_level": "CANDIDATE"
         },
@@ -1016,7 +1016,7 @@
       "criteria": [
         {
           "id": "R60.1",
-          "description": "decisões AI Mastery, baseline e alternativas",
+          "description": "decisões de engenharia de contexto, baseline e alternativas",
           "mandatory": true,
           "min_level": "REVIEW"
         },
