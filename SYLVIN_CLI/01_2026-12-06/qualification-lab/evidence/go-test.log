@@ -1,0 +1,64 @@
+ok  	dex	0.528s
+ok  	dex/cmd/coverreport	0.015s
+ok  	dex/cmd/lintreport	0.011s
+ok  	dex/cmd/mutationreport	0.012s
+ok  	dex/cmd/testorder	0.068s
+ok  	dex/cmd/testreport	0.035s
+ok  	dex/internal/commands	2.124s
+ok  	dex/internal/commands/config	0.488s
+ok  	dex/internal/commands/config/init	0.524s
+ok  	dex/internal/commands/config/path	0.536s
+ok  	dex/internal/commands/config/validate	0.610s
+ok  	dex/internal/commands/credentials	0.529s
+ok  	dex/internal/commands/credentials/remove	0.530s
+ok  	dex/internal/commands/credentials/set	0.518s
+ok  	dex/internal/commands/credentials/status	0.475s
+?   	dex/internal/commands/docs	[no test files]
+ok  	dex/internal/commands/docs/generate	0.502s
+ok  	dex/internal/commands/env	0.513s
+ok  	dex/internal/commands/env/list	0.586s
+ok  	dex/internal/commands/env/show	0.547s
+ok  	dex/internal/commands/env/use	0.614s
+ok  	dex/internal/commands/host	0.456s
+ok  	dex/internal/commands/host/inspect	1.462s
+ok  	dex/internal/commands/host/inspect/service	1.011s
+ok  	dex/internal/commands/host/shared	0.004s
+?   	dex/internal/commands/incident	[no test files]
+?   	dex/internal/commands/incident/investigate	[no test files]
+ok  	dex/internal/commands/kit	0.458s
+?   	dex/internal/commands/logs	[no test files]
+ok  	dex/internal/commands/logs/get	0.668s
+ok  	dex/internal/commands/logs/get/service	0.237s
+ok  	dex/internal/commands/logs/list	8.410s
+ok  	dex/internal/commands/logs/list/service	0.024s
+ok  	dex/internal/commands/logs/search	0.500s
+ok  	dex/internal/commands/logs/search/service	0.072s
+ok  	dex/internal/commands/logs/shared	1.084s
+ok  	dex/internal/commands/logs/shared/collect	1.972s
+ok  	dex/internal/commands/logs/shared/contract	0.004s
+ok  	dex/internal/commands/logs/shared/credentials	0.003s
+ok  	dex/internal/core/archive	0.005s
+ok  	dex/internal/core/audit	0.089s
+ok  	dex/internal/core/config	0.262s
+ok  	dex/internal/core/files	0.060s
+ok  	dex/internal/core/operation	0.004s
+ok  	dex/internal/core/output	0.005s
+ok  	dex/internal/core/paths	0.010s
+ok  	dex/internal/core/size	0.003s
+ok  	dex/internal/core/storage	0.015s
+ok  	dex/internal/core/stream	0.004s
+ok  	dex/internal/core/ui	0.729s
+?   	dex/internal/features/incident/investigate	[no test files]
+ok  	dex/internal/providers/ftpfs	0.148s
+ok  	dex/internal/providers/keyring	0.017s
+ok  	dex/internal/providers/remote	0.009s
+ok  	dex/internal/providers/sshfs	4.557s
+?   	dex/internal/shared/inventory	[no test files]
+ok  	dex/internal/shared/inventory/v5	0.517s
+ok  	dex/internal/tools/coverreport	1.688s
+ok  	dex/internal/tools/lintreport	0.013s
+ok  	dex/internal/tools/mutationreport	0.036s
+ok  	dex/internal/tools/reporting	0.017s
+ok  	dex/internal/tools/testorder	0.028s
+ok  	dex/internal/tools/testreport	0.835s
+ok  	dex/schemas/v5	0.125s

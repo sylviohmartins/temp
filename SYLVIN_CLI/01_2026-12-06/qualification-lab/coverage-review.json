@@ -1,0 +1,401 @@
+{
+  "scope": "technical review of requirements, not final candidate acceptance; no full product requirement closed",
+  "rows": [
+    {
+      "id": "R01",
+      "state": "PARTIAL",
+      "observed": "snapshot fixado e patch restrito à pasta SylvIN",
+      "next_action": "descobrir Brain e responsáveis reais"
+    },
+    {
+      "id": "R02",
+      "state": "PARTIAL",
+      "observed": "comando Cobra executado, JSON validado e suíte legada verde",
+      "next_action": "paridade de flags, schemas, exit codes e branding final"
+    },
+    {
+      "id": "R03",
+      "state": "PARTIAL",
+      "observed": "configuração JSON estrita, mapeamento distinto e policy negativa",
+      "next_action": "integrar YAML v5 e política do Brain"
+    },
+    {
+      "id": "R04",
+      "state": "PARTIAL",
+      "observed": "identidade por ticket/escopo/correlação; colisões negativas",
+      "next_action": "tipos multimodais, CNPJ e desambiguação completa"
+    },
+    {
+      "id": "R05",
+      "state": "PARTIAL",
+      "observed": "evidência histórica de extração simples",
+      "next_action": "homologar parsers no CLI, fidelidade e localizadores"
+    },
+    {
+      "id": "R06",
+      "state": "PARTIAL",
+      "observed": "fixtures históricas OCR/frame/EML",
+      "next_action": "ASR, MSG, formatos restantes e cobertura"
+    },
+    {
+      "id": "R07",
+      "state": "PARTIAL",
+      "observed": "os.Root, limite, rejeição de path e JSON duplicado",
+      "next_action": "sandbox, scanner, bomb, macro e MIME"
+    },
+    {
+      "id": "R08",
+      "state": "BLOCKED",
+      "observed": "HTTP sintético paginado, não API ITSM real",
+      "next_action": "descobrir ACL/campos/anexos na instância autorizada"
+    },
+    {
+      "id": "R09",
+      "state": "BLOCKED",
+      "observed": "DOM offline histórico, download não comprovado",
+      "next_action": "browser autenticado real e comparação de bytes"
+    },
+    {
+      "id": "R10",
+      "state": "PARTIAL",
+      "observed": "paginação bounded e loop rejeitado",
+      "next_action": "lista incremental, watermark e checkpoint"
+    },
+    {
+      "id": "R11",
+      "state": "PARTIAL",
+      "observed": "arquitetura mapeada, ausência e serviço desconhecido tratados",
+      "next_action": "grafo de dependências e corroborar owners reais"
+    },
+    {
+      "id": "R12",
+      "state": "PARTIAL",
+      "observed": "Git real local e commit implantado sintético divergente",
+      "next_action": "metadata e binário realmente implantado"
+    },
+    {
+      "id": "R13",
+      "state": "BLOCKED",
+      "observed": "HTTP de logs/eventos fictício; falhas e paginação testadas",
+      "next_action": "Datadog provider, retenção e expansão reais"
+    },
+    {
+      "id": "R14",
+      "state": "BLOCKED",
+      "observed": "sem conexão AWS nesta rodada",
+      "next_action": "identidade, versão S3 e downloads autorizados"
+    },
+    {
+      "id": "R15",
+      "state": "BLOCKED",
+      "observed": "SQLite histórico, não Athena",
+      "next_action": "workgroup, parâmetros, custo e API real"
+    },
+    {
+      "id": "R16",
+      "state": "BLOCKED",
+      "observed": "mesh fictício anterior",
+      "next_action": "contratos e histórico real"
+    },
+    {
+      "id": "R17",
+      "state": "PARTIAL",
+      "observed": "escopo/correlação, timeline, repetição e falha tardia",
+      "next_action": "trace/span, relógios e causalidade real"
+    },
+    {
+      "id": "R18",
+      "state": "PARTIAL",
+      "observed": "rótulos em 124 jornadas, ambiguidades bloqueadas",
+      "next_action": "regra de negócio real, esperado e julgamento independente"
+    },
+    {
+      "id": "R19",
+      "state": "PARTIAL",
+      "observed": "JSON candidato e referência SQLite separada",
+      "next_action": "persistência integrada, artefatos originais, export e audit"
+    },
+    {
+      "id": "R20",
+      "state": "PARTIAL",
+      "observed": "testes históricos de reuso e relações",
+      "next_action": "memória no produto, isolamento e revisão temporal"
+    },
+    {
+      "id": "R21",
+      "state": "PARTIAL",
+      "observed": "zero LLM no recorte determinístico, sem chamadas no código",
+      "next_action": "trials reais de modelos, schemas de tool e custo"
+    },
+    {
+      "id": "R22",
+      "state": "PARTIAL",
+      "observed": "suite local assíncrona separada",
+      "next_action": "worker integrado e recuperação distribuída"
+    },
+    {
+      "id": "R23",
+      "state": "PENDING",
+      "observed": "contrato documentado, sem agenda candidata",
+      "next_action": "implementar schedule, dedup e checkpoints"
+    },
+    {
+      "id": "R24",
+      "state": "PARTIAL",
+      "observed": "rascunho PT-BR limitado e protótipo histórico",
+      "next_action": "relatórios completos, UI dinâmica e links autorizados"
+    },
+    {
+      "id": "R25",
+      "state": "BLOCKED",
+      "observed": "servidor sintético read-only; nenhum submit",
+      "next_action": "formulários e readback em sandbox autorizado"
+    },
+    {
+      "id": "R26",
+      "state": "PARTIAL",
+      "observed": "path escape, URL externa, redirect, injection e isolamento sintético",
+      "next_action": "threat model, autenticação real, ACL, secrets, retenção"
+    },
+    {
+      "id": "R27",
+      "state": "BLOCKED",
+      "observed": "patch local, nenhum deploy",
+      "next_action": "ADR QAS/SSO/IaC e piloto autorizado"
+    },
+    {
+      "id": "R28",
+      "state": "PARTIAL",
+      "observed": "harness 3 ambientes, falha identificada e duas sementes",
+      "next_action": "holdout independente real e trials de IA"
+    },
+    {
+      "id": "R29",
+      "state": "PARTIAL",
+      "observed": "pacote e instruções reproduzíveis",
+      "next_action": "docs geradas e handover Brain"
+    },
+    {
+      "id": "R30",
+      "state": "PARTIAL",
+      "observed": "todos IDs revisados; checker e matriz",
+      "next_action": "validar artefatos de execução completa no alvo"
+    },
+    {
+      "id": "R31",
+      "state": "PARTIAL",
+      "observed": "DEX/Cobra e feature experimental",
+      "next_action": "Brain, demais capacidades, TUI e GMUD"
+    },
+    {
+      "id": "R32",
+      "state": "PARTIAL",
+      "observed": "relações históricas simuladas",
+      "next_action": "mapear PI e related lists efetivas"
+    },
+    {
+      "id": "R33",
+      "state": "PARTIAL",
+      "observed": "reuso testado em laboratório histórico",
+      "next_action": "integração e políticas reais de paliativo"
+    },
+    {
+      "id": "R34",
+      "state": "BLOCKED",
+      "observed": "browser offline anterior, sem SSO",
+      "next_action": "descobrir mecanismo existente e sessão autorizada"
+    },
+    {
+      "id": "R35",
+      "state": "PARTIAL",
+      "observed": "dossiê e protocolo em provas separadas",
+      "next_action": "entidades integradas, participantes, ACL e histórico"
+    },
+    {
+      "id": "R36",
+      "state": "PARTIAL",
+      "observed": "coordenação SQLite e testes concorrentes separados",
+      "next_action": "store distribuído, fencing e recuperação"
+    },
+    {
+      "id": "R37",
+      "state": "BLOCKED",
+      "observed": "ADR conceitual, não permissões reais",
+      "next_action": "validar residência, identidade e trânsito"
+    },
+    {
+      "id": "R38",
+      "state": "PARTIAL",
+      "observed": "rascunho reduzido sem instrução maliciosa",
+      "next_action": "templates e campos reais, handoff e revisão"
+    },
+    {
+      "id": "R39",
+      "state": "PARTIAL",
+      "observed": "teste de métricas histórico, tempos medidos no novo lab",
+      "next_action": "dumps/JVM/DB e fontes reais"
+    },
+    {
+      "id": "R40",
+      "state": "PARTIAL",
+      "observed": "zero IA no recorte e orçamento sintético histórico",
+      "next_action": "medir modelos reais e cache integrado"
+    },
+    {
+      "id": "R41",
+      "state": "PARTIAL",
+      "observed": "protótipo visual e resultados históricos",
+      "next_action": "painel com estado persistido, Impeccable e autenticação"
+    },
+    {
+      "id": "R42",
+      "state": "PARTIAL",
+      "observed": "snapshot único, build/teste/vet reais",
+      "next_action": "revalidação no runtime autorizado e dependências"
+    },
+    {
+      "id": "R43",
+      "state": "PARTIAL",
+      "observed": "convenção definida; binário experimental ainda usa marca DEX",
+      "next_action": "migração completa e testes de distribuição"
+    },
+    {
+      "id": "R44",
+      "state": "PARTIAL",
+      "observed": "3 perfis JSON com campos e vocabulário diferentes",
+      "next_action": "integração YAML v5 e docs de squad completas"
+    },
+    {
+      "id": "R45",
+      "state": "PENDING",
+      "observed": "catálogo definido em prompt e protótipo",
+      "next_action": "implementar registry e descoberta Brain"
+    },
+    {
+      "id": "R46",
+      "state": "PENDING",
+      "observed": "branch TUI tem fundação, não UI funcional",
+      "next_action": "implementar TUI/paridade e testes PTY"
+    },
+    {
+      "id": "R47",
+      "state": "PARTIAL",
+      "observed": "build VitePress histórico e referência existente",
+      "next_action": "atualizar portal, gerar docs e testar candidato"
+    },
+    {
+      "id": "R48",
+      "state": "PARTIAL",
+      "observed": "design e contraste históricos preservados",
+      "next_action": "aplicar Impeccable e reaudit de UI real"
+    },
+    {
+      "id": "R49",
+      "state": "BLOCKED",
+      "observed": "alternativas Pages documentadas",
+      "next_action": "validar hospedagem, acesso e política corporativa"
+    },
+    {
+      "id": "R50",
+      "state": "PARTIAL",
+      "observed": "proveniência, patch aplicável e regressão real",
+      "next_action": "ADRs finais de cada capacidade e integração"
+    },
+    {
+      "id": "R51",
+      "state": "PARTIAL",
+      "observed": "patch sobre snapshot único, upstream intacto",
+      "next_action": "renomear e migrar produto integralmente"
+    },
+    {
+      "id": "R52",
+      "state": "BLOCKED",
+      "observed": "coleta HTTP local não é Datadog",
+      "next_action": "provider real e testes de contrato/integração"
+    },
+    {
+      "id": "R53",
+      "state": "PARTIAL",
+      "observed": "leitura SKILL.md e análise manual de fronteiras",
+      "next_action": "execução nativa no Devin se disponível e revisão independente"
+    },
+    {
+      "id": "R54",
+      "state": "PARTIAL",
+      "observed": "capturas originais preservadas",
+      "next_action": "regressão visual do candidato real e Impeccable"
+    },
+    {
+      "id": "R55",
+      "state": "BLOCKED",
+      "observed": "estratégia e build original histórico",
+      "next_action": "pipeline e deploy do alvo"
+    },
+    {
+      "id": "R56",
+      "state": "PARTIAL",
+      "observed": "pacote com patch, checks e manifestos",
+      "next_action": "execução efetiva no Devin e verificação do runtime"
+    },
+    {
+      "id": "R57",
+      "state": "PARTIAL",
+      "observed": "executável real, perfis mínimos e repos temporários",
+      "next_action": "onboarding automatizado/discovery e perfil gerado"
+    },
+    {
+      "id": "R58",
+      "state": "PARTIAL",
+      "observed": "arquitetura ausente, serviço desconhecido e drift testados",
+      "next_action": "diagrama completo/reconciliação corporativa"
+    },
+    {
+      "id": "R59",
+      "state": "PARTIAL",
+      "observed": "124 jornadas de binário experimental em três ambientes",
+      "next_action": "avaliar produto integral e holdout independente"
+    },
+    {
+      "id": "R60",
+      "state": "PARTIAL",
+      "observed": "síntese AI Mastery e recorte determinístico",
+      "next_action": "experimento comparativo real de contexto/grafo e tokens"
+    },
+    {
+      "id": "R61",
+      "state": "PARTIAL",
+      "observed": "frentes sequenciais, não subagentes reais",
+      "next_action": "delegação autorizada e QA independente"
+    },
+    {
+      "id": "R62",
+      "state": "PARTIAL",
+      "observed": "gate ampliado com mínimos e hashes",
+      "next_action": "rodar sobre execução real completa"
+    },
+    {
+      "id": "R63",
+      "state": "PARTIAL",
+      "observed": "registry SQLite, 200 concorrências e DV",
+      "next_action": "integrar Go/store institucional, restore e fencing"
+    },
+    {
+      "id": "R64",
+      "state": "PARTIAL",
+      "observed": "três ambientes, 2 sementes, patch reproduzido",
+      "next_action": "holdout externo e candidato integral"
+    },
+    {
+      "id": "R65",
+      "state": "PARTIAL",
+      "observed": "checker e negativos sintéticos",
+      "next_action": "aplicar gate a evidências reais, revisão independente"
+    },
+    {
+      "id": "R66",
+      "state": "PARTIAL",
+      "observed": "latência local e contagem de HTTP medidas",
+      "next_action": "baseline comparável e custo/tokens reais"
+    }
+  ]
+}

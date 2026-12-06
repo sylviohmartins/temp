@@ -1,7 +1,7 @@
 """Structural checker; never proves the truth of evidence or implementation."""
 import json,sys
 from pathlib import Path
-IDS={f"R{i:02}" for i in range(1,64)}
+IDS={f"R{i:02}" for i in range(1,67)}
 DECISIONS={"IMPLEMENT","REUSE","ADAPT","REJECT","DEFER","BLOCKED"}
 STATES={"PENDING","FAILED","PARTIAL","BLOCKED","VALIDATED","REUSED_VALIDATED"}
 DONE={"VALIDATED","REUSED_VALIDATED"}

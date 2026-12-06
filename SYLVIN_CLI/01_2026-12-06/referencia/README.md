@@ -1,6 +1,6 @@
 # SylvIN CLI — pacote de referência, revisão 1.2
 
-Execute exclusivamente o Prompt Mestre 01 v1.2 (arquivo na raiz do ZIP); não execute prompts antigos nem altere CNABX. A revisão 1.1 permanece somente como registro histórico de laboratório, não como segunda instrução a executar. CNAB é um perfil, não uma marca. Nenhum artefato privado do DEX foi redistribuído.
+Este diretório preserva a referência visual/schemas da revisão 1.2. Execute exclusivamente o Prompt Mestre 01 atual da raiz do pacote; este README histórico não altera o escopo. A revisão 1.1 permanece somente como registro histórico de laboratório, não como segunda instrução a executar. CNAB é um perfil, não uma marca. Nenhum artefato privado do DEX foi redistribuído.
 
 - `DEX_BASELINE.md`: inspeção e execução real da referência no Predator, incluindo limitações.
 - `DESIGN.md` e `NAMING.md`: especificações candidatas com justificativas e gates.

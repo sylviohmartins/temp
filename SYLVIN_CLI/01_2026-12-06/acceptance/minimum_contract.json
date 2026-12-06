@@ -1,0 +1,1134 @@
+{
+  "schema": 1,
+  "note": "minimum; add discovered subcriteria; no deletion, downgrade or N/A of minimum. TARGET positive proof, negatives safely in candidate sandbox.",
+  "requirements": [
+    {
+      "id": "R01",
+      "criteria": [
+        {
+          "id": "R01.1",
+          "description": "Brain e repos efetivos, baseline e owners",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R01.2",
+          "description": "CNABX preservado e escopo",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "criteria": [
+        {
+          "id": "R02.1",
+          "description": "comandos, help, schema e exit codes",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R02.2",
+          "description": "stdout estruturado e compatibilidade",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "criteria": [
+        {
+          "id": "R03.1",
+          "description": "schema, campos efetivos e precedência",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R03.2",
+          "description": "isolamento e políticas sem override",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "criteria": [
+        {
+          "id": "R04.1",
+          "description": "entrada, tipos, normalização e original",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R04.2",
+          "description": "CNPJ alfanumérico, zeros e ocorrência",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "criteria": [
+        {
+          "id": "R05.1",
+          "description": "extração texto/PDF/Office/tabelas/HTML",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R05.2",
+          "description": "fidelidade, hashes e localizadores",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "criteria": [
+        {
+          "id": "R06.1",
+          "description": "OCR, ASR, vídeo, MSG/EML e arquivos compostos",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R06.2",
+          "description": "cobertura, limites, formato indisponível",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "criteria": [
+        {
+          "id": "R07.1",
+          "description": "confinamento, MIME, tamanho, sandbox e scanner",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R07.2",
+          "description": "traversal, bomb, macro, injection e segredo",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "criteria": [
+        {
+          "id": "R08.1",
+          "description": "API ITSM real, ACL e campos/notas",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R08.2",
+          "description": "paginação, anexos e integridade",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "criteria": [
+        {
+          "id": "R09.1",
+          "description": "browser autenticado, formulário e downloads",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R09.2",
+          "description": "comparação API/browser em fixture e falhas seguras",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "criteria": [
+        {
+          "id": "R10.1",
+          "description": "lista incremental, watermark e overlap",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R10.2",
+          "description": "dedup, checkpoint e grupos autorizados",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "criteria": [
+        {
+          "id": "R11.1",
+          "description": "grafo, fronteiras e proveniência",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R11.2",
+          "description": "reconciliação de topologia e owners reais",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "criteria": [
+        {
+          "id": "R12.1",
+          "description": "Git e divergência main/develop/deploy",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R12.2",
+          "description": "versão efetivamente implantada e drift",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "criteria": [
+        {
+          "id": "R13.1",
+          "description": "Datadog real, filtros, paginação e retention",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R13.2",
+          "description": "expansão bounded, erros e cobertura",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "criteria": [
+        {
+          "id": "R14.1",
+          "description": "AWS/S3 identidade, escopo e versões",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R14.2",
+          "description": "integridade e bloqueio de conta/objeto incorreto",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "criteria": [
+        {
+          "id": "R15.1",
+          "description": "Athena workgroup, execução, custo e resultados",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R15.2",
+          "description": "SQL tipada, allowlist, limites e injection",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "criteria": [
+        {
+          "id": "R16.1",
+          "description": "Dynamo/Data Mesh eventos e contratos reais",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R16.2",
+          "description": "correlação, retenção e lacunas",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R17",
+      "criteria": [
+        {
+          "id": "R17.1",
+          "description": "identidade de ocorrência e dedup",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R17.2",
+          "description": "tempo, causalidade, clock skew e contraevidência",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "criteria": [
+        {
+          "id": "R18.1",
+          "description": "classificação com estados terminal, recuperado, esperado e inconclusivo",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R18.2",
+          "description": "hipóteses, causas múltiplas e evidências insuficientes",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R19",
+      "criteria": [
+        {
+          "id": "R19.1",
+          "description": "dossiê, schema, case/run, referências e hashes",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R19.2",
+          "description": "persistência, revisão, audit e export",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R20",
+      "criteria": [
+        {
+          "id": "R20.1",
+          "description": "memória, busca histórica e freshness",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R20.2",
+          "description": "ACL, promoção, revisão e expiração",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R21",
+      "criteria": [
+        {
+          "id": "R21.1",
+          "description": "tools determinísticas, schema e autorização",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R21.2",
+          "description": "medição real de modelo/tokens/custo/qualidade",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R22",
+      "criteria": [
+        {
+          "id": "R22.1",
+          "description": "estado, fila, checkpoint, retry, cancelamento",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R22.2",
+          "description": "crash, retomada e progresso observado",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R23",
+      "criteria": [
+        {
+          "id": "R23.1",
+          "description": "agenda, filtro, lote e dry-run",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R23.2",
+          "description": "overlap, dedup, limites e desligamento",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R24",
+      "criteria": [
+        {
+          "id": "R24.1",
+          "description": "relatórios técnico, executivo, central e handoff",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R24.2",
+          "description": "UI responsiva, estados reais e links",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R25",
+      "criteria": [
+        {
+          "id": "R25.1",
+          "description": "formulário real, prévia e aprovação autorizada",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R25.2",
+          "description": "drift, idempotência, readback e nenhuma escrita indevida",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R26",
+      "criteria": [
+        {
+          "id": "R26.1",
+          "description": "threat model, classificação, retenção, egress",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        },
+        {
+          "id": "R26.2",
+          "description": "ACL por objeto, segredo, redaction e injection",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R27",
+      "criteria": [
+        {
+          "id": "R27.1",
+          "description": "ADR QAS, IaC, custo, SSO e rollback",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        },
+        {
+          "id": "R27.2",
+          "description": "implantação/piloto somente quando autorizado",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R28",
+      "criteria": [
+        {
+          "id": "R28.1",
+          "description": "harness, positivos, negativos e mutações",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R28.2",
+          "description": "holdout independente e resultados versionados",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R28.3",
+          "description": "trials reais de IA quando aplicável",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R29",
+      "criteria": [
+        {
+          "id": "R29.1",
+          "description": "quickstart, referência gerada, schemas, runbooks",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R29.2",
+          "description": "Brain e handover por outra pessoa",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R30",
+      "criteria": [
+        {
+          "id": "R30.1",
+          "description": "cobertura, evidências reais e gate negativo",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R30.2",
+          "description": "decisões, lacunas e conclusão honesta",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "R31",
+      "criteria": [
+        {
+          "id": "R31.1",
+          "description": "DEX, namespaces, contratos e ferramentas genéricas",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R31.2",
+          "description": "integração Brain e GMUD proporcional sem efeitos indevidos",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R32",
+      "criteria": [
+        {
+          "id": "R32.1",
+          "description": "PI, relações e campos efetivos",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R32.2",
+          "description": "grafo bounded, ACL, ciclos e vínculo não causal",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R33",
+      "criteria": [
+        {
+          "id": "R33.1",
+          "description": "reuso condicionado a versão, ocorrência e evidência",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R33.2",
+          "description": "paliativo proposto, autorização e revisão KCS",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R34",
+      "criteria": [
+        {
+          "id": "R34.1",
+          "description": "browser existente, SSO pessoal e locators",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R34.2",
+          "description": "sem compartilhamento de sessão, dry-run e comparação",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R35",
+      "criteria": [
+        {
+          "id": "R35.1",
+          "description": "cases/runs/problems, participantes e triggers",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R35.2",
+          "description": "manifesto, revisões, índices e ACL",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R36",
+      "criteria": [
+        {
+          "id": "R36.1",
+          "description": "admissão atômica, dedup, lease e fencing",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R36.2",
+          "description": "concorrência distribuída, takeover e orçamento em store autorizado",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R37",
+      "criteria": [
+        {
+          "id": "R37.1",
+          "description": "ADR QAS/PRD, residência e custo",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        },
+        {
+          "id": "R37.2",
+          "description": "permissões de trânsito/storage, isolamento e rollback",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R38",
+      "criteria": [
+        {
+          "id": "R38.1",
+          "description": "template e formulários Central reais",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R38.2",
+          "description": "audience allowlist, revisão, handoff e vazamento",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R39",
+      "criteria": [
+        {
+          "id": "R39.1",
+          "description": "latência, erros, logs, denominadores e percentis",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R39.2",
+          "description": "dumps, parsers e limites sem coleta indevida",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R40",
+      "criteria": [
+        {
+          "id": "R40.1",
+          "description": "cache, reserva, freshness e ACL",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R40.2",
+          "description": "comparação A/B/C/D real de custo e qualidade",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R41",
+      "criteria": [
+        {
+          "id": "R41.1",
+          "description": "UI de casos com estado persistido, seguir e teclado",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R41.2",
+          "description": "auditoria Impeccable ou fallback distinto",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R42",
+      "criteria": [
+        {
+          "id": "R42.1",
+          "description": "snapshot fixado, build, testes e toolchain",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R42.2",
+          "description": "proveniência e direitos",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "R43",
+      "criteria": [
+        {
+          "id": "R43.1",
+          "description": "marca, nomes, aliases, schema e contratos",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R43.2",
+          "description": "migração e ausência de PII em ID",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R44",
+      "criteria": [
+        {
+          "id": "R44.1",
+          "description": "perfis/schema e dois domínios no mesmo binário",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R44.2",
+          "description": "referências de arquitetura, ITSM, queries, policy e templates",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R45",
+      "criteria": [
+        {
+          "id": "R45.1",
+          "description": "catálogo versionado e capabilities",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R45.2",
+          "description": "integração Brain e seleção contextual",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R46",
+      "criteria": [
+        {
+          "id": "R46.1",
+          "description": "TUI, teclado, preview, cancelamento e paridade",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R46.2",
+          "description": "PTY/headless, terminal restaurado e segurança ANSI",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R47",
+      "criteria": [
+        {
+          "id": "R47.1",
+          "description": "portal, referência gerada, build, links, busca e base path",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R47.2",
+          "description": "integração Brain, acesso e documentação efetiva",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R48",
+      "criteria": [
+        {
+          "id": "R48.1",
+          "description": "design system, dark/light, contraste, foco e mobile",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R48.2",
+          "description": "Impeccable aplicado/alternativa, correção e reaudit",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R49",
+      "criteria": [
+        {
+          "id": "R49.1",
+          "description": "ADR hosting estático versus dinâmico",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        },
+        {
+          "id": "R49.2",
+          "description": "acesso permitido/negado, TLS, custo e rollback",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R50",
+      "criteria": [
+        {
+          "id": "R50.1",
+          "description": "proveniência, ADR, alternativas e direitos",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        },
+        {
+          "id": "R50.2",
+          "description": "regressão e onboarding reproduzível",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R51",
+      "criteria": [
+        {
+          "id": "R51.1",
+          "description": "replicação DEX, executável, contratos, imports, CI e docs",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R51.2",
+          "description": "migração, compatibilidade e upstream intacto",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R52",
+      "criteria": [
+        {
+          "id": "R52.1",
+          "description": "provider Datadog, contrato, paginação, rate limit e legado",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R52.2",
+          "description": "consulta real autorizada e retenção",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R53",
+      "criteria": [
+        {
+          "id": "R53.1",
+          "description": "SKILL.md, versão e modalidade",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        },
+        {
+          "id": "R53.2",
+          "description": "achados, diff proporcional e regressão",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R54",
+      "criteria": [
+        {
+          "id": "R54.1",
+          "description": "fidelidade DOM e screenshot nas três vistas",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R54.2",
+          "description": "interação, acessibilidade e auditoria do candidato",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R55",
+      "criteria": [
+        {
+          "id": "R55.1",
+          "description": "build/pipeline, lockfile, dist e base path",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R55.2",
+          "description": "deploy, privacidade e acesso ou bloqueio fundamentado",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R56",
+      "criteria": [
+        {
+          "id": "R56.1",
+          "description": "pacote, snapshot único, manifesto e extração",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R56.2",
+          "description": "execução Devin, runtime e status",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R57",
+      "criteria": [
+        {
+          "id": "R57.1",
+          "description": "instalação e onboarding de repo em ambiente limpo",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R57.2",
+          "description": "descoberta, perfil e segundo domínio",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R58",
+      "criteria": [
+        {
+          "id": "R58.1",
+          "description": "docs, diagrama ausente/stale, Git e fronteiras",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R58.2",
+          "description": "corroboração de arquitetura/deploy real",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R59",
+      "criteria": [
+        {
+          "id": "R59.1",
+          "description": "CLI real contra fixtures, holdout e mutação",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R59.2",
+          "description": "telemetria, evidência, segurança e resposta",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R60",
+      "criteria": [
+        {
+          "id": "R60.1",
+          "description": "decisões AI Mastery, baseline e alternativas",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        },
+        {
+          "id": "R60.2",
+          "description": "medição comparativa de contexto, custo e benefício",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R61",
+      "criteria": [
+        {
+          "id": "R61.1",
+          "description": "frentes A–F, ownership, orçamento e handoffs",
+          "mandatory": true,
+          "min_level": "REVIEW"
+        },
+        {
+          "id": "R61.2",
+          "description": "delegação real ou fallback evidenciado e revisão independente",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R62",
+      "criteria": [
+        {
+          "id": "R62.1",
+          "description": "plano mínimo, decisões e testes negativos do gate",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R62.2",
+          "description": "recusas/pendências, hash, versões e níveis",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R63",
+      "criteria": [
+        {
+          "id": "R63.1",
+          "description": "protocolo e DV, case/run, serialização e idempotência",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R63.2",
+          "description": "autoridade distribuída, concorrência e restauração/fencing",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    },
+    {
+      "id": "R64",
+      "criteria": [
+        {
+          "id": "R64.1",
+          "description": "três ambientes heterogêneos no mesmo candidato",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R64.2",
+          "description": "casos negativos, dados não vistos e reprodução do patch",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R65",
+      "criteria": [
+        {
+          "id": "R65.1",
+          "description": "registro mínimo congelado, plano vinculado e evidência por hash",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R65.2",
+          "description": "rejeitar falsos positivos, stale, níveis e testes omitidos",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        }
+      ]
+    },
+    {
+      "id": "R66",
+      "criteria": [
+        {
+          "id": "R66.1",
+          "description": "latência p50/p95, chamadas, erros, baseline comparável",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R66.2",
+          "description": "medir IA real e custo por investigação, sem extrapolar fixture",
+          "mandatory": true,
+          "min_level": "TARGET"
+        }
+      ]
+    }
+  ]
+}

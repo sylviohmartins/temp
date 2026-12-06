@@ -1,0 +1,35 @@
+{
+  "scope": "reexecution in ChatGPT container using preserved v1.2/v1.1 ZIP artifacts; matching script/HTML hashes checked against package; concise observed summary, not raw output files",
+  "source_sha256": {
+    "referencia/test_preview.py": "631a69bd164426cc170f8be461b60947332a3504996cc66fe9a1cf888b22cb72",
+    "referencia/test_profiles.py": "c6e46195767dd807bd3dcd4c04d3e944534898464ca1a6bc88ccf828dbd582fb",
+    "referencia/overview.html": "df9527a571e6086abb174c9c93d30b9fd84a235d61bd101c13e19b0312c65681",
+    "laboratorio/lab.py": "57c2ec913e4a05b4090b5469f169424a67a5ba088bf90275c0b85fb26aaace1e"
+  },
+  "suites": [
+    {
+      "name": "reference preview",
+      "passed": 42,
+      "total": 42,
+      "result_file_sha256": "3bc6f7bf1f17612b6fe11acf74e7cf75fb908dbf6fe701d23e3b231fad43eb0b"
+    },
+    {
+      "name": "reference profiles",
+      "passed": 16,
+      "total": 16,
+      "result_file_sha256": "9aeb2e5271f90a9fbfaadf6bd959ccf13565c4770001e5f958e232a725d07ca1"
+    },
+    {
+      "name": "reference extraction/ITSM/visual",
+      "passed": 41,
+      "total": 41,
+      "result_file_sha256": "0e31555503f9eb6182e1ebced0978723cdd93ed1fbc65a9c4a2de6fd3e877329"
+    }
+  ],
+  "limitations": [
+    "static preview, not integrated UI",
+    "offline DOM and synthetic HTTP; live browser downloads remain unvalidated",
+    "OCR/video partial; MSG, legacy Office, audio ASR not homologated",
+    "no real AWS, Datadog, ServiceNow, Brain or LLM"
+  ]
+}

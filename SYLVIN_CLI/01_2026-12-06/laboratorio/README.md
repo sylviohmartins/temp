@@ -1,3 +1,5 @@
+> Artefatos de prova de conceito histórica, preservados como insumo. A autoridade é PROMPT_MESTRE_01.md atual na raiz; não execute revisões históricas como novas missões. Resultados da rodada 1.7 em qualification-lab/evidence/.
+
 # CNABTrace — Laboratório sintético inicial
 
 Este material é uma prova de conceito local, independente do CNABX, para orientar a implementação pelo agente. Não é uma integração corporativa, ferramenta forense certificada ou versão pronta para produção. Os casos, entidades, grupos, arquivos e logs são fictícios. Não use anexos de clientes ou documentos não confiáveis neste harness: os parsers ilustrativos não possuem todo o isolamento necessário à produção.

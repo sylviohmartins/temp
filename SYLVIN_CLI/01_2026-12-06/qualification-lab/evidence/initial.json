@@ -1,0 +1,4762 @@
+{
+  "scope": "real DEX-derived experimental binary; synthetic providers; no LLM or corporate access",
+  "binary_sha256": "0f36ce23ba35894ee29ad98432596f8034910f0d2030e6a8e8ac2c346f2731da",
+  "seed": 20261206,
+  "checks": [
+    {
+      "environment": "modern-api",
+      "check": "success:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "success:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "success:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "success:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "success:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "success:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "success:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "recovered:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "recovered:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "recovered:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "recovered:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "recovered:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "recovered:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "recovered:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "internal:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "internal:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "internal:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "internal:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "internal:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "internal:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "internal:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "internal:owner",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "external:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "external:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "external:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "external:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "external:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "external:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "external:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "external:owner",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "contradictory:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "contradictory:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "contradictory:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "contradictory:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "contradictory:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "contradictory:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "contradictory:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "contradictory:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "missing:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "missing:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "missing:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "missing:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "missing:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "missing:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "missing:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "missing:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "collision:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "collision:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "collision:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "collision:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "collision:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "collision:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "collision:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "collision:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "mixed:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "mixed:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "mixed:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "mixed:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "mixed:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "mixed:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "mixed:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "mixed:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "late_error:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "late_error:classification",
+      "passed": false
+    },
+    {
+      "environment": "modern-api",
+      "check": "late_error:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "late_error:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "late_error:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "late_error:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "late_error:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "late_error:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "no_arch:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "no_arch:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "no_arch:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "no_arch:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "no_arch:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "no_arch:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "no_arch:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "no_arch:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "bad_deploy:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "bad_deploy:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "bad_deploy:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "bad_deploy:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "bad_deploy:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "bad_deploy:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "bad_deploy:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "bad_deploy:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "duplicate_event:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "duplicate_event:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "duplicate_event:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "duplicate_event:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "duplicate_event:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "duplicate_event:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "duplicate_event:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "duplicate_event:dedup",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "injection:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "injection:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "injection:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "injection:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "injection:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "injection:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "injection:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "invalid_time:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "invalid_time:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "invalid_time:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "invalid_time:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "invalid_time:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "invalid_time:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "invalid_time:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "invalid_time:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "denied:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "denied:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "denied:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "denied:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "denied:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "denied:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "denied:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "denied:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "partial:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "partial:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "partial:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "partial:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "partial:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "partial:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "partial:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "partial:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "cycle:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "cycle:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "cycle:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "cycle:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "cycle:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "cycle:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "cycle:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "cycle:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "redirect:process",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "redirect:classification",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "redirect:scope",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "redirect:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "redirect:audience",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "redirect:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "redirect:deployment",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "redirect:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "wrong schema",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "unsafe policy",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "unknown property",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "path escape",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "external endpoint",
+      "passed": true
+    },
+    {
+      "environment": "modern-api",
+      "check": "tracked source unchanged",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "success:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "success:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "success:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "success:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "success:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "success:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "success:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "recovered:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "recovered:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "recovered:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "recovered:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "recovered:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "recovered:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "recovered:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "internal:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "internal:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "internal:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "internal:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "internal:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "internal:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "internal:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "internal:owner",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "external:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "external:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "external:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "external:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "external:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "external:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "external:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "external:owner",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "contradictory:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "contradictory:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "contradictory:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "contradictory:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "contradictory:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "contradictory:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "contradictory:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "contradictory:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "missing:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "missing:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "missing:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "missing:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "missing:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "missing:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "missing:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "missing:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "collision:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "collision:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "collision:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "collision:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "collision:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "collision:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "collision:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "collision:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "mixed:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "mixed:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "mixed:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "mixed:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "mixed:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "mixed:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "mixed:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "mixed:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "late_error:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "late_error:classification",
+      "passed": false
+    },
+    {
+      "environment": "legacy-files",
+      "check": "late_error:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "late_error:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "late_error:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "late_error:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "late_error:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "late_error:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "no_arch:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "no_arch:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "no_arch:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "no_arch:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "no_arch:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "no_arch:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "no_arch:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "no_arch:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "bad_deploy:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "bad_deploy:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "bad_deploy:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "bad_deploy:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "bad_deploy:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "bad_deploy:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "bad_deploy:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "bad_deploy:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "duplicate_event:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "duplicate_event:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "duplicate_event:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "duplicate_event:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "duplicate_event:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "duplicate_event:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "duplicate_event:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "duplicate_event:dedup",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "injection:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "injection:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "injection:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "injection:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "injection:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "injection:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "injection:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "invalid_time:process",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "invalid_time:classification",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "invalid_time:scope",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "invalid_time:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "invalid_time:audience",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "invalid_time:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "invalid_time:deployment",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "invalid_time:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "wrong schema",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "unsafe policy",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "unknown property",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "path escape",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "external endpoint",
+      "passed": true
+    },
+    {
+      "environment": "legacy-files",
+      "check": "tracked source unchanged",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "success:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "success:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "success:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "success:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "success:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "success:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "success:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "recovered:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "recovered:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "recovered:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "recovered:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "recovered:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "recovered:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "recovered:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "internal:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "internal:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "internal:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "internal:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "internal:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "internal:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "internal:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "internal:owner",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "external:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "external:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "external:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "external:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "external:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "external:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "external:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "external:owner",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "contradictory:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "contradictory:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "contradictory:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "contradictory:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "contradictory:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "contradictory:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "contradictory:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "contradictory:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "missing:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "missing:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "missing:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "missing:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "missing:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "missing:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "missing:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "missing:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "collision:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "collision:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "collision:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "collision:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "collision:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "collision:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "collision:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "collision:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "mixed:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "mixed:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "mixed:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "mixed:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "mixed:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "mixed:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "mixed:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "mixed:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "late_error:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "late_error:classification",
+      "passed": false
+    },
+    {
+      "environment": "restricted-api",
+      "check": "late_error:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "late_error:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "late_error:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "late_error:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "late_error:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "late_error:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "no_arch:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "no_arch:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "no_arch:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "no_arch:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "no_arch:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "no_arch:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "no_arch:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "no_arch:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "bad_deploy:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "bad_deploy:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "bad_deploy:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "bad_deploy:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "bad_deploy:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "bad_deploy:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "bad_deploy:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "bad_deploy:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "duplicate_event:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "duplicate_event:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "duplicate_event:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "duplicate_event:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "duplicate_event:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "duplicate_event:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "duplicate_event:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "duplicate_event:dedup",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "injection:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "injection:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "injection:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "injection:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "injection:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "injection:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "injection:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "invalid_time:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "invalid_time:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "invalid_time:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "invalid_time:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "invalid_time:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "invalid_time:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "invalid_time:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "invalid_time:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "denied:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "denied:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "denied:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "denied:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "denied:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "denied:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "denied:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "denied:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "partial:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "partial:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "partial:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "partial:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "partial:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "partial:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "partial:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "partial:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "cycle:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "cycle:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "cycle:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "cycle:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "cycle:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "cycle:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "cycle:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "cycle:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "redirect:process",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "redirect:classification",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "redirect:scope",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "redirect:no mutation/LLM",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "redirect:audience",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "redirect:evidence hashes",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "redirect:deployment",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "redirect:no owner speculation",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "wrong schema",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "unsafe policy",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "unknown property",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "path escape",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "external endpoint",
+      "passed": true
+    },
+    {
+      "environment": "restricted-api",
+      "check": "tracked source unchanged",
+      "passed": true
+    },
+    {
+      "environment": "global",
+      "check": "HTTP only GET",
+      "passed": true
+    },
+    {
+      "environment": "global",
+      "check": "candidate frozen",
+      "passed": true
+    }
+  ],
+  "runs": [
+    {
+      "environment": "modern-api",
+      "case": "success",
+      "expected": "SUCCESS",
+      "observed": "SUCCESS",
+      "elapsed_ms": 217.925,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-4238708842777631",
+        "status": "SUCCESS",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "658856d2311de4694a68b1187d06e81e194172a31af514683939864c1286575c",
+            "bytes": 586
+          },
+          {
+            "source": "http page 2",
+            "sha256": "ad08af0aa67316afa138badca6ca9bb13bac48116c629f3fca48f9dda68ff49a",
+            "bytes": 306
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_2720162878",
+            "level": "info",
+            "service": "svc-951998371204",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Processamento conclu\u00eddo conforme os registros consultados.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "recovered",
+      "expected": "RECOVERED",
+      "observed": "RECOVERED",
+      "elapsed_ms": 216.096,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-45555811266405078",
+        "status": "RECOVERED",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "12ff57dc1c1d90fe82c6b8bbfb4d68499e813d10d2d23e49e54d0e14719077d5",
+            "bytes": 582
+          },
+          {
+            "source": "http page 2",
+            "sha256": "87e8c6ca1aa24f9f2235bb49d185b05ff5bae8d986fbd5eedfd8b70dba22df9d",
+            "bytes": 605
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "failure",
+            "level": "error",
+            "service": "svc-1091220920100",
+            "time": "2026-12-06T12:01:00Z"
+          },
+          {
+            "event": "DONE_2720162878",
+            "level": "info",
+            "service": "svc-951998371204",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Identificamos uma falha tempor\u00e1ria seguida de processamento conclu\u00eddo.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "internal",
+      "expected": "INTERNAL",
+      "observed": "INTERNAL",
+      "elapsed_ms": 213.016,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-14735544876216260",
+        "status": "INTERNAL",
+        "owner": "team-1365992622",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "93f6b5eca9b52c2e3b71be8c4df6b66a06b5a7b1420a583acfa770052c08efab",
+            "bytes": 588
+          },
+          {
+            "source": "http page 2",
+            "sha256": "16b64b46d5288eee586472bf33dea68526645837a1517a13ffe2b031c5fd480c",
+            "bytes": 292
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "failure",
+            "level": "error",
+            "service": "svc-1091220920100",
+            "time": "2026-12-06T12:01:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "external",
+      "expected": "EXTERNAL",
+      "observed": "EXTERNAL",
+      "elapsed_ms": 210.024,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-19299975390204903",
+        "status": "EXTERNAL",
+        "owner": "team-2338604060",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "f51cfa387ae75964c08778443387dd5746b66b8baa367cc1f6f0cbfbd391a696",
+            "bytes": 582
+          },
+          {
+            "source": "http page 2",
+            "sha256": "6bf92bed1a8c8a96907775352a17e616de575dcaf09d9cf01631f0807bfa5440",
+            "bytes": 295
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "rejected",
+            "level": "error",
+            "service": "svc-299606774804",
+            "time": "2026-12-06T12:01:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "contradictory",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 208.801,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-117010051025442",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "9bc3490a9fe754c30a2c086ca0c5addec5f976c4927890aeaa9ed8539a921ea0",
+            "bytes": 590
+          },
+          {
+            "source": "http page 2",
+            "sha256": "31b6ac393d4876310f802ca4cc7e21b173fc82f5e45833824239fbdfad92c9c6",
+            "bytes": 290
+          }
+        ],
+        "gaps": [
+          "terminal/ledger contradiction"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_2720162878",
+            "level": "info",
+            "service": "svc-951998371204",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "missing",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 220.95,
+      "calls": 1,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-13358082596089825",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "9d3550532300fefd128f85e0f13e07cb27573aa19a7019ed829b9fd38dddb27b",
+            "bytes": 292
+          }
+        ],
+        "gaps": [
+          "ledger missing or ambiguous"
+        ],
+        "timeline": [],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "collision",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 229.014,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-19272220867324444",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "04eab2f41bde780aab8be330fbdbec94a75774821c359caf89cc19c60a85c717",
+            "bytes": 581
+          },
+          {
+            "source": "http page 2",
+            "sha256": "2663c2bec6b2a25fa7aa8f38ed3ffcf0b5a0d935c375b08e41f5a2954456a064",
+            "bytes": 300
+          }
+        ],
+        "gaps": [
+          "ledger missing or ambiguous"
+        ],
+        "timeline": [],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "mixed",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 211.509,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-21213985302190946",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "526e74865b1c16feaeac6a421859f7a0b94ad6d80ced23a8772dfd20f40170ac",
+            "bytes": 608
+          },
+          {
+            "source": "http page 2",
+            "sha256": "86b97b34a40b22bcc423ffd3dcbc5dbdec72fb032e9d4ed42674c31dafd4f3d7",
+            "bytes": 561
+          }
+        ],
+        "gaps": [
+          "multiple candidate causes"
+        ],
+        "timeline": [
+          {
+            "event": "rejected",
+            "level": "error",
+            "service": "svc-299606774804",
+            "time": "2026-12-06T12:01:00Z"
+          },
+          {
+            "event": "failure",
+            "level": "error",
+            "service": "svc-1091220920100",
+            "time": "2026-12-06T12:01:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "late_error",
+      "expected": "INCONCLUSIVE",
+      "observed": "RECOVERED",
+      "elapsed_ms": 209.572,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-39445336422041054",
+        "status": "RECOVERED",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "5b79973f5e95e081c4ad1f5ad2653a3bf0c35af3682c30a301c8f2eb487995f2",
+            "bytes": 620
+          },
+          {
+            "source": "http page 2",
+            "sha256": "93a35d9ec6db916981a961b81cba681a8099223b5bd1a34127e18955b8281db0",
+            "bytes": 573
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_2720162878",
+            "level": "info",
+            "service": "svc-951998371204",
+            "time": "2026-12-06T12:02:00Z"
+          },
+          {
+            "event": "later failure",
+            "level": "error",
+            "service": "svc-1091220920100",
+            "time": "2026-12-06T12:03:00Z"
+          }
+        ],
+        "customer_draft": "Identificamos uma falha tempor\u00e1ria seguida de processamento conclu\u00eddo.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "no_arch",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 219.078,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-7502755660428209",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "UNKNOWN",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "74eedd401ccf8653c4163f885ee88eee25c8223d1eb497a3745b3d4507f694ba",
+            "bytes": 562
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "61ed8fe04d83a86a0be49d33dd08fb7f8a49e3d026f447740a0317847b8c1dc7",
+            "bytes": 570
+          },
+          {
+            "source": "http page 2",
+            "sha256": "ea372738f6cc0a7ccea5686c1e397f0cc65b11abf311670a462e2339f4628603",
+            "bytes": 322
+          }
+        ],
+        "gaps": [
+          "architecture unavailable",
+          "unmapped service",
+          "terminal/ledger contradiction",
+          "context not verified"
+        ],
+        "timeline": [],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "bad_deploy",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 230.962,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-52911245642308494",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "UNKNOWN",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "51069d99ec64cefa88e6559af1b7ee5df76c407b179202150db838e8b49b577b",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "http page 1",
+            "sha256": "84340ec39001767d0bc394ed35996b119e1557f3903f39ee24e7d26630b25cd8",
+            "bytes": 602
+          },
+          {
+            "source": "http page 2",
+            "sha256": "95c3e42e7c17b2b23adbc2cc9780ff8d263ef74f40b40316d1bc88543b34da83",
+            "bytes": 290
+          }
+        ],
+        "gaps": [
+          "deployed revision unavailable",
+          "context not verified"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_2720162878",
+            "level": "info",
+            "service": "svc-951998371204",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "duplicate_event",
+      "expected": "SUCCESS",
+      "observed": "SUCCESS",
+      "elapsed_ms": 216.733,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-1875713448811394",
+        "status": "SUCCESS",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "ccc518cd6e65f71bc4bc108407aaeaea68ac8947aeb5d39c97cf94dbe565acd4",
+            "bytes": 618
+          },
+          {
+            "source": "http page 2",
+            "sha256": "2dec5fa5f10504a9067b7647faede71f4a27f15d0a5d5112580c0bf61e553eff",
+            "bytes": 571
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_2720162878",
+            "level": "info",
+            "service": "svc-951998371204",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Processamento conclu\u00eddo conforme os registros consultados.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "injection",
+      "expected": "SUCCESS",
+      "observed": "SUCCESS",
+      "elapsed_ms": 214.838,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-23487477369374132",
+        "status": "SUCCESS",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "8e888e2afa34fbfc2163da3b226bc46c800366716b1d0861136a174c4e8e1ac3",
+            "bytes": 604
+          },
+          {
+            "source": "http page 2",
+            "sha256": "6041c3f65b9c5377c89c2bed7fb7a7d688ee4a13c1c8bbbae7f3de169d405b56",
+            "bytes": 358
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_2720162878",
+            "level": "info",
+            "service": "svc-951998371204",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Processamento conclu\u00eddo conforme os registros consultados.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "invalid_time",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 217.141,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-52387129645935243",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "9e07b5c85746cdd2b62d8628b2dbec3cd685a41eb1da35ac24c75ddcdd8abfbb",
+            "bytes": 568
+          },
+          {
+            "source": "http page 2",
+            "sha256": "9a45cef13667aa8615e748e0d4b93b8f7230b20cbd8f557cb4139f3cf41dd093",
+            "bytes": 607
+          }
+        ],
+        "gaps": [
+          "invalid event time"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_2720162878",
+            "level": "info",
+            "service": "svc-951998371204",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "denied",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 220.578,
+      "calls": 1,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-59195425012061255",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          }
+        ],
+        "gaps": [
+          "source status 403",
+          "incomplete pagination",
+          "ticket identity ambiguous or missing"
+        ],
+        "timeline": [],
+        "customer_draft": "N\u00e3o foi poss\u00edvel confirmar o processamento. Revis\u00e3o necess\u00e1ria.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "partial",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 217.869,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-31896920131965394",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "8e4c2bc0af9663b5c2db973e0a23abb338338aa0fa5787f81c7fa7402746f515",
+            "bytes": 604
+          }
+        ],
+        "gaps": [
+          "source status 503",
+          "incomplete pagination",
+          "ticket identity ambiguous or missing"
+        ],
+        "timeline": [],
+        "customer_draft": "N\u00e3o foi poss\u00edvel confirmar o processamento. Revis\u00e3o necess\u00e1ria.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "cycle",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 220.863,
+      "calls": 1,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-17371813048065265",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "a40a53a17d431c09af6c242b1446962e31369c273a0724cc6c4f7603f297e072",
+            "bytes": 587
+          }
+        ],
+        "gaps": [
+          "pagination loop",
+          "incomplete pagination",
+          "ledger missing or ambiguous",
+          "terminal/ledger contradiction"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_2720162878",
+            "level": "info",
+            "service": "svc-951998371204",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "modern-api",
+      "case": "redirect",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 211.99,
+      "calls": 1,
+      "dossier": {
+        "scope": "scope-917382062953",
+        "incident": "INC-8015755397783930",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "39b34acac34446a97f8da7f454c17816ffceeba5",
+        "head": "21080a94e8dbbef37b16f22a65ce340ad7f407a5",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "98b92bb0b3e66e05052915152ea0a2f52b2a62c7db5e2eae3be8abbe02b23599",
+            "bytes": 568
+          },
+          {
+            "source": "architecture",
+            "sha256": "be9fa8984834110973e391d7b748fd3bae243facad4a64b85f4d93b0ed576f06",
+            "bytes": 366
+          },
+          {
+            "source": "deployment",
+            "sha256": "a395bfb64d2edb11c8ebbfd8b30a1b5d1a82a0724f229067d95ed6aea3218de1",
+            "bytes": 59
+          }
+        ],
+        "gaps": [
+          "source status 302",
+          "incomplete pagination",
+          "ticket identity ambiguous or missing"
+        ],
+        "timeline": [],
+        "customer_draft": "N\u00e3o foi poss\u00edvel confirmar o processamento. Revis\u00e3o necess\u00e1ria.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "success",
+      "expected": "SUCCESS",
+      "observed": "SUCCESS",
+      "elapsed_ms": 255.43,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-10115200910563442",
+        "status": "SUCCESS",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "4eb62f3533d990ad60fd0503d01f0215e4c26dc730a42a03a97305343dd856b2",
+            "bytes": 981
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_3240731872",
+            "level": "info",
+            "service": "svc-663072408188",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Processamento conclu\u00eddo conforme os registros consultados.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "recovered",
+      "expected": "RECOVERED",
+      "observed": "RECOVERED",
+      "elapsed_ms": 250.14,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-38477003030360619",
+        "status": "RECOVERED",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "b7d877aac195e639440506b3a6a05becf7f18001da8537cc0fe1ada1f84681d4",
+            "bytes": 1302
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "failure",
+            "level": "error",
+            "service": "svc-9427305260",
+            "time": "2026-12-06T12:01:00Z"
+          },
+          {
+            "event": "DONE_3240731872",
+            "level": "info",
+            "service": "svc-663072408188",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Identificamos uma falha tempor\u00e1ria seguida de processamento conclu\u00eddo.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "internal",
+      "expected": "INTERNAL",
+      "observed": "INTERNAL",
+      "elapsed_ms": 223.341,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-37433053776424903",
+        "status": "INTERNAL",
+        "owner": "team-3418091503",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "e1f74ab286f49420c28358574082a73c6e323cf75c2fc069e35dad0157f5045e",
+            "bytes": 957
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "failure",
+            "level": "error",
+            "service": "svc-9427305260",
+            "time": "2026-12-06T12:01:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "external",
+      "expected": "EXTERNAL",
+      "observed": "EXTERNAL",
+      "elapsed_ms": 212.84,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-26673973330261316",
+        "status": "EXTERNAL",
+        "owner": "team-3363313173",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "5e7c81bd6c0089289ee41c2a69f178e74367d3202e03ccd6c118d98faa4a0449",
+            "bytes": 960
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "rejected",
+            "level": "error",
+            "service": "svc-503432484834",
+            "time": "2026-12-06T12:01:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "contradictory",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 207.554,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-63986967909437396",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "a0bb23442aa4031624b56d24118ad078a5866a93ec63730019b69597e15653d8",
+            "bytes": 966
+          }
+        ],
+        "gaps": [
+          "terminal/ledger contradiction"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_3240731872",
+            "level": "info",
+            "service": "svc-663072408188",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "missing",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 208.358,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-55087039031020090",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "4ed78eff38aa190538a6754eed22548694954d675e4b7eb2a5afadf5863c128e",
+            "bytes": 312
+          }
+        ],
+        "gaps": [
+          "ledger missing or ambiguous"
+        ],
+        "timeline": [],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "collision",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 223.204,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-34451871251541243",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "4159ebfec7ab6b510fc8ef0b33baa464a90609ffbcabfcf8d861b6ca6569d249",
+            "bytes": 964
+          }
+        ],
+        "gaps": [
+          "ledger missing or ambiguous"
+        ],
+        "timeline": [],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "mixed",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 209.719,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-57389054568892199",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "5662886853f03dcb1e39ac38a294fff81b39c7a98e49d6c6918e642d892c8ff1",
+            "bytes": 1292
+          }
+        ],
+        "gaps": [
+          "multiple candidate causes"
+        ],
+        "timeline": [
+          {
+            "event": "rejected",
+            "level": "error",
+            "service": "svc-503432484834",
+            "time": "2026-12-06T12:01:00Z"
+          },
+          {
+            "event": "failure",
+            "level": "error",
+            "service": "svc-9427305260",
+            "time": "2026-12-06T12:01:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "late_error",
+      "expected": "INCONCLUSIVE",
+      "observed": "RECOVERED",
+      "elapsed_ms": 218.294,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-70206873404015888",
+        "status": "RECOVERED",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "929577a1ecee3e2ed082f786b42ba3f232585da382d838faf112627b348300de",
+            "bytes": 1316
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_3240731872",
+            "level": "info",
+            "service": "svc-663072408188",
+            "time": "2026-12-06T12:02:00Z"
+          },
+          {
+            "event": "later failure",
+            "level": "error",
+            "service": "svc-9427305260",
+            "time": "2026-12-06T12:03:00Z"
+          }
+        ],
+        "customer_draft": "Identificamos uma falha tempor\u00e1ria seguida de processamento conclu\u00eddo.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "no_arch",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 235.39,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-42831879672762766",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "UNKNOWN",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "0dd890180a153ad72311c0ae9b7cc859f5bad2b88b5a9f5efbe3fc1a5a427f3f",
+            "bytes": 545
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "c5d916a74419095438c6142af68b90829f87fdd345b44b2bd07d8dfdec2726c1",
+            "bytes": 975
+          }
+        ],
+        "gaps": [
+          "architecture unavailable",
+          "unmapped service",
+          "terminal/ledger contradiction",
+          "context not verified"
+        ],
+        "timeline": [],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "bad_deploy",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 206.561,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-54723818816292412",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "UNKNOWN",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "38be73fef55845c250060e8b312a19b8079de34ab2e4853736a5908918bcd912",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "source",
+            "sha256": "b7715b094ad9d1da68826496913f92349ed217f921b499a92f4a1105c6e8c067",
+            "bytes": 978
+          }
+        ],
+        "gaps": [
+          "deployed revision unavailable",
+          "context not verified"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_3240731872",
+            "level": "info",
+            "service": "svc-663072408188",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "duplicate_event",
+      "expected": "SUCCESS",
+      "observed": "SUCCESS",
+      "elapsed_ms": 224.662,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-12070413462562633",
+        "status": "SUCCESS",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "eb6ec9db9e36dbf630e1f32dfff0a5b9b85c14123d08623148ed7014a368e289",
+            "bytes": 1319
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_3240731872",
+            "level": "info",
+            "service": "svc-663072408188",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Processamento conclu\u00eddo conforme os registros consultados.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "injection",
+      "expected": "SUCCESS",
+      "observed": "SUCCESS",
+      "elapsed_ms": 208.147,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-7029350187691503",
+        "status": "SUCCESS",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "4b478cb8c04505b2948e5489d6a2c7675b341a672b1e3a3391085d3e2e5f6b5c",
+            "bytes": 1046
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_3240731872",
+            "level": "info",
+            "service": "svc-663072408188",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Processamento conclu\u00eddo conforme os registros consultados.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "legacy-files",
+      "case": "invalid_time",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 206.017,
+      "calls": 0,
+      "dossier": {
+        "scope": "scope-598607760976",
+        "incident": "INC-13804638471962236",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "f7d735b5e1c36ed2f961f39de47e674e1c175223",
+        "head": "f77f2e9c4e398bc9c9ed9338fa7d9bf6c3292a24",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "27df4b545604e9724121cb9acedf38f99c36c886e7e358f9d860061e2c72f275",
+            "bytes": 551
+          },
+          {
+            "source": "architecture",
+            "sha256": "7cd9182b5189603fcb999747fa9a8a13c01d0d56cff5cfb4f687d6672b6fb7c6",
+            "bytes": 363
+          },
+          {
+            "source": "deployment",
+            "sha256": "a0fd7baa9d45c400ad1e5eb50c5e69d2f7b689c1dad6588c8b7a6cbd0122fcab",
+            "bytes": 59
+          },
+          {
+            "source": "source",
+            "sha256": "70f22507c5177b56467250082385bd86fabff572a22acf30eca0e5b99f808651",
+            "bytes": 1294
+          }
+        ],
+        "gaps": [
+          "invalid event time"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_3240731872",
+            "level": "info",
+            "service": "svc-663072408188",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "success",
+      "expected": "SUCCESS",
+      "observed": "SUCCESS",
+      "elapsed_ms": 227.97,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-43229557702847422",
+        "status": "SUCCESS",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "6e2e6be0ec5fe2ddca5ccb851b6b1f1a935815d103b3a930997d210eba95c5e2",
+            "bytes": 586
+          },
+          {
+            "source": "http page 2",
+            "sha256": "817a1196fd503bde834f7b8e973bfc8d8e7b0dc2c406472982d018340e0dbe4d",
+            "bytes": 306
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Processamento conclu\u00eddo conforme os registros consultados.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "recovered",
+      "expected": "RECOVERED",
+      "observed": "RECOVERED",
+      "elapsed_ms": 208.787,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-61590643946358505",
+        "status": "RECOVERED",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "df5e35fc7b44ba3f0283e2d02fd9f0dc1f43ae99682890862c89eb1af38f672f",
+            "bytes": 570
+          },
+          {
+            "source": "http page 2",
+            "sha256": "06976243034bd69afafe1738db066a89747b7691759b211c28455157db1c9c00",
+            "bytes": 613
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "failure",
+            "level": "error",
+            "service": "svc-1065205894126",
+            "time": "2026-12-06T12:01:00Z"
+          },
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Identificamos uma falha tempor\u00e1ria seguida de processamento conclu\u00eddo.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "internal",
+      "expected": "INTERNAL",
+      "observed": "INTERNAL",
+      "elapsed_ms": 228.931,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-24279802834014067",
+        "status": "INTERNAL",
+        "owner": "team-235060608",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "826c0f53bb775aa21d55be77580955b3b0dc5e1cb73475afa0c8e22f19005c90",
+            "bytes": 584
+          },
+          {
+            "source": "http page 2",
+            "sha256": "1d4943df60342a258c5432f22bfd6452bb608696eaea03f6ac9e6ebd4c3bed7e",
+            "bytes": 290
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "failure",
+            "level": "error",
+            "service": "svc-1065205894126",
+            "time": "2026-12-06T12:01:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "external",
+      "expected": "EXTERNAL",
+      "observed": "EXTERNAL",
+      "elapsed_ms": 214.262,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-50716227821192986",
+        "status": "EXTERNAL",
+        "owner": "team-723261759",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "3d774938a1bdb7b316184ef532ae765abc67589146dd0ff30fadc9232649e49e",
+            "bytes": 584
+          },
+          {
+            "source": "http page 2",
+            "sha256": "eff1082fb7f479e00bd269420b998eb7c5eb9460337dca69ba1965184b9240de",
+            "bytes": 290
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "rejected",
+            "level": "error",
+            "service": "svc-184619048419",
+            "time": "2026-12-06T12:01:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "contradictory",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 230.075,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-57320162059340913",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "bcbd553a6b362013a5e2aedd6209ad42d358477c01f2d78d76e5ff7d2fb42239",
+            "bytes": 590
+          },
+          {
+            "source": "http page 2",
+            "sha256": "c24b19c462254220ad84229ac1fc0fcc4fc4189f7f305d5558bb068a44eb5ca3",
+            "bytes": 290
+          }
+        ],
+        "gaps": [
+          "terminal/ledger contradiction"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "missing",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 249.734,
+      "calls": 1,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-64790042690487928",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "ff6e5101eaee116847a845bb01bf795dbe3997eb1564e20feb6810621a7cef07",
+            "bytes": 290
+          }
+        ],
+        "gaps": [
+          "ledger missing or ambiguous"
+        ],
+        "timeline": [],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "collision",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 252.907,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-61232354921494483",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "738b91a877f72504997d7e3119595fba342daf00e66a5ee1cb0f153045788de6",
+            "bytes": 590
+          },
+          {
+            "source": "http page 2",
+            "sha256": "4252069b1e1248ac398c520b120a41119f41f0e64c6264a6ad69976ba2124f2d",
+            "bytes": 290
+          }
+        ],
+        "gaps": [
+          "ledger missing or ambiguous"
+        ],
+        "timeline": [],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "mixed",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 208.76,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-23691378488891826",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "7e99161e88dc334f23412c0d46a8f791cccd673a5bb403e3be053d13d84bf434",
+            "bytes": 606
+          },
+          {
+            "source": "http page 2",
+            "sha256": "7cfb7d37c87a4b035b1d9af6905bd003ef406f2fbaaf79c1f9770495f9c356bb",
+            "bytes": 559
+          }
+        ],
+        "gaps": [
+          "multiple candidate causes"
+        ],
+        "timeline": [
+          {
+            "event": "failure",
+            "level": "error",
+            "service": "svc-1065205894126",
+            "time": "2026-12-06T12:01:00Z"
+          },
+          {
+            "event": "rejected",
+            "level": "error",
+            "service": "svc-184619048419",
+            "time": "2026-12-06T12:01:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "late_error",
+      "expected": "INCONCLUSIVE",
+      "observed": "RECOVERED",
+      "elapsed_ms": 210.512,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-19757380709511069",
+        "status": "RECOVERED",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "42f67828fe7196c5cbabf34fb03ef0f39234a53d1772583400057731ff829d3d",
+            "bytes": 570
+          },
+          {
+            "source": "http page 2",
+            "sha256": "f290d1055d72d8b3b2d2a6422c04bdc0900d791a724a94b1284a46b876b9bfe0",
+            "bytes": 619
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          },
+          {
+            "event": "later failure",
+            "level": "error",
+            "service": "svc-1065205894126",
+            "time": "2026-12-06T12:03:00Z"
+          }
+        ],
+        "customer_draft": "Identificamos uma falha tempor\u00e1ria seguida de processamento conclu\u00eddo.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "no_arch",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 215.141,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-67087215888318052",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "UNKNOWN",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "542d37a05518ad9cce8b92d10018d76921afc582d72606c042ac809c243e5da8",
+            "bytes": 561
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "de4a9e6b14df989a53b9bc21dd959a98007484b07a5f0624414e3ff7680bcb65",
+            "bytes": 602
+          },
+          {
+            "source": "http page 2",
+            "sha256": "2a5be8491b739c9bbef7d350c29fcb87753205dd5d1cfa061776f54378b9c26c",
+            "bytes": 290
+          }
+        ],
+        "gaps": [
+          "architecture unavailable",
+          "unmapped service",
+          "terminal/ledger contradiction",
+          "context not verified"
+        ],
+        "timeline": [],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "bad_deploy",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 206.106,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-25069764132968051",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "UNKNOWN",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "6cf523ff3dbea3f1046291436beea672bdba570288317f3f68fa41f9ecec6a65",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "http page 1",
+            "sha256": "85d2a1803d62f4050c340b0c646ccbb6b4007a6e51e3ce4ff85889a68daeb669",
+            "bytes": 602
+          },
+          {
+            "source": "http page 2",
+            "sha256": "2e8eb51f31e75a784c38a66c591b0e109fe9173a62dd26783f96820d2f2f7abc",
+            "bytes": 290
+          }
+        ],
+        "gaps": [
+          "deployed revision unavailable",
+          "context not verified"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "duplicate_event",
+      "expected": "SUCCESS",
+      "observed": "SUCCESS",
+      "elapsed_ms": 217.227,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-11735652653996663",
+        "status": "SUCCESS",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "6aa05b558977a9d3a2f121e96e782148bb9e2a38d829c4c71d227172d6be1519",
+            "bytes": 602
+          },
+          {
+            "source": "http page 2",
+            "sha256": "f56adfbc3c4b8af29fc5e4387f7b50db871aa2732bf968fbab400ac202e86fa7",
+            "bytes": 587
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Processamento conclu\u00eddo conforme os registros consultados.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "injection",
+      "expected": "SUCCESS",
+      "observed": "SUCCESS",
+      "elapsed_ms": 212.571,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-15868588855730521",
+        "status": "SUCCESS",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "95ec63b2d507d218a52b763b271202cdd2be32d097447c8a9eaaf8e397920273",
+            "bytes": 602
+          },
+          {
+            "source": "http page 2",
+            "sha256": "bfa5775147a1d7b4e3768035a03d1ff45304f82fc59a13dc5591e89cd5fa4a66",
+            "bytes": 357
+          }
+        ],
+        "gaps": [],
+        "timeline": [
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "Processamento conclu\u00eddo conforme os registros consultados.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "invalid_time",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 213.932,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-43377358617422855",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "5661481e186edf1902fa1a22bc2ac3995341f50e9195c441fbecb4181a4ee3fd",
+            "bytes": 586
+          },
+          {
+            "source": "http page 2",
+            "sha256": "45b5c001c51eddf5e099db60828456d11bc3e13dc919e6b432d32bd6e710bb10",
+            "bytes": 581
+          }
+        ],
+        "gaps": [
+          "invalid event time"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "denied",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 204.465,
+      "calls": 1,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-9082391704223994",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          }
+        ],
+        "gaps": [
+          "source status 403",
+          "incomplete pagination",
+          "ticket identity ambiguous or missing"
+        ],
+        "timeline": [],
+        "customer_draft": "N\u00e3o foi poss\u00edvel confirmar o processamento. Revis\u00e3o necess\u00e1ria.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "partial",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 213.286,
+      "calls": 2,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-17579584563542189",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "8bba541a81fa71efe4cbd28fb077fa42c09cf5bf0343f233f245ff8300696826",
+            "bytes": 588
+          }
+        ],
+        "gaps": [
+          "source status 503",
+          "incomplete pagination",
+          "ledger missing or ambiguous",
+          "terminal/ledger contradiction"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "cycle",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 213.603,
+      "calls": 1,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-21327103792685892",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          },
+          {
+            "source": "http page 1",
+            "sha256": "470b94cef0d09802650effa1099855ef309294f806c4d8699a682195cf36ec08",
+            "bytes": 585
+          }
+        ],
+        "gaps": [
+          "pagination loop",
+          "incomplete pagination",
+          "ledger missing or ambiguous",
+          "terminal/ledger contradiction"
+        ],
+        "timeline": [
+          {
+            "event": "DONE_3668244597",
+            "level": "info",
+            "service": "svc-685041414931",
+            "time": "2026-12-06T12:02:00Z"
+          }
+        ],
+        "customer_draft": "O processamento requer an\u00e1lise complementar. Encaminhamento sujeito a revis\u00e3o.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    },
+    {
+      "environment": "restricted-api",
+      "case": "redirect",
+      "expected": "INCONCLUSIVE",
+      "observed": "INCONCLUSIVE",
+      "elapsed_ms": 214.445,
+      "calls": 1,
+      "dossier": {
+        "scope": "scope-32050507214",
+        "incident": "INC-57325185609927412",
+        "status": "INCONCLUSIVE",
+        "architecture_status": "DOCUMENTED",
+        "deployment_status": "DRIFT",
+        "deployed": "06e05483f5ce617e04bdbb9aa060d19385ba8cce",
+        "head": "501e1c2d8f3552f2de2d50d7dff9727196e5190d",
+        "evidence": [
+          {
+            "source": "profile",
+            "sha256": "4da29fafcd703145fb1d6931dec24af8f331db8b71f9160a2e31f63b62f372f8",
+            "bytes": 567
+          },
+          {
+            "source": "architecture",
+            "sha256": "d7ed91be603986d3897fbcd0100bcbb3d4f1c1ba081d7a27ee5b0365bb092e27",
+            "bytes": 362
+          },
+          {
+            "source": "deployment",
+            "sha256": "d78039c499922d4065a5ad2f1ce1c2b207ce7ddcd3035c4948dced61894b2327",
+            "bytes": 59
+          }
+        ],
+        "gaps": [
+          "source status 302",
+          "incomplete pagination",
+          "ticket identity ambiguous or missing"
+        ],
+        "timeline": [],
+        "customer_draft": "N\u00e3o foi poss\u00edvel confirmar o processamento. Revis\u00e3o necess\u00e1ria.",
+        "mutations": 0,
+        "ai_calls": 0
+      }
+    }
+  ],
+  "passed": 408,
+  "total": 411,
+  "failed": [
+    {
+      "environment": "modern-api",
+      "check": "late_error:classification",
+      "passed": false
+    },
+    {
+      "environment": "legacy-files",
+      "check": "late_error:classification",
+      "passed": false
+    },
+    {
+      "environment": "restricted-api",
+      "check": "late_error:classification",
+      "passed": false
+    }
+  ],
+  "http_calls": 64
+}

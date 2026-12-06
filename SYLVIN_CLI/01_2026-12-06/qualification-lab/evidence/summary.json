@@ -1,0 +1,34 @@
+{
+  "scope": "reproduced DEX-derived Go binary, synthetic contracts, no LLM, not production performance",
+  "binary_sha256": "47f2e233f6996fded82a1272fa3415b49db13321b597ee2dc1404a1c5cf9e61b",
+  "environments": {
+    "legacy-files": {
+      "journeys": 36,
+      "classification_matches": 36,
+      "median_ms": 219.37,
+      "p95_nearest_rank_ms": 259.669,
+      "max_ms": 268.143,
+      "http_calls": 0
+    },
+    "modern-api": {
+      "journeys": 44,
+      "classification_matches": 44,
+      "median_ms": 219.64,
+      "p95_nearest_rank_ms": 281.774,
+      "max_ms": 288.6,
+      "http_calls": 82
+    },
+    "restricted-api": {
+      "journeys": 44,
+      "classification_matches": 44,
+      "median_ms": 217.8,
+      "p95_nearest_rank_ms": 239.093,
+      "max_ms": 240.936,
+      "http_calls": 82
+    }
+  },
+  "journeys": 124,
+  "checks": 1026,
+  "go_packages_with_tests": 58,
+  "go_packages_without_tests": 6
+}
