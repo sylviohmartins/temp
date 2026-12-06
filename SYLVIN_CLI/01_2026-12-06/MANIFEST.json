@@ -1,23 +1,23 @@
 {
   "round": "01",
-  "revision": "1.12",
+  "revision": "1.13",
   "date": "2026-12-06",
-  "scope": "operational handoff with native agent profiles and staging; no corporate deployment",
+  "scope": "operational handoff with selective full lifecycle engineering catalog and document retention; no corporate deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 176531,
-      "sha256": "01a79207e16bbfdb6fa043d823695afcaa7c18659bfdbda524b60a41028e7d56"
+      "bytes": 177211,
+      "sha256": "bbed07b68e16ec5232385e0ff4e825d57ee2182afa83def0c64cfcd7c46b7030"
     },
     {
       "path": "README.md",
-      "bytes": 2519,
-      "sha256": "3818e89a0e23d06c2099455b28bcf18c248854ee9d32d56455e96faecdd44775"
+      "bytes": 2982,
+      "sha256": "5ef341ed4532be9f8038504ff8488f1011cc929d79c421af4e46d96567d990ca"
     },
     {
       "path": "acceptance/README.md",
-      "bytes": 3539,
-      "sha256": "795f5f5be48256b83cc7e649be3a3272c5adbe743bea633b90587ec592ef9f29"
+      "bytes": 4002,
+      "sha256": "38bfea5faff7df423415d3a6456bf1062efc0e91bac019c6b374e456e0a11b18"
     },
     {
       "path": "acceptance/check_decisions.py",
@@ -36,13 +36,18 @@
     },
     {
       "path": "acceptance/minimum_contract.json",
-      "bytes": 34454,
-      "sha256": "9cd965cfd1c0397a65d9b44b8b5ca35543026627aaa885d2f5c1bd854c30c64d"
+      "bytes": 36272,
+      "sha256": "b737a0a3c27bdbc9aae09dc8a8387e4196909a214c3f9e08918e3279da49fb91"
     },
     {
       "path": "acceptance/test_decisions.py",
       "bytes": 2619,
       "sha256": "51fd18dd19dc084267add982ba10f46224b573e781ff3b48b74d8fab18184b96"
+    },
+    {
+      "path": "acceptance/test_full_lifecycle_catalog.py",
+      "bytes": 2198,
+      "sha256": "9f940312a863fcdcb2de7c17c22a949f32d0ae7402c861f3f66a015b692ab16d"
     },
     {
       "path": "acceptance/test_qualification.py",
@@ -85,9 +90,14 @@
       "sha256": "264d63c8d5f18fbd09714274f3505cc69dd382e10bb1d40519557deea257abf8"
     },
     {
+      "path": "agent/FULL_LIFECYCLE.json",
+      "bytes": 34013,
+      "sha256": "6ae3fda4243d24b0baf7bb56147a6a7b609482d4a9bad6079380e4566610b74c"
+    },
+    {
       "path": "agent/INPUTS.json",
-      "bytes": 2314,
-      "sha256": "8f43c7ba601fa4e888a9fb7849d07086923b1f67eaec69bb7ebb57b2944be977"
+      "bytes": 2477,
+      "sha256": "7973cdc2d048afb1c52dc9373cf0a873214660fa9c44c350f930bc2151ebf5eb"
     },
     {
       "path": "agent/PROFILES.json",
@@ -101,8 +111,8 @@
     },
     {
       "path": "agent/START_HERE.md",
-      "bytes": 2674,
-      "sha256": "9bdf63faf56b7e91768e3cebb3c78887bd5fe0e288009c25e33e7f828c93d8fe"
+      "bytes": 3137,
+      "sha256": "327dc7f8256dc17f3bc290b36fc59e25d6cdbaefb43638cbd559dd1c11031708"
     },
     {
       "path": "communication-lab/.gitignore",
@@ -615,6 +625,11 @@
       "sha256": "0347cabd2a5a0ef5f55607418345070f46f9bdd46277cefbf26b32c7eda6d2df"
     },
     {
+      "path": "enterprise-lab/repositories/orders.bundle",
+      "bytes": 3549,
+      "sha256": "c264fe6216d7dd018131b3493c4be08cdcff11657ae42466cd2f8b8c9fcb4011"
+    },
+    {
       "path": "enterprise-lab/repositories/orders/README.md",
       "bytes": 192,
       "sha256": "aee15fd2879be551817eb5cd97803ebd1b374a9848bf12fcfcf0ab6681dce80a"
@@ -655,9 +670,9 @@
       "sha256": "bb8ca91a14613d518e02b0639c20fe45ac9931e212982d3f3e7da5a6ea0e5c22"
     },
     {
-      "path": "enterprise-lab/repositories/orders.bundle",
-      "bytes": 3549,
-      "sha256": "c264fe6216d7dd018131b3493c4be08cdcff11657ae42466cd2f8b8c9fcb4011"
+      "path": "enterprise-lab/repositories/payments.bundle",
+      "bytes": 3584,
+      "sha256": "3c9fa3eb948a5bdd7585de8102578c37e38ec02c0e15a8da0ed96dd70d033016"
     },
     {
       "path": "enterprise-lab/repositories/payments/README.md",
@@ -700,11 +715,6 @@
       "sha256": "bb8ca91a14613d518e02b0639c20fe45ac9931e212982d3f3e7da5a6ea0e5c22"
     },
     {
-      "path": "enterprise-lab/repositories/payments.bundle",
-      "bytes": 3584,
-      "sha256": "3c9fa3eb948a5bdd7585de8102578c37e38ec02c0e15a8da0ed96dd70d033016"
-    },
-    {
       "path": "hosting/PAGES.md",
       "bytes": 1811,
       "sha256": "ab154164ac9724adbc4075d148d164eed5ae0126b35472d3178c12634058cd1e"
@@ -713,6 +723,11 @@
       "path": "knowledge/ENGINEERING_DECISIONS.md",
       "bytes": 2019,
       "sha256": "2e0409584ee1a655cea204df3bb77286c26fd324bbed79f11e78813fbeaf8b8b"
+    },
+    {
+      "path": "knowledge/FULL_LIFECYCLE.md",
+      "bytes": 6196,
+      "sha256": "91128f463b6a0b40a2fc513251319e50916c1e0a0c6e1337b87191f6eb317634"
     },
     {
       "path": "knowledge/TECHNICAL_REFERENCES.md",
@@ -1635,6 +1650,11 @@
       "sha256": "600f1d03f80553ac54fba42d2c4726fc0eadc42d4057cff9bedb075af68fd5b2"
     },
     {
+      "path": "upstream/dex-source/.gitlab-ci.yml",
+      "bytes": 2467,
+      "sha256": "da2f419277656e5d5af0879061cf1573a4b879886f78af69d3b4b618e3f981bc"
+    },
+    {
       "path": "upstream/dex-source/.gitlab/ci/build.yml",
       "bytes": 1674,
       "sha256": "359611b0fa71cbfd1b8ea8e7b05e1bac6945e943e9d45450de892c14b3b559e5"
@@ -1763,11 +1783,6 @@
       "path": "upstream/dex-source/.gitlab/merge_request_templates/Default.md",
       "bytes": 844,
       "sha256": "5c39179bcd81cd1c4dacb2dc7f92865648f9315ee7556a953bab4fbdd01150a1"
-    },
-    {
-      "path": "upstream/dex-source/.gitlab-ci.yml",
-      "bytes": 2467,
-      "sha256": "da2f419277656e5d5af0879061cf1573a4b879886f78af69d3b4b618e3f981bc"
     },
     {
       "path": "upstream/dex-source/.golangci.yml",

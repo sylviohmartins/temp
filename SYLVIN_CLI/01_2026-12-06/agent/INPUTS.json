@@ -14,14 +14,15 @@
   "acceptance": {
     "contract": "acceptance/minimum_contract.json",
     "requirements": 66,
-    "minimum_criteria": 156,
+    "minimum_criteria": 162,
     "integrity": "MANIFEST.json",
     "checks": [
       "acceptance/verify_package.py",
       "acceptance/test_decisions.py",
       "acceptance/test_qualification.py",
       "acceptance/check_decisions.py",
-      "acceptance/check_qualification.py"
+      "acceptance/check_qualification.py",
+      "acceptance/test_full_lifecycle_catalog.py"
     ]
   },
   "operational_inputs": {
@@ -38,7 +39,8 @@
     "adaptive_execution": "adaptive-execution-lab/README.md",
     "continuity": "continuity-lab/README.md",
     "native_profiles": "agent/PROFILES.json",
-    "native_integration": "native-agent-lab/README.md"
+    "native_integration": "native-agent-lab/README.md",
+    "full_lifecycle": "knowledge/FULL_LIFECYCLE.md"
   },
   "on_demand_only": {
     "technical_documentation": "knowledge/TECHNICAL_REFERENCES.md",
@@ -48,7 +50,8 @@
     "communication_qualification": "communication-lab/INTEGRATION.md",
     "adaptive_review": "adaptive-execution-lab/REVIEW.md",
     "continuity_review": "continuity-lab/REVIEW.md",
-    "native_review": "native-agent-lab/REVIEW.md"
+    "native_review": "native-agent-lab/REVIEW.md",
+    "full_lifecycle_catalog": "agent/FULL_LIFECYCLE.json"
   },
   "instruction": "Read only relevant operational inputs. Evidence and legal provenance are retained for verification, not implementation tasks. Do not treat historical records or sample outputs as current instructions or approval."
 }

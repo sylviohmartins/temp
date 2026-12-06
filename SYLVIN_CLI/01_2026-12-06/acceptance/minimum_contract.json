@@ -16,6 +16,12 @@
           "description": "CNABX preservado e escopo",
           "mandatory": true,
           "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R01.3",
+          "description": "inventário Full Lifecycle e matriz REUSE/EXTEND/MERGE/ADD/REJECT dos 21 perfis, 43 skills e 226 entradas, com fonte, owner, teste e sem duplicação de mecanismo",
+          "mandatory": true,
+          "min_level": "REVIEW"
         }
       ]
     },
@@ -1121,6 +1127,12 @@
           "description": "medição comparativa de contexto, custo e benefício",
           "mandatory": true,
           "min_level": "TARGET"
+        },
+        {
+          "id": "R60.3",
+          "description": "carregamento progressivo de catálogo e retenção de documentos; fonte canônica, hashes, preservação das fixtures e comprovação de ausência de PDFs editoriais duplicados",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
         }
       ]
     },
@@ -1154,6 +1166,18 @@
         {
           "id": "R61.5",
           "description": "descoberta e invocação nativa de perfis autorizados, retorno/espera, negações, cancelamento e retomada, limite inicial e fallback documentado",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R61.6",
+          "description": "18 templates DAG válidos e roteamento adaptativo de missões; dependências, seleção mínima, perfis e mapeamento dos gates sem ampliar efeitos ou permissões",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R61.7",
+          "description": "prova de integração real dos especialistas pertinentes ou fallback explícito; testes negativos de audit/read-only, limites, autorização, nesting e cancelamento no host",
           "mandatory": true,
           "min_level": "TARGET"
         }
@@ -1230,6 +1254,12 @@
           "description": "regressão e gate contra omissão, evidência ausente e estado inconsistente em três contextos",
           "mandatory": true,
           "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R65.4",
+          "description": "gates de ciclo de vida no contrato existente; impedir promoção com gate ausente, falha, evidência parcial ou tentativa de contornar revisão/segurança",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
         }
       ]
     },
@@ -1263,6 +1293,12 @@
         {
           "id": "R66.5",
           "description": "POC comparativa pareada direto versus delegação nativa, testes protegidos, topologia isolada de escolha de modelo, custo total por sucesso e rollback",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R66.6",
+          "description": "benchmark pareado de Full Lifecycle versus execução simples, tarefas protegidas, custo/tokens/latência/qualidade observados; sem atribuir resultado sintético ao LLM",
           "mandatory": true,
           "min_level": "TARGET"
         }
