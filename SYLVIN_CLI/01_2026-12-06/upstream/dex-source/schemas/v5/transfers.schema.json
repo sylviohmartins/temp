@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "transfers.schema.json",
+  "title": "Dex · transfer_bindings v5",
+  "type": "object",
+  "properties": {
+    "transfer_bindings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "scope": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "const": "organization"
+                  }
+                },
+                "required": [
+                  "kind"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "const": "context"
+                  },
+                  "context_ref": {
+                    "$ref": "common.schema.json#/$defs/contextRef"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "context_ref"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "resource_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "read_roots": {
+                "type": "array",
+                "items": {
+                  "$ref": "common.schema.json#/$defs/absoluteRoot"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "resource_ref",
+              "connection_ref",
+              "read_roots"
+            ],
+            "additionalProperties": false
+          },
+          "destination": {
+            "type": "object",
+            "properties": {
+              "resource_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "publish_roots": {
+                "type": "array",
+                "items": {
+                  "$ref": "common.schema.json#/$defs/absoluteRoot"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "resource_ref",
+              "connection_ref",
+              "publish_roots"
+            ],
+            "additionalProperties": false
+          },
+          "actions": {
+            "type": "array",
+            "items": {
+              "const": "copy"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "preset_ref": {
+            "$ref": "common.schema.json#/$defs/presetRef"
+          },
+          "settings": {
+            "$ref": "common.schema.json#/$defs/transferParams"
+          }
+        },
+        "required": [
+          "id",
+          "scope",
+          "source",
+          "destination",
+          "actions"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "transfer_bindings"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,11 @@
+log_bindings:
+  - id: portal-hml
+    context_ref: exemplo/portal/homologation-1
+    actions: [list]
+    preset_ref: org/logs/was-standard@99
+    sources:
+      - kind: filesystem
+        resource_ref: host/was-01
+        connection_ref: was-01-sftp
+        roots: [/srv/logs/portal]
+    profile: {app_prefixes: [portal]}

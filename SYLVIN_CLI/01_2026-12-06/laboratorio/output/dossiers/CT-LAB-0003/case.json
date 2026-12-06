@@ -1,0 +1,124 @@
+{
+  "verdict": "SUCESSO_COMPROVADO",
+  "evidence_ids": [
+    "inc-c-E01",
+    "inc-c-E02",
+    "inc-c-E03"
+  ],
+  "owner_candidate": null,
+  "signatures": [],
+  "timeline": [
+    {
+      "evidence_id": "inc-c-E01",
+      "time": "10:00",
+      "component": "entrada",
+      "status": "ACCEPTED",
+      "signature": "",
+      "owner": "CNAB-LAB"
+    },
+    {
+      "evidence_id": "inc-c-E02",
+      "time": "10:01",
+      "component": "cnab",
+      "status": "PROCESSED",
+      "signature": "",
+      "owner": "CNAB-LAB"
+    },
+    {
+      "evidence_id": "inc-c-E03",
+      "time": "10:02",
+      "component": "retorno",
+      "status": "DELIVERED",
+      "signature": "",
+      "owner": "CNAB-LAB"
+    }
+  ],
+  "coverage": {
+    "source": "synthetic log fixture",
+    "missing": [],
+    "scope": "synthetic only"
+  },
+  "action": "DRAFT_ONLY",
+  "case_id": "CT-LAB-0003",
+  "run_id": "CT-LAB-0003-R01",
+  "incident": "INC0003",
+  "entity": "CLIENTE-TESTE-02",
+  "prior_cases": [],
+  "incident_fields": {
+    "assignment_group": "CNAB-LAB",
+    "entity": "CLIENTE-TESTE-02",
+    "id": "inc-c",
+    "number": "INC0003",
+    "state": "open",
+    "subject": "Solicitação de confirmação"
+  },
+  "journal": [
+    {
+      "id": "j4",
+      "kind": "comments",
+      "text": "Verificar fluxo completo"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "table.csv",
+      "sha256": "e7770c66b3154df6f0b29c8ca14aefeba1c67d690579991c0125f367bec6042d",
+      "bytes": 37,
+      "state": "EXTRACTED",
+      "segments": [
+        {
+          "locator": "csv:row:1",
+          "text": "[\"id\", \"value\"]",
+          "method": "parser"
+        },
+        {
+          "locator": "csv:row:2",
+          "text": "[\"0042\", \"SYNTHETIC TRACE 0042\"]",
+          "method": "parser"
+        }
+      ],
+      "children": [],
+      "warnings": []
+    },
+    {
+      "name": "record.json",
+      "sha256": "0b1b89edabf04e6539651a945a2a3e7bdfa4a0e3009d1af3dc7bdaad82e8c95c",
+      "bytes": 46,
+      "state": "EXTRACTED",
+      "segments": [
+        {
+          "locator": "json:$",
+          "text": "{\"id\": \"0042\", \"text\": \"SYNTHETIC TRACE 0042\"}",
+          "method": "parser"
+        }
+      ],
+      "children": [],
+      "warnings": []
+    },
+    {
+      "name": "archive.zip",
+      "sha256": "7415fc0a2cb52e9d87b70fca20de591a71a94fc245351e22a6e61255be0b514f",
+      "bytes": 138,
+      "state": "EXTRACTED",
+      "segments": [],
+      "children": [
+        {
+          "name": "nested.txt",
+          "sha256": "e22e28454f6fadb12cac489f4cd2f9374814bfff0871f0ef9cb9355c53381caa",
+          "bytes": 20,
+          "state": "EXTRACTED",
+          "segments": [
+            {
+              "locator": "text:1",
+              "text": "SYNTHETIC TRACE 0042",
+              "method": "parser"
+            }
+          ],
+          "children": [],
+          "warnings": []
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

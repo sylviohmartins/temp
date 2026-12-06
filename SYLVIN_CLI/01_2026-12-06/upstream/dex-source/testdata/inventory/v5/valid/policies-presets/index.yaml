@@ -1,0 +1,17 @@
+version: 5
+organization:
+  id: exemplo
+  label: Organização de exemplo
+includes:
+  - projects.yaml
+  - environments.yaml
+  - contexts.yaml
+  - resources.yaml
+  - connections.yaml
+  - presets.yaml
+  - logs.yaml
+  - policies.yaml
+defaults:
+  transfer:
+    min_free_gib: 5
+    max_batch_bytes: 104857600

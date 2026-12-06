@@ -1,0 +1,7 @@
+integrations:
+  - id: mgmt
+    provider: wildfly
+    connection_ref: wildfly-api
+    spec:
+      management_mode: standalone
+      arbitrary_command: "echo hello"

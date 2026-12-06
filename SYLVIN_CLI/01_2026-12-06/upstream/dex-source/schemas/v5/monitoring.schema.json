@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "monitoring.schema.json",
+  "title": "Dex · monitoring_bindings v5",
+  "type": "object",
+  "properties": {
+    "monitoring_bindings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "context_ref": {
+            "$ref": "common.schema.json#/$defs/contextRef"
+          },
+          "monitor_target_ref": {
+            "$ref": "common.schema.json#/$defs/resourceRef"
+          },
+          "service_resource_ref": {
+            "$ref": "common.schema.json#/$defs/resourceRef"
+          }
+        },
+        "required": [
+          "id",
+          "context_ref",
+          "monitor_target_ref"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "monitoring_bindings"
+  ],
+  "additionalProperties": false
+}

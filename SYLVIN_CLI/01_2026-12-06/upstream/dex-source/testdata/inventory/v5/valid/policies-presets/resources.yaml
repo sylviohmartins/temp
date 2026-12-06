@@ -1,0 +1,5 @@
+resources:
+  - id: was-01
+    kind: host
+    spec:
+      hostname: was-01.example.org

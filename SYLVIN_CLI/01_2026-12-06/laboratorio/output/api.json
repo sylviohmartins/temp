@@ -1,0 +1,138 @@
+[
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-01",
+      "id": "inc-a",
+      "number": "INC0001",
+      "state": "open",
+      "subject": "Retorno com falha transitória"
+    },
+    "journal": [
+      {
+        "id": "j1",
+        "kind": "work_notes",
+        "text": "Erro temporário reportado"
+      },
+      {
+        "id": "j2",
+        "kind": "comments",
+        "text": "Cliente solicita confirmação"
+      }
+    ],
+    "attachments": [
+      {
+        "name": "note.txt",
+        "sha256": "e22e28454f6fadb12cac489f4cd2f9374814bfff0871f0ef9cb9355c53381caa"
+      },
+      {
+        "name": "mail.eml",
+        "sha256": "9fec2489b9ddba2dec0bf8e00d60d8edb9097aa7167418446f70b2f0e59d61ca"
+      },
+      {
+        "name": "screenshot.png",
+        "sha256": "d5a46ecbf8b6b0331229cd9df953c82c488608e78eaeb6202df212eb3e344559"
+      },
+      {
+        "name": "sample.mp4",
+        "sha256": "c5941e079116dd8d022d086dbafe13a6a2b0fad08f9a7fe96027b07164bea756"
+      }
+    ]
+  },
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-01",
+      "id": "inc-b",
+      "number": "INC0002",
+      "state": "open",
+      "subject": "Reincidência na integração"
+    },
+    "journal": [
+      {
+        "id": "j3",
+        "kind": "work_notes",
+        "text": "Novo processamento após caso anterior"
+      }
+    ],
+    "attachments": [
+      {
+        "name": "document.pdf",
+        "sha256": "9d657a9408e3e4e75b5bd99873e4c5d7a05f98c18a58c39f70366dbf5def4b7c"
+      },
+      {
+        "name": "sheet.xlsx",
+        "sha256": "5f6eb8d4563044182d480c30ba897f9e396b3181e9f926d551a74b7e6ad8777a"
+      },
+      {
+        "name": "presentation.pptx",
+        "sha256": "360f9c27729435ebd486b14aaeb60daca2b4efad8f892f655e2a2b7a95ee647d"
+      },
+      {
+        "name": "document.docx",
+        "sha256": "a31e24d9589e5b4536603fa9a80c33f2c590a34e6c204babb8e916884d0f3b2c"
+      }
+    ]
+  },
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-02",
+      "id": "inc-c",
+      "number": "INC0003",
+      "state": "open",
+      "subject": "Solicitação de confirmação"
+    },
+    "journal": [
+      {
+        "id": "j4",
+        "kind": "comments",
+        "text": "Verificar fluxo completo"
+      }
+    ],
+    "attachments": [
+      {
+        "name": "table.csv",
+        "sha256": "e7770c66b3154df6f0b29c8ca14aefeba1c67d690579991c0125f367bec6042d"
+      },
+      {
+        "name": "record.json",
+        "sha256": "0b1b89edabf04e6539651a945a2a3e7bdfa4a0e3009d1af3dc7bdaad82e8c95c"
+      },
+      {
+        "name": "archive.zip",
+        "sha256": "7415fc0a2cb52e9d87b70fca20de591a71a94fc245351e22a6e61255be0b514f"
+      }
+    ]
+  },
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-03",
+      "id": "inc-d",
+      "number": "INC0004",
+      "state": "open",
+      "subject": "Ocorrência fora da retenção"
+    },
+    "journal": [],
+    "attachments": []
+  },
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-04",
+      "id": "inc-e",
+      "number": "INC0005",
+      "state": "open",
+      "subject": "Erro interno pendente"
+    },
+    "journal": [
+      {
+        "id": "j5",
+        "kind": "work_notes",
+        "text": "Falha no processamento"
+      }
+    ],
+    "attachments": []
+  }
+]

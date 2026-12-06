@@ -1,0 +1,623 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "integrations.schema.json",
+  "title": "Dex · integrations v5",
+  "type": "object",
+  "properties": {
+    "integrations": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "gitlab"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "namespace": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "github"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "owner_scope": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "bitbucket"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "workspace": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "workspace"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "render"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "workspace_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "netlify"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "account_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "vercel"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "team_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "railway"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "project_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "project_id"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "openshift"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "cluster_alias": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "kubernetes"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "cluster_alias": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "ibm-was"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "administrative_domain": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "weblogic"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "domain": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "domain"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "dynatrace"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "environment_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "environment_id"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "datadog"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "site": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "site"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "sentry"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "organization_slug": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "organization_slug"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "wildfly"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "management_mode": {
+                    "enum": [
+                      "standalone",
+                      "domain"
+                    ]
+                  },
+                  "management_context": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "management_mode"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "const": "jboss-eap"
+              },
+              "connection_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "management_mode": {
+                    "enum": [
+                      "standalone",
+                      "domain"
+                    ]
+                  },
+                  "management_context": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "management_mode"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "provider",
+              "connection_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "integrations"
+  ],
+  "additionalProperties": false
+}

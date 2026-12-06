@@ -1,0 +1,5 @@
+connections:
+  - id: api
+    transport: https
+    endpoint: {url: 'https://usuario:senha@api.example.org'}
+    auth: {method: none}

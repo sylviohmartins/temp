@@ -1,0 +1,17 @@
+policies:
+  - id: transfer-org
+    kind: transfer
+    scope:
+      kind: organization
+    rules:
+      min_free_gib: 5
+      max_batch_bytes: 1073741824
+      mode: staged
+  - id: transfer-hml
+    kind: transfer
+    scope:
+      kind: environment
+      ref: homologation-1
+    rules:
+      min_free_gib: 20
+      max_batch_bytes: 104857600

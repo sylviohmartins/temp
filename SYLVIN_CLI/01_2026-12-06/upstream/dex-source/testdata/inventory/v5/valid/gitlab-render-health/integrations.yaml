@@ -1,0 +1,9 @@
+integrations:
+  - id: gitlab-main
+    provider: gitlab
+    connection_ref: gitlab-api
+    spec: {}
+  - id: render-main
+    provider: render
+    connection_ref: render-api
+    spec: {}

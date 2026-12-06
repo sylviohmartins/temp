@@ -1,0 +1,31 @@
+:root { color-scheme:light; --bg:#fff; --paper:#fff; --surface:#f6f8f6; --ink:#182b21; --soft:#4c6256; --border:#dfe8e1; --accent:#087454; --accent-hover:#09694e; --ok:#087454; --bad:#b32639; --skip:#875b0d; --unknown:#52675a; --chip:#eff4f0; --pass-soft:#e9f4ed; --fail-soft:#fbecee; --skip-soft:#fbf3e5; --code-bg:#f6f8f6; --code-text:#213b2d; --focus-ring:rgba(8,116,84,.25); }
+    :root[data-theme="dark"] { color-scheme:dark; --bg:#101815; --paper:#19221d; --surface:#19221d; --ink:#eaf3ed; --soft:#b1c4b8; --border:#314238; --accent:#90e2b5; --accent-hover:#a0eac5; --ok:#86e4b4; --bad:#ffa6a6; --skip:#f2ca84; --unknown:#b7c8bd; --chip:#26362d; --pass-soft:#1b392a; --fail-soft:#422628; --skip-soft:#43371f; --code-bg:#0d1914; --code-text:#e8f1ec; --focus-ring:rgba(144,226,181,.35); }
+    @media (prefers-color-scheme:dark) { :root:not([data-theme]) { color-scheme:dark; --bg:#101815; --paper:#19221d; --surface:#19221d; --ink:#eaf3ed; --soft:#b1c4b8; --border:#314238; --accent:#90e2b5; --accent-hover:#a0eac5; --ok:#86e4b4; --bad:#ffa6a6; --skip:#f2ca84; --unknown:#b7c8bd; --chip:#26362d; --pass-soft:#1b392a; --fail-soft:#422628; --skip-soft:#43371f; --code-bg:#0d1914; --code-text:#e8f1ec; --focus-ring:rgba(144,226,181,.35); } }
+    * { box-sizing:border-box; } body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    .page-header {display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+    .page-header > div {min-width:0}
+    .theme-toggle {display:grid;place-items:center;flex:0 0 auto;width:40px;height:40px;margin:1px 0 0;padding:0;border:1px solid var(--border);border-radius:9px;background:var(--paper);color:var(--ink);cursor:pointer}
+    .theme-toggle:hover {background:var(--surface);border-color:var(--accent)}
+    .theme-toggle:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+    .theme-toggle svg {width:19px;height:19px}
+    .theme-toggle .icon-sun {display:none}
+    .theme-toggle.is-dark .icon-moon {display:none}
+    .theme-toggle.is-dark .icon-sun {display:block}
+    @media (prefers-reduced-motion:reduce) { .theme-toggle {transition:none} }
+    .layout {max-width:1220px;margin:0 auto;padding:32px 26px 72px}
+    .eyebrow {font-size:11px;letter-spacing:.13em;font-weight:750;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+    h1 {font-size:27px;letter-spacing:-.035em;line-height:1.2;margin:0 0 8px}
+    h2 {font-size:17px;letter-spacing:-.02em;margin:0}
+    .intro,.muted {color:var(--soft)} .intro {margin:0 0 22px}
+    .meta {display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+    .pill {border:1px solid var(--border);border-radius:100px;background:var(--paper);padding:5px 11px;font-size:12px;color:var(--soft)}
+    .cards {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:20px 0 24px}
+    .card {background:var(--paper);border:1px solid var(--border);border-radius:12px;padding:18px}
+    .card .number {font-size:27px;font-weight:730;line-height:1.25;letter-spacing:-.04em}
+    .card .label {font-size:12px;color:var(--soft);margin:4px 0 0}
+    .card.pass .number {color:var(--ok)} .card.fail .number {color:var(--bad)} .card.skip .number {color:var(--skip)} .card.incomplete .number {color:var(--unknown)}
+    .report-nav {display:flex;flex-wrap:wrap;gap:8px 20px;border-bottom:1px solid var(--border);margin:0 0 18px}
+    .report-nav a,.report-nav span {padding:0 0 9px;text-decoration:none;color:var(--soft)}
+    .report-nav a:hover {color:var(--accent)}
+    .report-nav a:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+    .report-nav [aria-current] {color:var(--accent);font-weight:700;border-bottom:2px solid var(--accent)}

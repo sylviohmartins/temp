@@ -1,0 +1,8 @@
+connections:
+  - id: ocp-api
+    transport: https
+    endpoint:
+      url: https://ocp.example.org
+    auth:
+      method: token
+      ref: exemplo/openshift/main

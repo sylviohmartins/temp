@@ -1,0 +1,15 @@
+connections:
+  - id: gitlab-api
+    transport: https
+    endpoint:
+      url: https://gitlab.example.org
+    auth:
+      method: token
+      ref: exemplo/gitlab/main
+  - id: render-api
+    transport: https
+    endpoint:
+      url: https://api.render.com
+    auth:
+      method: token
+      ref: exemplo/render/main

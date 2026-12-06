@@ -1,0 +1,11 @@
+version: 5
+organization:
+  id: equipe
+  label: Equipe
+includes:
+  - projects.yaml
+  - environments.yaml
+  - contexts.yaml
+  - resources.yaml
+  - connections.yaml
+  - logs.yaml

@@ -1,0 +1,11 @@
+resources:
+  - id: ocp-main
+    kind: cluster
+    provider: openshift
+    integration_ref: ocp-main
+    spec: {display_name: Cluster}
+  - id: api-workload
+    kind: workload
+    provider: kubernetes
+    integration_ref: ocp-main
+    spec: {cluster_ref: cluster/ocp-main, namespace: api-prod, workload_kind: deployment, name: api}

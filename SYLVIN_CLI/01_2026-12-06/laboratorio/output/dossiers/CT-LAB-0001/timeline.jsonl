@@ -1,0 +1,4 @@
+{"component": "entrada", "evidence_id": "inc-a-E01", "owner": "CNAB-LAB", "signature": "", "status": "ACCEPTED", "time": "08:00"}
+{"component": "cnab", "evidence_id": "inc-a-E02", "owner": "CNAB-LAB", "signature": "TEMP_TIMEOUT", "status": "ERROR", "time": "08:02"}
+{"component": "cnab", "evidence_id": "inc-a-E03", "owner": "CNAB-LAB", "signature": "TEMP_TIMEOUT", "status": "RETRY", "time": "08:03"}
+{"component": "retorno", "evidence_id": "inc-a-E04", "owner": "CNAB-LAB", "signature": "", "status": "DELIVERED", "time": "08:05"}

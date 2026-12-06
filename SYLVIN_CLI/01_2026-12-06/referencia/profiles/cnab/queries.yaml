@@ -1,0 +1,7 @@
+schema_version: '1.0'
+type: queries
+project_id: cnab
+source_ref: synthetic_fixture
+content:
+  catalog_ref: fixture-only
+  execution: denied

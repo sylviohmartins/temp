@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{.Title}}</title>
+  <script>{{themeScript}}</script>
+  <style>
+    {{themeCSS}}
+    .tools {display:flex;gap:10px;align-items:center;margin:20px 0 16px;flex-wrap:wrap}
+    input,select {font:inherit;border:1px solid var(--border);border-radius:9px;background:var(--paper);color:var(--ink);padding:10px 12px;min-height:42px}
+    input {flex:1;min-width:210px} input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+    .group {border:1px solid var(--border);border-radius:13px;background:var(--paper);margin:12px 0;overflow:hidden}
+    .group > summary {display:flex;gap:12px;align-items:center;justify-content:space-between;padding:16px 19px;cursor:pointer;list-style:none}
+    summary::-webkit-details-marker {display:none} .group > summary:before{content:"▾";font-size:14px;color:var(--soft)}
+    .group:not([open]) > summary:before {content:"▸"}
+    .group-heading {font-weight:700;flex:1;font-size:15px}
+    .group-meta {font-size:12px;color:var(--soft)}
+    .group-body {border-top:1px solid var(--border);padding:5px 15px 14px}
+    .scenario {border-bottom:1px solid var(--border);padding:0 5px}
+    .scenario:last-child{border-bottom:0}
+    .scenario > summary {list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 2px}
+    .status {border-radius:6px;padding:3px 8px;font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.03em;min-width:78px;text-align:center;background:var(--chip);color:var(--unknown)}
+    .status.pass {color:var(--ok);background:var(--pass-soft)} .status.fail {color:var(--bad);background:var(--fail-soft)} .status.skip {color:var(--skip);background:var(--skip-soft)}
+    .scenario-title {font-weight:640;min-width:0;flex:1;overflow-wrap:anywhere}
+    .scenario-time {color:var(--soft);font-size:12px;font-variant-numeric:tabular-nums}
+    .scenario > summary:after {content:"▸";color:var(--soft)} .scenario[open] > summary:after{content:"▾"}
+    .scenario-body {padding:0 0 17px 93px}
+    .mini {display:flex;flex-wrap:wrap;gap:7px;font-size:12px;color:var(--soft)}
+    .id {font-weight:710;color:var(--accent)} .steps {background:var(--surface);border-radius:9px;padding:12px 14px;margin-top:12px}
+    .steps p {margin:3px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+    pre {font:12px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0;padding:13px;background:var(--code-bg);color:var(--code-text);border-radius:8px;max-height:350px;overflow:auto}
+    .secondary-heading {font-size:12px;font-weight:720;letter-spacing:.025em;margin:14px 0 4px}
+    .panel {border:1px solid var(--border);border-radius:12px;padding:16px 18px;background:var(--paper);margin:16px 0}
+    .panel ul {padding-left:19px;margin:8px 0 0} .panel li {margin:8px 0}
+    .error-list {border-left:3px solid var(--bad)} .warning-list {border-left:3px solid var(--skip)}
+    .empty {color:var(--soft);padding:24px;text-align:center}
+    footer {margin-top:32px;padding-top:15px;border-top:1px solid var(--border);font-size:12px;color:var(--soft)}
+    @media(max-width:700px){.layout{padding:23px 14px 50px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.card{padding:12px}.group-meta{display:none}.scenario-body{padding-left:10px}.scenario > summary{gap:7px;flex-wrap:wrap}.scenario-time{margin-left:auto}.status{min-width:65px}.tools select{flex:1}}
+  </style>
+</head>
+<body>
+  <main class="layout">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">DEX / ENGINEERING</p>
+        <h1>Relatório de execução dos testes</h1>
+        <p class="intro">Resultados dos testes Go agrupados por namespace, comando e responsabilidade. Descrições dos cenários aparecem quando disponíveis.</p>
+      </div>
+      {{themeButton}}
+    </header>
+    {{reportNavigation}}
+    <div class="meta">
+      <span class="pill">Suíte: {{suiteLabel .Scope}}</span>
+      <span class="pill">Execução: {{metadataLabel .RunID}}</span>
+      <span class="pill">Início: {{metadataLabel .StartedAt}}</span>
+      <span class="pill">Intervalo: {{metadataLabel .Duration}}</span>
+      <span class="pill">Gerado em: {{.GeneratedAt}}</span>
+    </div>
+    <section class="cards" aria-label="Resumo da execução">
+      <div class="card"><div class="number">{{.Summary.Total}}</div><div class="label">Cenários</div></div>
+      <div class="card pass"><div class="number">{{.Summary.Passed}}</div><div class="label">Aprovados</div></div>
+      <div class="card fail"><div class="number">{{.Summary.Failed}}</div><div class="label">Falharam</div></div>
+      <div class="card skip"><div class="number">{{.Summary.Skipped}}</div><div class="label">Ignorados</div></div>
+      <div class="card incomplete"><div class="number">{{.Summary.Incomplete}}</div><div class="label">Incompletos</div></div>
+    </section>
+    {{if .Issues}}
+    <section class="panel error-list" aria-label="Problemas da execução">
+      <h2>Problemas de pacotes e testes principais ({{len .Issues}})</h2>
+      <p class="muted">Esses problemas são apresentados separadamente e não contam como cenários aprovados.</p>
+      {{range .Issues}}<details><summary>{{.Label}}</summary><pre>{{.Detail}}</pre></details>{{end}}
+    </section>
+    {{end}}
+    {{if .Warnings}}
+    <section class="panel warning-list" aria-label="Avisos do relatório">
+      <h2>Avisos do relatório ({{len .Warnings}})</h2>
+      <ul>{{range .Warnings}}<li>{{.}}</li>{{end}}</ul>
+    </section>
+    {{end}}
+    <section aria-label="Casos de teste">
+      <h2>Cenários por responsabilidade</h2>
+      <div class="tools">
+        <input id="search" type="search" aria-label="Pesquisar cenários" placeholder="Pesquisar por cenário, ID, teste ou pacote">
+        <select id="status" aria-label="Filtrar por status">
+          <option value="all">Todos os status</option><option value="pass">Aprovados</option>
+          <option value="fail">Falharam</option><option value="skip">Ignorados</option>
+          <option value="incomplete">Incompletos</option>
+        </select>
+        <select id="suite" aria-label="Filtrar por suíte">
+          <option value="all">Todas as suítes</option><option value="unit">Unitário</option><option value="integration">Integração</option>
+        </select>
+      </div>
+      <div id="groups">
+        {{range .Groups}}
+        <details class="group" open>
+          <summary>
+            <span class="group-heading">{{.Namespace}} / {{.Command}}</span>
+            <span class="group-meta">{{capabilityLabel .Capability}} · {{len .Cases}} cenários</span>
+          </summary>
+          <div class="group-body">
+          {{range .Cases}}
+            <details class="scenario" data-status="{{.Status}}" data-suite="{{.Suite}}" data-search="{{.Name}} {{.Identifier}} {{.Function}} {{.Package}} {{.Source}} {{.Suite}}">
+              <summary>
+                <span class="status {{.Status}}">{{statusLabel .Status}}</span>
+                <span class="scenario-title">{{.Name}}</span>
+                <span class="scenario-time">{{.Duration}}</span>
+              </summary>
+              <div class="scenario-body">
+                <div class="mini">
+                  {{if .Identifier}}<span class="id">{{.Identifier}}</span>{{end}}
+                  <span>{{suiteLabel .Suite}}</span><span>{{.Package}}</span><span>{{.Function}}</span>
+                  {{if .Source}}<span>{{.Source}}</span>{{end}}
+                </div>
+                {{if .Steps}}
+                  <div class="steps" lang="pt-BR">{{range .Steps}}<p>{{.}}</p>{{end}}</div>
+                {{end}}
+                {{if .Output}}
+                  <p class="secondary-heading">Saída do teste {{if .Truncated}}(truncada em 32 KiB){{end}}</p>
+                  <pre>{{.Output}}</pre>
+                {{else if .Truncated}}
+                  <p class="muted">A saída foi truncada.</p>
+                {{end}}
+              </div>
+            </details>
+          {{end}}
+          </div>
+        </details>
+        {{end}}
+      </div>
+      <p class="empty" id="empty" hidden>Nenhum cenário corresponde aos filtros selecionados.</p>
+    </section>
+    <footer>Os resultados dos testes não representam a cobertura de código. Este relatório offline utiliza somente os eventos JSON de execução disponíveis.</footer>
+  </main>
+  <script>
+    (() => {
+      const search = document.getElementById("search");
+      const status = document.getElementById("status");
+      const suite = document.getElementById("suite");
+      const groups = Array.from(document.querySelectorAll(".group"));
+      const empty = document.getElementById("empty");
+      const apply = () => {
+        const text = search.value.trim().toLocaleLowerCase();
+        let visible = 0;
+        for (const group of groups) {
+          let shown = 0;
+          for (const item of group.querySelectorAll(".scenario")) {
+            const matches = (status.value === "all" || item.dataset.status === status.value)
+              && (suite.value === "all" || item.dataset.suite === suite.value)
+              && item.dataset.search.toLocaleLowerCase().includes(text);
+            item.hidden = !matches;
+            if (matches) shown++;
+          }
+          group.hidden = shown === 0;
+          visible += shown;
+        }
+        empty.hidden = visible !== 0;
+      };
+      search.addEventListener("input", apply);
+      status.addEventListener("change", apply);
+      suite.addEventListener("change", apply);
+      apply();
+    })();
+  </script>
+</body>
+</html>

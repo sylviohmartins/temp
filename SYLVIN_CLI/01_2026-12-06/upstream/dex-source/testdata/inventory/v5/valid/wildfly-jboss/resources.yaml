@@ -1,0 +1,16 @@
+resources:
+  - id: pedidos-wildfly
+    kind: deployment-target
+    provider: wildfly
+    integration_ref: wildfly-main
+    spec:
+      deployment: pedidos.war
+      mode: standalone
+  - id: pedidos-jboss
+    kind: deployment-target
+    provider: jboss-eap
+    integration_ref: jboss-main
+    spec:
+      deployment: pedidos.war
+      mode: domain
+      server_group: main-server-group

@@ -1,0 +1,3 @@
+contexts:
+  - project_ref: pedidos
+    environment_ref: staging

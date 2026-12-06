@@ -1,0 +1,6 @@
+schema_version: '1.0'
+type: identifiers
+project_id: cnab
+source_ref: synthetic_fixture
+content:
+  correlation_key: file_id

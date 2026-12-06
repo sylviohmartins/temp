@@ -1,0 +1,11 @@
+schema_version: '1.0'
+type: architecture
+project_id: cnab
+source_ref: synthetic_fixture
+content:
+  nodes:
+  - file_received
+  - payment_processed
+  edges:
+  - - file_received
+    - payment_processed

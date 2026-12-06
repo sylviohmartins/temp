@@ -1,0 +1,62 @@
+# ============================================================================
+# Build · binário Dex
+# Compila e verifica o executável Go.
+# ============================================================================
+
+build:cli:
+  extends: .go
+  stage: build
+  timeout: 8m
+  allow_failure: false
+  needs:
+    - job: quality:code
+      artifacts: false
+  script:
+    - mise run build
+  artifacts:
+    access: developer
+    expire_in: 7 days
+    paths:
+      - bin/dex
+  rules:
+    - if: '$CI_COMMIT_TAG || $CI_PIPELINE_SOURCE == "schedule"'
+      when: never
+    - !reference [.go-context, rules]
+    - !reference [.go-changes, rules]
+    - when: never
+
+# ============================================================================
+# Build · documentação
+# Instala, audita e compila o site VitePress com Bun.
+# ============================================================================
+
+build:docs:
+  stage: build
+  image: oven/bun:1.4.5-slim
+  timeout: 8m
+  allow_failure: false
+  dependencies: []
+  variables:
+    BUN_INSTALL_CACHE_DIR: "$CI_PROJECT_DIR/.cache/bun"
+  cache:
+    key:
+      files:
+        - docs/bun.lock
+      prefix: bun-1.4.5
+    paths:
+      - .cache/bun/
+    policy: pull-push
+  before_script:
+    - command -v curl >/dev/null 2>&1 || command -v wget >/dev/null 2>&1 || { apt-get update -qq && apt-get install -y --no-install-recommends curl ca-certificates; }
+    - !reference [.mise, before_script]
+  script:
+    - mise run docs:build
+  artifacts:
+    access: developer
+    expire_in: 7 days
+    paths:
+      - docs/.vitepress/dist/
+  rules:
+    - !reference [.docs-context, rules]
+    - !reference [.docs-changes, rules]
+    - when: never

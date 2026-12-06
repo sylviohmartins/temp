@@ -1,0 +1,64 @@
+{
+  "mode": "SYNTHETIC_LOCAL",
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    {
+      "name": "unique logical request",
+      "passed": true
+    },
+    {
+      "name": "queued persisted",
+      "passed": true
+    },
+    {
+      "name": "async progress observed through separate DB reads",
+      "passed": true
+    },
+    {
+      "name": "review required terminal",
+      "passed": true
+    },
+    {
+      "name": "all steps checkpointed",
+      "passed": true
+    },
+    {
+      "name": "ordered events",
+      "passed": true
+    },
+    {
+      "name": "simulated interruption",
+      "passed": true
+    },
+    {
+      "name": "checkpoint survives reopen",
+      "passed": true
+    },
+    {
+      "name": "resume completes",
+      "passed": true
+    },
+    {
+      "name": "no duplicate events on resume",
+      "passed": true
+    },
+    {
+      "name": "cooperative cancellation",
+      "passed": true
+    },
+    {
+      "name": "no effect after cancellation",
+      "passed": true
+    },
+    {
+      "name": "other cases unaffected",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Local SQLite and thread only, one worker per run; no distributed leases, production queue, real connectors or write actions",
+    "Interruption simulated at a checkpoint, not process kill or exactly-once guarantee",
+    "Progress observed by DB polling, not live web UI"
+  ]
+}

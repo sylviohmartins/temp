@@ -1,0 +1,13 @@
+integrations:
+  - id: wildfly-main
+    provider: wildfly
+    connection_ref: wildfly-management
+    spec:
+      management_mode: standalone
+      management_context: /management
+  - id: jboss-main
+    provider: jboss-eap
+    connection_ref: jboss-management
+    spec:
+      management_mode: domain
+      management_context: /management

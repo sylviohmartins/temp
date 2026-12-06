@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Dex CLI</title>
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="#142421"/>
+  <path d="m13 18 8 6-8 6" fill="none" stroke="#82E0AF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 31h10" fill="none" stroke="#F7FBF8" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,5 @@
+resources:
+  - id: portal-test
+    kind: host
+    spec:
+      hostname: ftp.example.org

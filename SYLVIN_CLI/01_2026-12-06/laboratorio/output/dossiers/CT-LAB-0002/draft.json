@@ -1,0 +1,12 @@
+{
+  "case_id": "CT-LAB-0002",
+  "visibility": "customer_draft",
+  "text": "O fluxo analisado apresentou rejeição na fronteira de integração.",
+  "evidence_ids": [
+    "inc-b-E02",
+    "inc-b-E03"
+  ],
+  "routing_candidate": "UPSTREAM-LAB",
+  "write_authorized": false,
+  "status": "REVIEW_REQUIRED"
+}

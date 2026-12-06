@@ -1,0 +1,8 @@
+resources:
+  - id: pedidos
+    kind: deployment-target
+    provider: wildfly
+    integration_ref: wildfly-main
+    spec:
+      deployment: pedidos.war
+      mode: domain

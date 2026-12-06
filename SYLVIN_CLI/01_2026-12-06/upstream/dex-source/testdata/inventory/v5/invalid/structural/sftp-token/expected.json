@@ -1,0 +1,6 @@
+{
+  "id": "S08",
+  "stage": "schema",
+  "schema": "connections.schema.json",
+  "valid": false
+}

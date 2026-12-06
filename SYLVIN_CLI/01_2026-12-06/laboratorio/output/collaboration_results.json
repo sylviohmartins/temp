@@ -1,0 +1,209 @@
+{
+  "mode": "SYNTHETIC_LOCAL",
+  "passed": 44,
+  "total": 44,
+  "checks": [
+    {
+      "name": "12 simultaneous admissions: exactly one new local run",
+      "passed": true
+    },
+    {
+      "name": "11 followers same run",
+      "passed": true
+    },
+    {
+      "name": "initiator and all requesters recorded",
+      "passed": true
+    },
+    {
+      "name": "unauthorized requester gets no case or actor",
+      "passed": true
+    },
+    {
+      "name": "new snapshot does not launch duplicate active run",
+      "passed": true
+    },
+    {
+      "name": "distinct project cannot share case",
+      "passed": true
+    },
+    {
+      "name": "distinct environment cannot share case",
+      "passed": true
+    },
+    {
+      "name": "different incident gets separate case",
+      "passed": true
+    },
+    {
+      "name": "worker claim",
+      "passed": true
+    },
+    {
+      "name": "live lease prevents second claim",
+      "passed": true
+    },
+    {
+      "name": "heartbeat extends lease",
+      "passed": true
+    },
+    {
+      "name": "extended lease honored",
+      "passed": true
+    },
+    {
+      "name": "budget reservation once",
+      "passed": true
+    },
+    {
+      "name": "uncertain repeated step reconciles, no extra reservation",
+      "passed": true
+    },
+    {
+      "name": "budget exhaustion blocks new step",
+      "passed": true
+    },
+    {
+      "name": "negative budget rejected",
+      "passed": true
+    },
+    {
+      "name": "expired lease takeover with increasing epoch",
+      "passed": true
+    },
+    {
+      "name": "old worker cannot finish",
+      "passed": true
+    },
+    {
+      "name": "old worker cannot heartbeat",
+      "passed": true
+    },
+    {
+      "name": "old worker cannot reserve AI step",
+      "passed": true
+    },
+    {
+      "name": "new worker retains reservation ledger",
+      "passed": true
+    },
+    {
+      "name": "valid current worker finishes",
+      "passed": true
+    },
+    {
+      "name": "completed run returned for review, not automatic closure",
+      "passed": true
+    },
+    {
+      "name": "updated snapshot permits new run on same case",
+      "passed": true
+    },
+    {
+      "name": "cycles terminate; related incident and problem found",
+      "passed": true
+    },
+    {
+      "name": "ACL/missing related records explicit, no inaccessible record disclosed",
+      "passed": true
+    },
+    {
+      "name": "bounded traversal",
+      "passed": true
+    },
+    {
+      "name": "bounded node count",
+      "passed": true
+    },
+    {
+      "name": "known problem with fresh success supports explanation reuse",
+      "passed": true
+    },
+    {
+      "name": "same signature different deploy demands review",
+      "passed": true
+    },
+    {
+      "name": "old evidence alone not enough",
+      "passed": true
+    },
+    {
+      "name": "contradiction prevents reuse",
+      "passed": true
+    },
+    {
+      "name": "cross-scope reuse blocked",
+      "passed": true
+    },
+    {
+      "name": "revoked knowledge blocked",
+      "passed": true
+    },
+    {
+      "name": "active problem suggests workaround only",
+      "passed": true
+    },
+    {
+      "name": "unvalidated preconditions block workaround",
+      "passed": true
+    },
+    {
+      "name": "central draft distinct from technical material",
+      "passed": true
+    },
+    {
+      "name": "no terminal evidence prevents false success",
+      "passed": true
+    },
+    {
+      "name": "internal correlation retained without exposing ID in central text",
+      "passed": true
+    },
+    {
+      "name": "raw samples detect tail latency not hidden by median",
+      "passed": true
+    },
+    {
+      "name": "rate uses correct denominator",
+      "passed": true
+    },
+    {
+      "name": "logs per request detects amplification",
+      "passed": true
+    },
+    {
+      "name": "empty metrics not zero or success",
+      "passed": true
+    },
+    {
+      "name": "negative duration rejected",
+      "passed": true
+    }
+  ],
+  "metrics_fixture": {
+    "baseline": {
+      "status": "OK",
+      "n": 100,
+      "p50_ms": 100,
+      "p95_ms": 100,
+      "p99_ms": 100,
+      "error_rate": 0.0,
+      "logs_per_request": 2.0
+    },
+    "degraded": {
+      "status": "OK",
+      "n": 100,
+      "p50_ms": 100,
+      "p95_ms": 1000,
+      "p99_ms": 1000,
+      "error_rate": 0.05,
+      "logs_per_request": 20.0
+    }
+  },
+  "limits": [
+    "Local SQLite transactions and simulated trusted clock; no distributed/DynamoDB validation, real identity, production data, remote actions or LLM",
+    "Budget reservations are synthetic units, not tokens/currency; uncertain model dispatch requires reconciliation",
+    "Relationship/knowledge/response gates are narrow fixtures, not proof of ServiceNow semantics or real diagnosis",
+    "No actual log-cost measurement, JVM dump analysis, external metrics or portal integration"
+  ]
+}

@@ -1,0 +1,5 @@
+health_bindings:
+  - id: health
+    context_ref: exemplo/portal/production
+    target_ref: endpoint/portal
+    check: {kind: http, expected_statuses: []}

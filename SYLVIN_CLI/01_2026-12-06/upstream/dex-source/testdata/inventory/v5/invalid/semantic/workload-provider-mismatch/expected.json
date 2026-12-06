@@ -1,0 +1,9 @@
+{
+  "id": "S23",
+  "stage": "semantic",
+  "code": "provider_mismatch",
+  "valid": false,
+  "base": "valid/platform-openshift",
+  "replace": "resources.yaml",
+  "reason": "O workload referencia integração de provider incompatível."
+}

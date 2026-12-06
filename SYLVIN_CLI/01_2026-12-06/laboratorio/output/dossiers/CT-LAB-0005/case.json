@@ -1,0 +1,55 @@
+{
+  "verdict": "ERRO_INTERNO_OBSERVADO",
+  "evidence_ids": [
+    "inc-e-E02"
+  ],
+  "owner_candidate": "CNAB-LAB",
+  "signatures": [
+    "VALIDATION_BUG"
+  ],
+  "timeline": [
+    {
+      "evidence_id": "inc-e-E01",
+      "time": "11:00",
+      "component": "entrada",
+      "status": "ACCEPTED",
+      "signature": "",
+      "owner": "CNAB-LAB"
+    },
+    {
+      "evidence_id": "inc-e-E02",
+      "time": "11:01",
+      "component": "cnab",
+      "status": "ERROR",
+      "signature": "VALIDATION_BUG",
+      "owner": "CNAB-LAB"
+    }
+  ],
+  "coverage": {
+    "source": "synthetic log fixture",
+    "missing": [],
+    "scope": "synthetic only"
+  },
+  "action": "DRAFT_ONLY",
+  "case_id": "CT-LAB-0005",
+  "run_id": "CT-LAB-0005-R01",
+  "incident": "INC0005",
+  "entity": "CLIENTE-TESTE-04",
+  "prior_cases": [],
+  "incident_fields": {
+    "assignment_group": "CNAB-LAB",
+    "entity": "CLIENTE-TESTE-04",
+    "id": "inc-e",
+    "number": "INC0005",
+    "state": "open",
+    "subject": "Erro interno pendente"
+  },
+  "journal": [
+    {
+      "id": "j5",
+      "kind": "work_notes",
+      "text": "Falha no processamento"
+    }
+  ],
+  "attachments": []
+}

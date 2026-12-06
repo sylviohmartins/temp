@@ -1,0 +1,127 @@
+[
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-01",
+      "id": "inc-a",
+      "number": "INC0001",
+      "state": "open",
+      "subject": "Retorno com falha transitória"
+    },
+    "journal": [
+      {
+        "id": "j1",
+        "kind": "work_notes",
+        "text": "Erro temporário reportado"
+      },
+      {
+        "id": "j2",
+        "kind": "comments",
+        "text": "Cliente solicita confirmação"
+      }
+    ],
+    "attachments": [
+      {
+        "name": "note.txt"
+      },
+      {
+        "name": "mail.eml"
+      },
+      {
+        "name": "screenshot.png"
+      },
+      {
+        "name": "sample.mp4"
+      }
+    ]
+  },
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-01",
+      "id": "inc-b",
+      "number": "INC0002",
+      "state": "open",
+      "subject": "Reincidência na integração"
+    },
+    "journal": [
+      {
+        "id": "j3",
+        "kind": "work_notes",
+        "text": "Novo processamento após caso anterior"
+      }
+    ],
+    "attachments": [
+      {
+        "name": "document.pdf"
+      },
+      {
+        "name": "sheet.xlsx"
+      },
+      {
+        "name": "presentation.pptx"
+      },
+      {
+        "name": "document.docx"
+      }
+    ]
+  },
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-02",
+      "id": "inc-c",
+      "number": "INC0003",
+      "state": "open",
+      "subject": "Solicitação de confirmação"
+    },
+    "journal": [
+      {
+        "id": "j4",
+        "kind": "comments",
+        "text": "Verificar fluxo completo"
+      }
+    ],
+    "attachments": [
+      {
+        "name": "table.csv"
+      },
+      {
+        "name": "record.json"
+      },
+      {
+        "name": "archive.zip"
+      }
+    ]
+  },
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-03",
+      "id": "inc-d",
+      "number": "INC0004",
+      "state": "open",
+      "subject": "Ocorrência fora da retenção"
+    },
+    "journal": [],
+    "attachments": []
+  },
+  {
+    "fields": {
+      "assignment_group": "CNAB-LAB",
+      "entity": "CLIENTE-TESTE-04",
+      "id": "inc-e",
+      "number": "INC0005",
+      "state": "open",
+      "subject": "Erro interno pendente"
+    },
+    "journal": [
+      {
+        "id": "j5",
+        "kind": "work_notes",
+        "text": "Falha no processamento"
+      }
+    ],
+    "attachments": []
+  }
+]

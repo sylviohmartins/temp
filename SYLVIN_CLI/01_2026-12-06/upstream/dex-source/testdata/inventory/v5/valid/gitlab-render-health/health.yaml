@@ -1,0 +1,9 @@
+health_bindings:
+  - id: portal-public
+    context_ref: exemplo/portal/production
+    target_ref: endpoint/portal-health
+    check:
+      kind: http
+      method: GET
+      expected_statuses: [200]
+      timeout_ms: 5000

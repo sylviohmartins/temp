@@ -1,0 +1,1656 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "resources.schema.json",
+  "title": "Dex · resources v5",
+  "type": "object",
+  "properties": {
+    "resources": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "host"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "hostname": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "os": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "os_version": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "cpu_cores": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "memory_gib": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "disk_gib": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "location": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "cluster"
+              },
+              "provider": {
+                "const": "ibm-was"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "cell": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "deployment_manager": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "cell"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "cluster"
+              },
+              "provider": {
+                "const": "openshift"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "display_name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "cluster_uid": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "cluster"
+              },
+              "provider": {
+                "const": "kubernetes"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "display_name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "cluster_uid": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "service"
+              },
+              "provider": {
+                "const": "render"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "service_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "service_type": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "service_id"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "service"
+              },
+              "provider": {
+                "const": "railway"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "project_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "environment_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "service_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "project_id",
+                  "environment_id",
+                  "service_id"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "site"
+              },
+              "provider": {
+                "const": "netlify"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "site_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "site_id"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "service"
+              },
+              "provider": {
+                "const": "vercel"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "project_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "team_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "external_environment": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "project_id"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "repository"
+              },
+              "provider": {
+                "const": "gitlab"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "project_id": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "integer",
+                        "minimum": 1
+                      }
+                    ]
+                  },
+                  "full_path": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "oneOf": [
+                  {
+                    "required": [
+                      "project_id"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "full_path"
+                    ]
+                  }
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "repository"
+              },
+              "provider": {
+                "const": "github"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "owner": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "repo": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "repository_id": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                },
+                "required": [
+                  "owner",
+                  "repo"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "repository"
+              },
+              "provider": {
+                "const": "bitbucket"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "workspace": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "repo_slug": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "repository_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "workspace",
+                  "repo_slug"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "workload"
+              },
+              "provider": {
+                "const": "openshift"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "cluster_ref": {
+                    "type": "string",
+                    "pattern": "^cluster/[a-z0-9][a-z0-9_-]{0,63}$"
+                  },
+                  "namespace": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "workload_kind": {
+                    "enum": [
+                      "deployment",
+                      "statefulset",
+                      "daemonset",
+                      "pod"
+                    ]
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "container": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "cluster_ref",
+                  "namespace",
+                  "workload_kind",
+                  "name"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "workload"
+              },
+              "provider": {
+                "const": "kubernetes"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "cluster_ref": {
+                    "type": "string",
+                    "pattern": "^cluster/[a-z0-9][a-z0-9_-]{0,63}$"
+                  },
+                  "namespace": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "workload_kind": {
+                    "enum": [
+                      "deployment",
+                      "statefulset",
+                      "daemonset",
+                      "pod"
+                    ]
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "container": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "cluster_ref",
+                  "namespace",
+                  "workload_kind",
+                  "name"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "deployment-target"
+              },
+              "provider": {
+                "const": "ibm-was"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "cluster_ref": {
+                    "type": "string",
+                    "pattern": "^cluster/[a-z0-9][a-z0-9_-]{0,63}$"
+                  },
+                  "application": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "target": {
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "const": "cluster"
+                          },
+                          "name": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "name"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "const": "server"
+                          },
+                          "node": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "name": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "name",
+                          "node"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "cluster_ref",
+                  "application",
+                  "target"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "deployment-target"
+              },
+              "provider": {
+                "const": "weblogic"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "domain": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "application": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "target": {
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "const": "cluster"
+                          },
+                          "name": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "name"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "const": "server"
+                          },
+                          "name": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "name"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "domain",
+                  "application",
+                  "target"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "monitor-target"
+              },
+              "provider": {
+                "const": "dynatrace"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "entity_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "selector": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "subject_kind": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "oneOf": [
+                  {
+                    "required": [
+                      "entity_id"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "selector"
+                    ]
+                  }
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "monitor-target"
+              },
+              "provider": {
+                "const": "datadog"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "service": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "env": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "minItems": 0,
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "service",
+                  "env"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "monitor-target"
+              },
+              "provider": {
+                "const": "sentry"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "organization_slug": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "project_slug": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "external_environment": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "organization_slug",
+                  "project_slug"
+                ],
+                "additionalProperties": false
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec",
+              "provider",
+              "integration_ref"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "endpoint"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "spec": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "protocol": {
+                        "const": "http"
+                      },
+                      "url": {
+                        "$ref": "common.schema.json#/$defs/httpUrl"
+                      }
+                    },
+                    "required": [
+                      "protocol",
+                      "url"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "protocol": {
+                        "const": "tcp"
+                      },
+                      "host": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "port": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 65535
+                      }
+                    },
+                    "required": [
+                      "protocol",
+                      "host",
+                      "port"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "file-store"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "spec": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "storage_type": {
+                        "const": "local"
+                      }
+                    },
+                    "required": [
+                      "storage_type"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "storage_type": {
+                        "const": "sftp"
+                      },
+                      "connection_ref": {
+                        "$ref": "common.schema.json#/$defs/localRef"
+                      }
+                    },
+                    "required": [
+                      "storage_type",
+                      "connection_ref"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "storage_type": {
+                        "const": "ftps"
+                      },
+                      "connection_ref": {
+                        "$ref": "common.schema.json#/$defs/localRef"
+                      }
+                    },
+                    "required": [
+                      "storage_type",
+                      "connection_ref"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "deployment-target"
+              },
+              "provider": {
+                "const": "wildfly"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "deployment": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "mode": {
+                    "enum": [
+                      "standalone",
+                      "domain"
+                    ]
+                  },
+                  "server_group": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "deployment",
+                  "mode"
+                ],
+                "additionalProperties": false,
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "mode": {
+                          "const": "domain"
+                        }
+                      },
+                      "required": [
+                        "mode"
+                      ]
+                    },
+                    "then": {
+                      "required": [
+                        "server_group"
+                      ]
+                    },
+                    "else": {
+                      "not": {
+                        "required": [
+                          "server_group"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "provider",
+              "integration_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "kind": {
+                "const": "deployment-target"
+              },
+              "provider": {
+                "const": "jboss-eap"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "integration_ref": {
+                "$ref": "common.schema.json#/$defs/localRef"
+              },
+              "parent_ref": {
+                "$ref": "common.schema.json#/$defs/resourceRef"
+              },
+              "spec": {
+                "type": "object",
+                "properties": {
+                  "deployment": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "mode": {
+                    "enum": [
+                      "standalone",
+                      "domain"
+                    ]
+                  },
+                  "server_group": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "deployment",
+                  "mode"
+                ],
+                "additionalProperties": false,
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "mode": {
+                          "const": "domain"
+                        }
+                      },
+                      "required": [
+                        "mode"
+                      ]
+                    },
+                    "then": {
+                      "required": [
+                        "server_group"
+                      ]
+                    },
+                    "else": {
+                      "not": {
+                        "required": [
+                          "server_group"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "provider",
+              "integration_ref",
+              "spec"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "resources"
+  ],
+  "additionalProperties": false
+}

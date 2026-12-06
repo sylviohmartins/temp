@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "org.schema.json",
+  "title": "Dex · org v5",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 5
+    },
+    "organization": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/nonempty"
+        },
+        "description": {
+          "type": "string"
+        },
+        "industry": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "includes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-zA-Z0-9_./-]+\\.ya?ml$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "defaults": {
+      "$ref": "common.schema.json#/$defs/defaults"
+    }
+  },
+  "required": [
+    "version",
+    "organization",
+    "includes"
+  ],
+  "additionalProperties": false
+}

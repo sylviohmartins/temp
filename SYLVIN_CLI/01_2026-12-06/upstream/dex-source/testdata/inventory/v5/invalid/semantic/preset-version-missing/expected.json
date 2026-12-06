@@ -1,0 +1,9 @@
+{
+  "id": "S28",
+  "stage": "semantic",
+  "code": "reference_missing",
+  "valid": false,
+  "base": "valid/policies-presets",
+  "replace": "logs.yaml",
+  "reason": "A versão de preset referenciada não está declarada."
+}

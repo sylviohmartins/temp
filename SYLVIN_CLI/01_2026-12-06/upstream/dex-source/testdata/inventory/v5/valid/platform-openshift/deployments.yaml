@@ -1,0 +1,5 @@
+deployment_bindings:
+  - id: api-prod
+    context_ref: exemplo/api/production
+    target_ref: workload/api-workload
+    actions: [status]

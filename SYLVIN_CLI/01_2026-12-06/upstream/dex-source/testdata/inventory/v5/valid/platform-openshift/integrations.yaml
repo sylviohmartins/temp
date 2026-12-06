@@ -1,0 +1,6 @@
+integrations:
+  - id: ocp-main
+    provider: openshift
+    connection_ref: ocp-api
+    spec:
+      cluster_alias: main

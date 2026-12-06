@@ -1,0 +1,11 @@
+schema_version: '1.0'
+type: architecture
+project_id: orders
+source_ref: synthetic_fixture
+content:
+  nodes:
+  - order_received
+  - order_confirmed
+  edges:
+  - - order_received
+    - order_confirmed

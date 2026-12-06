@@ -1,0 +1,14 @@
+[
+  {
+    "actor": "PM-LAB",
+    "role": "REQUESTER"
+  },
+  {
+    "actor": "DEV-LAB",
+    "role": "ANALYST"
+  },
+  {
+    "actor": "WORKER-LAB",
+    "role": "WORKER"
+  }
+]

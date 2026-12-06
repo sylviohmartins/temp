@@ -1,0 +1,5 @@
+integrations:
+  - id: github-main
+    provider: github
+    connection_ref: github-api
+    spec: {}

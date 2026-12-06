@@ -1,0 +1,138 @@
+# ============================================================================
+# Testes · unitários e cobertura
+# Executa testes Go, publicando relatórios JUnit, HTML e de cobertura.
+# ============================================================================
+
+test:unit:
+  extends: .go
+  stage: test
+  timeout: 5m
+  allow_failure: false
+  needs:
+    - job: quality:code
+      artifacts: false
+  before_script:
+    - !reference [.go, before_script]
+    - mise install gotestsum
+  script:
+    - mise run test:unit
+  artifacts:
+    access: developer
+    expose_as: "Relatorios dos testes Go"
+    when: always
+    expire_in: 14 days
+    paths:
+      - reports/test/unit/
+    reports:
+      junit: reports/test/unit/junit.xml
+  rules:
+    - !reference [.go-context, rules]
+    - !reference [.go-changes, rules]
+    - when: never
+
+# ============================================================================
+# Testes · integração Linux
+# Executa fluxos reais de terminal, consolidando a cobertura de código.
+# ============================================================================
+
+test:integration:
+  extends: .go
+  stage: test
+  timeout: 8m
+  allow_failure: false
+  resource_group: "dex-tests-${CI_COMMIT_REF_SLUG}"
+  needs:
+    - job: test:unit
+      artifacts: true
+  before_script:
+    - apk add --no-cache bash git python3
+    - !reference [.mise, before_script]
+    - mise install gotestsum
+  script:
+    - mise run test:integration
+  after_script:
+    - python3 .gitlab/ci/scripts/update-badge.py tests
+  coverage: '/total:\s+\(statements\)\s+([0-9]+(?:\.[0-9]+)?)%/'
+  artifacts:
+    access: developer
+    expose_as: "Relatorios da integracao Go"
+    when: always
+    expire_in: 14 days
+    paths:
+      - reports/test/integration/
+      - reports/test/tests.html
+      - reports/test/coverage.html
+      - reports/test/coverage.xml
+      - reports/test/coverage.out
+      - reports/test/summary.txt
+      - reports/test/editorial-audit.txt
+      - reports/test/coverage-gaps.txt
+      - reports/test/coverage-uncovered.txt
+    reports:
+      junit: reports/test/integration/junit.xml
+      coverage_report:
+        coverage_format: cobertura
+        path: reports/test/coverage.xml
+  rules:
+    - !reference [.go-context, rules]
+    - !reference [.go-changes, rules]
+    - when: never
+
+# ============================================================================
+# Testes · mutação configurável
+# Analisa o delta ou o módulo Go conforme o modo da CI.
+# ============================================================================
+
+test:mutation:
+  extends: .go
+  stage: test
+  timeout: 1h
+  allow_failure: true
+  resource_group: "dex-mutation-${CI_COMMIT_REF_SLUG}"
+  needs:
+    - job: test:unit
+      artifacts: false
+  variables:
+    GIT_DEPTH: "0"
+    DEX_MUTATION_BUDGET_SECONDS: "3000"
+    DEX_MUTATION_FULL_BUDGET_SECONDS: "3000"
+  before_script:
+    - apk add --no-cache bash git coreutils util-linux-misc flock python3
+    - !reference [.mise, before_script]
+  script:
+    - mise run test:mutation --ci
+  after_script:
+    - python3 .gitlab/ci/scripts/update-badge.py mutation
+  artifacts:
+    access: developer
+    expose_as: "Relatorio de mutacao"
+    when: always
+    expire_in: 14 days
+    paths:
+      - reports/test/mutation/
+      - reports/test/mutation.html
+  rules:
+    - !reference [.mutation-context, rules]
+    - when: never
+
+# ============================================================================
+# Testes · concorrência
+# Detecta condições de corrida nos agendamentos.
+# ============================================================================
+
+test:race:
+  extends: .go
+  stage: test
+  timeout: 10m
+  allow_failure: false
+  dependencies: []
+  variables:
+    CGO_ENABLED: "1"
+  before_script:
+    - apk add --no-cache bash git gcc musl-dev
+    - !reference [.mise, before_script]
+  script:
+    - mise run test:race
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+    - when: never

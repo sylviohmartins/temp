@@ -1,0 +1,9 @@
+resources:
+  - id: host-a
+    kind: host
+    parent_ref: host/host-b
+    spec: {}
+  - id: host-b
+    kind: host
+    parent_ref: host/host-a
+    spec: {}

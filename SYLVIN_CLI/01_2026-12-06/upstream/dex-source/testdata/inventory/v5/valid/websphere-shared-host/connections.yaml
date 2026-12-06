@@ -1,0 +1,10 @@
+connections:
+  - id: was-hml-sftp
+    target_ref: host/was-hml-01
+    transport: sftp
+    endpoint:
+      host: was-hml-01.example.org
+      port: 22
+    auth:
+      method: ssh-agent
+      user: leitor

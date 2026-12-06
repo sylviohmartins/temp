@@ -1,0 +1,2 @@
+{"component": "entrada", "evidence_id": "inc-e-E01", "owner": "CNAB-LAB", "signature": "", "status": "ACCEPTED", "time": "11:00"}
+{"component": "cnab", "evidence_id": "inc-e-E02", "owner": "CNAB-LAB", "signature": "VALIDATION_BUG", "status": "ERROR", "time": "11:01"}

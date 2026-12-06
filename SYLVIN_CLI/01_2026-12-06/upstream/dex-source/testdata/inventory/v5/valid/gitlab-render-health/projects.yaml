@@ -1,0 +1,6 @@
+projects:
+  - id: portal
+    label: Portal Web
+    kind: web-application
+    owner: engenharia
+    tags: [web]

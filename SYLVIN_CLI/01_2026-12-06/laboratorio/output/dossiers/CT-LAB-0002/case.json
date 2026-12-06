@@ -1,0 +1,146 @@
+{
+  "verdict": "DEPENDENCIA_EXTERNA_COMPROVADA_NA_FIXTURE",
+  "evidence_ids": [
+    "inc-b-E02",
+    "inc-b-E03"
+  ],
+  "owner_candidate": "UPSTREAM-LAB",
+  "signatures": [
+    "UPSTREAM_INVALID"
+  ],
+  "timeline": [
+    {
+      "evidence_id": "inc-b-E01",
+      "time": "09:00",
+      "component": "entrada",
+      "status": "ACCEPTED",
+      "signature": "",
+      "owner": "CNAB-LAB"
+    },
+    {
+      "evidence_id": "inc-b-E02",
+      "time": "09:02",
+      "component": "integracao",
+      "status": "REJECTED",
+      "signature": "UPSTREAM_INVALID",
+      "owner": "UPSTREAM-LAB"
+    },
+    {
+      "evidence_id": "inc-b-E03",
+      "time": "09:03",
+      "component": "cnab",
+      "status": "REJECTED_AS_EXPECTED",
+      "signature": "UPSTREAM_INVALID",
+      "owner": "CNAB-LAB"
+    }
+  ],
+  "coverage": {
+    "source": "synthetic log fixture",
+    "missing": [],
+    "scope": "synthetic only"
+  },
+  "action": "DRAFT_ONLY",
+  "case_id": "CT-LAB-0002",
+  "run_id": "CT-LAB-0002-R01",
+  "incident": "INC0002",
+  "entity": "CLIENTE-TESTE-01",
+  "prior_cases": [
+    {
+      "case_id": "CT-LAB-0001",
+      "matching_signatures": [],
+      "is_proof": false
+    }
+  ],
+  "incident_fields": {
+    "assignment_group": "CNAB-LAB",
+    "entity": "CLIENTE-TESTE-01",
+    "id": "inc-b",
+    "number": "INC0002",
+    "state": "open",
+    "subject": "Reincidência na integração"
+  },
+  "journal": [
+    {
+      "id": "j3",
+      "kind": "work_notes",
+      "text": "Novo processamento após caso anterior"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "document.pdf",
+      "sha256": "9d657a9408e3e4e75b5bd99873e4c5d7a05f98c18a58c39f70366dbf5def4b7c",
+      "bytes": 1361,
+      "state": "EXTRACTED",
+      "segments": [
+        {
+          "locator": "page:1",
+          "text": "SYNTHETIC TRACE 0042\n",
+          "method": "parser"
+        }
+      ],
+      "children": [],
+      "warnings": []
+    },
+    {
+      "name": "sheet.xlsx",
+      "sha256": "5f6eb8d4563044182d480c30ba897f9e396b3181e9f926d551a74b7e6ad8777a",
+      "bytes": 3395,
+      "state": "EXTRACTED",
+      "segments": [
+        {
+          "locator": "xl/worksheets/sheet1.xml:A1",
+          "text": "id",
+          "method": "parser"
+        },
+        {
+          "locator": "xl/worksheets/sheet1.xml:B1",
+          "text": "value",
+          "method": "parser"
+        },
+        {
+          "locator": "xl/worksheets/sheet1.xml:A2",
+          "text": "0042",
+          "method": "parser"
+        },
+        {
+          "locator": "xl/worksheets/sheet1.xml:B2",
+          "text": "SYNTHETIC TRACE 0042",
+          "method": "parser"
+        }
+      ],
+      "children": [],
+      "warnings": []
+    },
+    {
+      "name": "presentation.pptx",
+      "sha256": "360f9c27729435ebd486b14aaeb60daca2b4efad8f892f655e2a2b7a95ee647d",
+      "bytes": 28282,
+      "state": "EXTRACTED",
+      "segments": [
+        {
+          "locator": "ppt/slides/slide1.xml",
+          "text": "SYNTHETIC TRACE 0042",
+          "method": "parser"
+        }
+      ],
+      "children": [],
+      "warnings": []
+    },
+    {
+      "name": "document.docx",
+      "sha256": "a31e24d9589e5b4536603fa9a80c33f2c590a34e6c204babb8e916884d0f3b2c",
+      "bytes": 36598,
+      "state": "EXTRACTED",
+      "segments": [
+        {
+          "locator": "word/document.xml:paragraph:1",
+          "text": "SYNTHETIC TRACE 0042",
+          "method": "parser"
+        }
+      ],
+      "children": [],
+      "warnings": []
+    }
+  ]
+}

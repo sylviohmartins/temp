@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "deployments.schema.json",
+  "title": "Dex · deployment_bindings v5",
+  "type": "object",
+  "properties": {
+    "deployment_bindings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "context_ref": {
+            "$ref": "common.schema.json#/$defs/contextRef"
+          },
+          "target_ref": {
+            "$ref": "common.schema.json#/$defs/resourceRef"
+          },
+          "actions": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "status",
+                "deploy",
+                "cancel",
+                "rollback"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "const": "repository"
+              },
+              "repository_binding_ref": {
+                "$ref": "common.schema.json#/$defs/projectRepositoryRef"
+              }
+            },
+            "required": [
+              "kind",
+              "repository_binding_ref"
+            ],
+            "additionalProperties": false
+          },
+          "preset_ref": {
+            "$ref": "common.schema.json#/$defs/presetRef"
+          },
+          "strategy": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "provider-default",
+                  "rollout",
+                  "commit"
+                ]
+              },
+              "timeout_ms": {
+                "$ref": "common.schema.json#/$defs/positiveInt"
+              }
+            },
+            "required": [
+              "kind"
+            ],
+            "additionalProperties": false
+          },
+          "settings": {
+            "$ref": "common.schema.json#/$defs/deployParams"
+          }
+        },
+        "required": [
+          "id",
+          "context_ref",
+          "target_ref",
+          "actions"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "actions": {
+                  "contains": {
+                    "const": "deploy"
+                  }
+                }
+              },
+              "required": [
+                "actions"
+              ]
+            },
+            "then": {
+              "required": [
+                "source"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "deployment_bindings"
+  ],
+  "additionalProperties": false
+}

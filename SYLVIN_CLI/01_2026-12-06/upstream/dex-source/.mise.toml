@@ -1,0 +1,86 @@
+[tools]
+go = "1.27.4"
+bun = "1.4.5"
+gotestsum = "1.13.0"
+golangci-lint = "2.15.0"
+goreleaser = "2.20.3"
+
+# Tarefas locais e do GitLab usam as mesmas implementações.
+
+[tasks.build]
+description = "Compila o executável Dex"
+run = "sh scripts/build.sh"
+
+[tasks.test]
+description = "Executa os testes Go e gera os relatórios de execução e cobertura"
+run = "sh scripts/test-unit.sh"
+
+[tasks."test:unit"]
+description = "Executa testes unitários e gera relatórios JUnit, Cobertura e HTML"
+run = "sh scripts/test-unit.sh"
+
+[tasks."test:integration"]
+description = "Executa integração Linux e consolida a cobertura"
+run = "sh scripts/test-integration.sh"
+
+[tasks."test:race"]
+description = "Detecta condições de corrida"
+run = "go test -race -count=1 ./..."
+
+[tasks."test:mutation"]
+description = "Executa testes de mutação e gera relatórios"
+raw_args = true
+run = "bash scripts/test-mutation.sh"
+
+[tasks.coverage]
+description = "Executa as suítes disponíveis e gera os relatórios de cobertura"
+run = "sh scripts/coverage.sh"
+
+[tasks.format]
+description = "Formata o código Go, organiza os testes e corrige espaçamentos"
+run = "sh scripts/format.sh"
+
+[tasks.lint]
+description = "Verifica legibilidade, análise estática e supressões em todo o código Go"
+run = "sh scripts/lint.sh"
+
+[tasks.vet]
+description = "Executa a análise estática Go"
+run = "go vet ./..."
+
+[tasks.check]
+description = "Verifica formatação, qualidade e testes Go"
+run = "sh scripts/check.sh"
+
+[tasks."quality:code"]
+description = "Valida formato, legibilidade, módulos e análise estática Go"
+run = "sh scripts/quality-code.sh"
+
+[tasks."quality:ci"]
+description = "Valida YAML, fluxos e contratos da CI/CD"
+run = "sh scripts/quality-ci.sh"
+
+[tasks."security:deps"]
+description = "Analisa vulnerabilidades nas dependências Go"
+run = "sh scripts/security-deps.sh"
+
+[tasks."docs:dev"]
+description = "Inicia a documentação VitePress"
+run = "cd docs && bun run docs:dev"
+
+[tasks."docs:build"]
+description = "Instala, audita e compila a documentação"
+run = "sh scripts/docs-build.sh"
+
+[tasks."release:check"]
+description = "Valida a configuração do GoReleaser sem publicar"
+run = "goreleaser check"
+
+[tasks."release:package"]
+description = "Empacota uma tag protegida integrada à branch padrão"
+run = "sh scripts/release-package.sh"
+
+[tasks.ci]
+description = "Executa jobs GitLab CI/CD com Docker local"
+raw_args = true
+run = "sh scripts/ci-local.sh"

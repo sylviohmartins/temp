@@ -1,0 +1,11 @@
+refs/heads/chore/88-preparacao-v0.1.1 da5bb016cb09c0a79e46acfb64e6a3a338cad32b
+refs/heads/chore/91-lint-global ff3b203f546c7f7c81bec5c5064b5c981739968d
+refs/heads/main 443f71f125ab521d9e23221ff643bebf7c3332e1
+refs/heads/milestone/11-host-local c852b85f34a2cf3c5dc0b518443393a8bcf06596
+refs/heads/milestone/24-legibilidade-go 443f71f125ab521d9e23221ff643bebf7c3332e1
+refs/heads/milestone/25-tui-foundation ad97cb577894a37eb9adfe5ef418b7b4fda33758
+refs/heads/refactor/89-format-go 244877c977b45e1c5deaf5a73a8a39293a10f48d
+refs/heads/refactor/90-ordem-go 3d75b44eae9a06e6e59397fa7d00346ccf08d27c
+refs/heads/release/v0.1.1 0e730616f97cdb82a3e37760408264b19b54fd36
+refs/tags/v0.1.0 53c4fdee2dfc71a04459bfdd211060d089ebd7d5
+refs/tags/v0.1.1 2844548f21a4f936115af27c3cd282f56372dad7

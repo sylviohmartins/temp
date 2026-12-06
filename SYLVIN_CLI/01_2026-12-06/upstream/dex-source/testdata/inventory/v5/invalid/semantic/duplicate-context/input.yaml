@@ -1,0 +1,5 @@
+contexts:
+  - project_ref: portal
+    environment_ref: homologation-1
+  - project_ref: portal
+    environment_ref: homologation-1

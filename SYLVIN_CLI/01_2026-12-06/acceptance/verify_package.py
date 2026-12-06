@@ -1,0 +1,19 @@
+from pathlib import Path
+import hashlib,json,re,sys
+root=Path(__file__).resolve().parents[1]
+manifest=json.loads((root/"MANIFEST.json").read_text())
+actual={p.relative_to(root).as_posix():p for p in root.rglob("*") if p.is_file() and p!=root/"MANIFEST.json"}
+expected={x["path"]:x for x in manifest["files"]}
+errors=[]
+if len(expected)!=len(manifest["files"]):errors.append("duplicate paths")
+if set(actual)!=set(expected):errors.append("file set differs: "+str(sorted(set(actual)^set(expected))))
+for name in sorted(set(actual)&set(expected)):
+    b=actual[name].read_bytes(); e=expected[name]
+    if len(b)!=e["bytes"] or hashlib.sha256(b).hexdigest()!=e["sha256"]:errors.append("hash/size: "+name)
+s=(root/"PROMPT_MESTRE_01.md").read_text()
+ids=re.findall(r"^\| (R\d\d) \|",s,re.M)
+if ids!=[f"R{i:02}" for i in range(1,57)]:errors.append("requirements mismatch")
+for rel in ["upstream/dex.bundle","upstream/dex-source/go.mod","upstream/dex-source/docs/.vitepress/config.mts","referencia/overview.html","referencia/preview-dark.png","referencia/preview-light.png","referencia/preview-mobile.png","laboratorio/lab.py","agent/START_HERE.md"]:
+    if rel not in actual:errors.append("missing "+rel)
+print(json.dumps({"scope":"package integrity only","files":len(expected),"requirements":len(ids),"errors":errors},ensure_ascii=False,indent=2))
+sys.exit(bool(errors))

@@ -1,0 +1,8 @@
+log_bindings:
+  - id: api
+    context_ref: exemplo/api/production
+    actions: [list]
+    preset_ref: org/logs/was-standard@1
+    sources:
+      - kind: platform
+        resource_ref: workload/api-workload

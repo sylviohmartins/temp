@@ -1,0 +1,175 @@
+{
+  "scope": "independent static prototype; not DEX or corporate UI",
+  "checks": [
+    {
+      "name": "contraste #F5F5F5/#0D0D0D 17.83 >= 4.5",
+      "passed": true
+    },
+    {
+      "name": "contraste #B8B8B8/#171717 9.04 >= 4.5",
+      "passed": true
+    },
+    {
+      "name": "contraste #FF894D/#0D0D0D 8.27 >= 4.5",
+      "passed": true
+    },
+    {
+      "name": "contraste #FF894D/#171717 7.63 >= 4.5",
+      "passed": true
+    },
+    {
+      "name": "contraste #171717/#FF6200 5.98 >= 4.5",
+      "passed": true
+    },
+    {
+      "name": "contraste #171717/#FFFFFF 17.93 >= 4.5",
+      "passed": true
+    },
+    {
+      "name": "contraste #525252/#F5F5F5 7.17 >= 4.5",
+      "passed": true
+    },
+    {
+      "name": "contraste #A63D00/#FFFFFF 6.39 >= 4.5",
+      "passed": true
+    },
+    {
+      "name": "contraste #777777/#0D0D0D 4.34 >= 3",
+      "passed": true
+    },
+    {
+      "name": "contraste #777777/#FFFFFF 4.48 >= 3",
+      "passed": true
+    },
+    {
+      "name": "1440: dark default",
+      "passed": true
+    },
+    {
+      "name": "1440: 10 proposed entries",
+      "passed": true
+    },
+    {
+      "name": "1440: all status proposed",
+      "passed": true
+    },
+    {
+      "name": "1440: no horizontal overflow dark",
+      "passed": true
+    },
+    {
+      "name": "1440: search accent",
+      "passed": true
+    },
+    {
+      "name": "1440: empty result",
+      "passed": true
+    },
+    {
+      "name": "1440: category",
+      "passed": true
+    },
+    {
+      "name": "1440: profile command",
+      "passed": true
+    },
+    {
+      "name": "1440: profile YAML",
+      "passed": true
+    },
+    {
+      "name": "1440: theme light",
+      "passed": true
+    },
+    {
+      "name": "1440: button state",
+      "passed": true
+    },
+    {
+      "name": "1440: no overflow light",
+      "passed": true
+    },
+    {
+      "name": "1440: keyboard focus",
+      "passed": true
+    },
+    {
+      "name": "1440: keyboard activation",
+      "passed": true
+    },
+    {
+      "name": "1440: no JS errors",
+      "passed": true
+    },
+    {
+      "name": "1440: anchor destinations",
+      "passed": true
+    },
+    {
+      "name": "320: dark default",
+      "passed": true
+    },
+    {
+      "name": "320: 10 proposed entries",
+      "passed": true
+    },
+    {
+      "name": "320: all status proposed",
+      "passed": true
+    },
+    {
+      "name": "320: no horizontal overflow dark",
+      "passed": true
+    },
+    {
+      "name": "320: search accent",
+      "passed": true
+    },
+    {
+      "name": "320: empty result",
+      "passed": true
+    },
+    {
+      "name": "320: category",
+      "passed": true
+    },
+    {
+      "name": "320: profile command",
+      "passed": true
+    },
+    {
+      "name": "320: profile YAML",
+      "passed": true
+    },
+    {
+      "name": "320: theme light",
+      "passed": true
+    },
+    {
+      "name": "320: button state",
+      "passed": true
+    },
+    {
+      "name": "320: no overflow light",
+      "passed": true
+    },
+    {
+      "name": "320: keyboard focus",
+      "passed": true
+    },
+    {
+      "name": "320: keyboard activation",
+      "passed": true
+    },
+    {
+      "name": "320: no JS errors",
+      "passed": true
+    },
+    {
+      "name": "320: anchor destinations",
+      "passed": true
+    }
+  ],
+  "passed": 42,
+  "total": 42
+}

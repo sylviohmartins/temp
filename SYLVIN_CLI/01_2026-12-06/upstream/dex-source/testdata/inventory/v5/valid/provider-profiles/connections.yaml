@@ -1,0 +1,99 @@
+connections:
+  - id: "gitlab-api"
+    transport: "https"
+    endpoint:
+      url: "https://gitlab.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/gitlab/main"
+  - id: "github-api"
+    transport: "https"
+    endpoint:
+      url: "https://github.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/github/main"
+  - id: "bitbucket-api"
+    transport: "https"
+    endpoint:
+      url: "https://bitbucket.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/bitbucket/main"
+  - id: "render-api"
+    transport: "https"
+    endpoint:
+      url: "https://render.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/render/main"
+  - id: "netlify-api"
+    transport: "https"
+    endpoint:
+      url: "https://netlify.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/netlify/main"
+  - id: "vercel-api"
+    transport: "https"
+    endpoint:
+      url: "https://vercel.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/vercel/main"
+  - id: "railway-api"
+    transport: "https"
+    endpoint:
+      url: "https://railway.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/railway/main"
+  - id: "openshift-api"
+    transport: "https"
+    endpoint:
+      url: "https://openshift.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/openshift/main"
+  - id: "kubernetes-api"
+    transport: "https"
+    endpoint:
+      url: "https://kubernetes.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/kubernetes/main"
+  - id: "ibm-was-api"
+    transport: "https"
+    endpoint:
+      url: "https://ibm-was.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/ibm-was/main"
+  - id: "weblogic-api"
+    transport: "https"
+    endpoint:
+      url: "https://weblogic.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/weblogic/main"
+  - id: "dynatrace-api"
+    transport: "https"
+    endpoint:
+      url: "https://dynatrace.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/dynatrace/main"
+  - id: "datadog-api"
+    transport: "https"
+    endpoint:
+      url: "https://datadog.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/datadog/main"
+  - id: "sentry-api"
+    transport: "https"
+    endpoint:
+      url: "https://sentry.example.org"
+    auth:
+      method: "token"
+      ref: "exemplo/sentry/main"

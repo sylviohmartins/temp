@@ -1,0 +1,9 @@
+{
+  "case_id": "CT-LAB-0004",
+  "visibility": "customer_draft",
+  "text": "Não foi possível concluir com as evidências disponíveis.",
+  "evidence_ids": [],
+  "routing_candidate": null,
+  "write_authorized": false,
+  "status": "REVIEW_REQUIRED"
+}

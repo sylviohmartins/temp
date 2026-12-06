@@ -1,0 +1,11 @@
+{
+  "id": "CT-LAB-000042",
+  "scope": "SYNTHETIC_ONLY",
+  "incident_ref": "INC-LAB-0042",
+  "created_at": "2026-12-06T05:00:00Z",
+  "state": "RECOVERED",
+  "terminal_evidence": true,
+  "run_refs": [
+    "RUN-LAB-0001"
+  ]
+}

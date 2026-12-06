@@ -1,0 +1,4 @@
+environments:
+  - id: staging
+    label: Testes
+    tier: nonproduction

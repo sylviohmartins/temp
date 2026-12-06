@@ -1,0 +1,12 @@
+version: 5
+organization:
+  id: exemplo
+  label: Exemplo
+includes:
+  - projects.yaml
+  - environments.yaml
+  - contexts.yaml
+  - connections.yaml
+  - integrations.yaml
+  - resources.yaml
+  - deployments.yaml

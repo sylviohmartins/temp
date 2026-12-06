@@ -1,0 +1,5 @@
+connections:
+  - id: api
+    transport: https
+    endpoint: {url: https://api.example.org}
+    auth: {method: token, ref: exemplo/api/main, user: indevido}

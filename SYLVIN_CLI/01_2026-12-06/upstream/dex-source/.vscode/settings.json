@@ -1,0 +1,129 @@
+{
+  "yaml.schemas": {
+    "./schemas/v5/org.schema.json": [
+      "config/orgs/*/index.yaml",
+      "testdata/inventory/v5/valid/*/index.yaml"
+    ],
+    "./schemas/v5/projects.schema.json": [
+      "config/orgs/*/projects.yaml",
+      "config/orgs/*/projects.yml",
+      "testdata/inventory/v5/valid/*/projects.yaml",
+      "testdata/inventory/v5/valid/*/projects.yml"
+    ],
+    "./schemas/v5/environments.schema.json": [
+      "config/orgs/*/environments.yaml",
+      "config/orgs/*/environments.yml",
+      "testdata/inventory/v5/valid/*/environments.yaml",
+      "testdata/inventory/v5/valid/*/environments.yml"
+    ],
+    "./schemas/v5/contexts.schema.json": [
+      "config/orgs/*/contexts.yaml",
+      "config/orgs/*/contexts.yml",
+      "testdata/inventory/v5/valid/*/contexts.yaml",
+      "testdata/inventory/v5/valid/*/contexts.yml"
+    ],
+    "./schemas/v5/connections.schema.json": [
+      "config/orgs/*/connections.yaml",
+      "config/orgs/*/connections.yml",
+      "testdata/inventory/v5/valid/*/connections.yaml",
+      "testdata/inventory/v5/valid/*/connections.yml"
+    ],
+    "./schemas/v5/integrations.schema.json": [
+      "config/orgs/*/integrations.yaml",
+      "config/orgs/*/integrations.yml",
+      "testdata/inventory/v5/valid/*/integrations.yaml",
+      "testdata/inventory/v5/valid/*/integrations.yml"
+    ],
+    "./schemas/v5/resources.schema.json": [
+      "config/orgs/*/resources.yaml",
+      "config/orgs/*/resources.yml",
+      "testdata/inventory/v5/valid/*/resources.yaml",
+      "testdata/inventory/v5/valid/*/resources.yml"
+    ],
+    "./schemas/v5/repositories.schema.json": [
+      "config/orgs/*/repositories.yaml",
+      "config/orgs/*/repositories.yml",
+      "config/orgs/*/bindings/repositories.yaml",
+      "config/orgs/*/bindings/repositories.yml",
+      "testdata/inventory/v5/valid/*/repositories.yaml",
+      "testdata/inventory/v5/valid/*/repositories.yml",
+      "testdata/inventory/v5/valid/*/bindings/repositories.yaml",
+      "testdata/inventory/v5/valid/*/bindings/repositories.yml"
+    ],
+    "./schemas/v5/logs.schema.json": [
+      "config/orgs/*/logs.yaml",
+      "config/orgs/*/logs.yml",
+      "config/orgs/*/bindings/logs.yaml",
+      "config/orgs/*/bindings/logs.yml",
+      "testdata/inventory/v5/valid/*/logs.yaml",
+      "testdata/inventory/v5/valid/*/logs.yml",
+      "testdata/inventory/v5/valid/*/bindings/logs.yaml",
+      "testdata/inventory/v5/valid/*/bindings/logs.yml"
+    ],
+    "./schemas/v5/deployments.schema.json": [
+      "config/orgs/*/deployments.yaml",
+      "config/orgs/*/deployments.yml",
+      "config/orgs/*/bindings/deployments.yaml",
+      "config/orgs/*/bindings/deployments.yml",
+      "testdata/inventory/v5/valid/*/deployments.yaml",
+      "testdata/inventory/v5/valid/*/deployments.yml",
+      "testdata/inventory/v5/valid/*/bindings/deployments.yaml",
+      "testdata/inventory/v5/valid/*/bindings/deployments.yml"
+    ],
+    "./schemas/v5/health.schema.json": [
+      "config/orgs/*/health.yaml",
+      "config/orgs/*/health.yml",
+      "config/orgs/*/bindings/health.yaml",
+      "config/orgs/*/bindings/health.yml",
+      "testdata/inventory/v5/valid/*/health.yaml",
+      "testdata/inventory/v5/valid/*/health.yml",
+      "testdata/inventory/v5/valid/*/bindings/health.yaml",
+      "testdata/inventory/v5/valid/*/bindings/health.yml"
+    ],
+    "./schemas/v5/monitoring.schema.json": [
+      "config/orgs/*/monitoring.yaml",
+      "config/orgs/*/monitoring.yml",
+      "config/orgs/*/bindings/monitoring.yaml",
+      "config/orgs/*/bindings/monitoring.yml",
+      "testdata/inventory/v5/valid/*/monitoring.yaml",
+      "testdata/inventory/v5/valid/*/monitoring.yml",
+      "testdata/inventory/v5/valid/*/bindings/monitoring.yaml",
+      "testdata/inventory/v5/valid/*/bindings/monitoring.yml"
+    ],
+    "./schemas/v5/releases.schema.json": [
+      "config/orgs/*/releases.yaml",
+      "config/orgs/*/releases.yml",
+      "config/orgs/*/bindings/releases.yaml",
+      "config/orgs/*/bindings/releases.yml",
+      "testdata/inventory/v5/valid/*/releases.yaml",
+      "testdata/inventory/v5/valid/*/releases.yml",
+      "testdata/inventory/v5/valid/*/bindings/releases.yaml",
+      "testdata/inventory/v5/valid/*/bindings/releases.yml"
+    ],
+    "./schemas/v5/transfers.schema.json": [
+      "config/orgs/*/transfers.yaml",
+      "config/orgs/*/transfers.yml",
+      "config/orgs/*/bindings/transfers.yaml",
+      "config/orgs/*/bindings/transfers.yml",
+      "testdata/inventory/v5/valid/*/transfers.yaml",
+      "testdata/inventory/v5/valid/*/transfers.yml",
+      "testdata/inventory/v5/valid/*/bindings/transfers.yaml",
+      "testdata/inventory/v5/valid/*/bindings/transfers.yml"
+    ],
+    "./schemas/v5/presets.schema.json": [
+      "config/orgs/*/presets.yaml",
+      "config/orgs/*/presets.yml",
+      "testdata/inventory/v5/valid/*/presets.yaml",
+      "testdata/inventory/v5/valid/*/presets.yml"
+    ],
+    "./schemas/v5/policies.schema.json": [
+      "config/orgs/*/policies.yaml",
+      "config/orgs/*/policies.yml",
+      "testdata/inventory/v5/valid/*/policies.yaml",
+      "testdata/inventory/v5/valid/*/policies.yml"
+    ]
+  },
+  "yaml.validate": true,
+  "yaml.hover": true,
+  "yaml.completion": true
+}

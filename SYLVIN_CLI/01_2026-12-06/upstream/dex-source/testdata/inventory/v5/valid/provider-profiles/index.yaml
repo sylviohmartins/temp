@@ -1,0 +1,8 @@
+version: 5
+organization:
+  id: exemplo
+  label: Organização de teste
+includes:
+  - connections.yaml
+  - integrations.yaml
+  - resources.yaml

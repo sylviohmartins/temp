@@ -1,0 +1,6 @@
+{
+  "id": "S12",
+  "stage": "schema",
+  "schema": "health.schema.json",
+  "valid": false
+}

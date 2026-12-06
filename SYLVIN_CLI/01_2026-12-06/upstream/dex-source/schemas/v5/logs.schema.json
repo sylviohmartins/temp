@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "logs.schema.json",
+  "title": "Dex · log_bindings v5",
+  "type": "object",
+  "properties": {
+    "log_bindings": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "context_ref": {
+                "$ref": "common.schema.json#/$defs/contextRef"
+              },
+              "actions": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "list",
+                    "get",
+                    "search"
+                  ]
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "preset_ref": {
+                "$ref": "common.schema.json#/$defs/presetRef"
+              },
+              "settings": {
+                "$ref": "common.schema.json#/$defs/logParams"
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "const": "filesystem"
+                    },
+                    "resource_ref": {
+                      "$ref": "common.schema.json#/$defs/resourceRef"
+                    },
+                    "connection_ref": {
+                      "$ref": "common.schema.json#/$defs/localRef"
+                    },
+                    "roots": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "common.schema.json#/$defs/absoluteRoot"
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "resource_ref",
+                    "connection_ref",
+                    "roots"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              },
+              "profile": {
+                "$ref": "common.schema.json#/$defs/logParams"
+              }
+            },
+            "required": [
+              "id",
+              "context_ref",
+              "sources",
+              "actions"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "not": {
+                    "required": [
+                      "preset_ref"
+                    ]
+                  }
+                },
+                "then": {
+                  "required": [
+                    "profile"
+                  ],
+                  "properties": {
+                    "profile": {
+                      "allOf": [
+                        {
+                          "$ref": "common.schema.json#/$defs/logParams"
+                        },
+                        {
+                          "required": ["format"],
+                          "if": {"properties": {"format": {"const": "was"}}, "required": ["format"]},
+                          "then": {"required": ["app_prefixes", "jvm_regex"]}
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "context_ref": {
+                "$ref": "common.schema.json#/$defs/contextRef"
+              },
+              "actions": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "list",
+                    "get",
+                    "search"
+                  ]
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "const": "platform"
+                    },
+                    "resource_ref": {
+                      "$ref": "common.schema.json#/$defs/resourceRef"
+                    },
+                    "container": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "resource_ref"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "id",
+              "context_ref",
+              "sources",
+              "actions"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "context_ref": {
+                "$ref": "common.schema.json#/$defs/contextRef"
+              },
+              "actions": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "list",
+                    "get",
+                    "search"
+                  ]
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "const": "observability"
+                    },
+                    "monitor_target_ref": {
+                      "$ref": "common.schema.json#/$defs/resourceRef"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "monitor_target_ref"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "id",
+              "context_ref",
+              "sources",
+              "actions"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "log_bindings"
+  ],
+  "additionalProperties": false
+}

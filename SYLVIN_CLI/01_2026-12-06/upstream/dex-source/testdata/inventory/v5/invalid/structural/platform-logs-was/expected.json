@@ -1,0 +1,6 @@
+{
+  "id": "S24",
+  "stage": "schema",
+  "schema": "logs.schema.json",
+  "valid": false
+}

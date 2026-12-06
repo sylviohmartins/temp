@@ -1,0 +1,8 @@
+connections:
+  - id: github-api
+    transport: https
+    endpoint:
+      url: https://api.github.com
+    auth:
+      method: token
+      ref: exemplo/github/main

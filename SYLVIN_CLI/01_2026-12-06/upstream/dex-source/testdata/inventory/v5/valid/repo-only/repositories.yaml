@@ -1,0 +1,6 @@
+project_repositories:
+  - id: biblioteca-primary
+    project_ref: biblioteca
+    repository_ref: repository/biblioteca-source
+    role: primary
+    actions: [read]

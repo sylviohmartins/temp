@@ -1,0 +1,4 @@
+# Dependências da reprodução normal; geradores de Office são opcionais.
+playwright==1.57.0
+pypdf==5.9.0
+Pillow==12.3.0

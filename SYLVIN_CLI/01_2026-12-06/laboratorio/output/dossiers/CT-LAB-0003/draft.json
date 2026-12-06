@@ -1,0 +1,13 @@
+{
+  "case_id": "CT-LAB-0003",
+  "visibility": "customer_draft",
+  "text": "Fluxo concluído nas evidências disponíveis.",
+  "evidence_ids": [
+    "inc-c-E01",
+    "inc-c-E02",
+    "inc-c-E03"
+  ],
+  "routing_candidate": null,
+  "write_authorized": false,
+  "status": "REVIEW_REQUIRED"
+}

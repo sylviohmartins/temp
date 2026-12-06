@@ -1,0 +1,186 @@
+{
+  "mode": "SYNTHETIC",
+  "passed": 41,
+  "total": 41,
+  "checks": [
+    {
+      "name": "extract archive.zip",
+      "passed": true
+    },
+    {
+      "name": "extract document.docx",
+      "passed": true
+    },
+    {
+      "name": "extract document.pdf",
+      "passed": true
+    },
+    {
+      "name": "extract mail.eml",
+      "passed": true
+    },
+    {
+      "name": "extract note.txt",
+      "passed": true
+    },
+    {
+      "name": "extract presentation.pptx",
+      "passed": true
+    },
+    {
+      "name": "extract record.json",
+      "passed": true
+    },
+    {
+      "name": "extract sample.mp4",
+      "passed": true
+    },
+    {
+      "name": "extract screenshot.png",
+      "passed": true
+    },
+    {
+      "name": "extract sheet.xlsx",
+      "passed": true
+    },
+    {
+      "name": "extract table.csv",
+      "passed": true
+    },
+    {
+      "name": "email nested attachment",
+      "passed": true
+    },
+    {
+      "name": "video marked partial",
+      "passed": true
+    },
+    {
+      "name": "OCR marked partial",
+      "passed": true
+    },
+    {
+      "name": "archive traversal blocked",
+      "passed": true
+    },
+    {
+      "name": "unsupported binary blocked",
+      "passed": true
+    },
+    {
+      "name": "size limit",
+      "passed": true
+    },
+    {
+      "name": "invalid JSON blocked",
+      "passed": true
+    },
+    {
+      "name": "spoofed extension detected",
+      "passed": true
+    },
+    {
+      "name": "HTTP API vs offline browser fields/journal/attachment names equal",
+      "passed": true
+    },
+    {
+      "name": "pagination API/browser",
+      "passed": true
+    },
+    {
+      "name": "squad scope",
+      "passed": true
+    },
+    {
+      "name": "all API attachment hashes equal fixture originals",
+      "passed": true
+    },
+    {
+      "name": "journal visibility/type preserved",
+      "passed": true
+    },
+    {
+      "name": "scope denied API",
+      "passed": true
+    },
+    {
+      "name": "other group list denied",
+      "passed": true
+    },
+    {
+      "name": "write blocked fixture",
+      "passed": true
+    },
+    {
+      "name": "synthetic outcome INC0001",
+      "passed": true
+    },
+    {
+      "name": "synthetic outcome INC0002",
+      "passed": true
+    },
+    {
+      "name": "synthetic outcome INC0003",
+      "passed": true
+    },
+    {
+      "name": "synthetic outcome INC0004",
+      "passed": true
+    },
+    {
+      "name": "synthetic outcome INC0005",
+      "passed": true
+    },
+    {
+      "name": "historical case same entity but not proof",
+      "passed": true
+    },
+    {
+      "name": "missing logs not success",
+      "passed": true
+    },
+    {
+      "name": "evidence references valid",
+      "passed": true
+    },
+    {
+      "name": "idempotent duplicate run insert",
+      "passed": true
+    },
+    {
+      "name": "all customer outputs drafts",
+      "passed": true
+    },
+    {
+      "name": "events persisted",
+      "passed": true
+    },
+    {
+      "name": "dashboard 5 case cards",
+      "passed": true
+    },
+    {
+      "name": "dashboard detail opens",
+      "passed": true
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "passed": true
+    }
+  ],
+  "collection": {
+    "api_seconds": 0.0688,
+    "offline_browser_seconds": 1.2169,
+    "pages_each": 3,
+    "incidents": 5,
+    "attachments": 11,
+    "journal_entries": 5
+  },
+  "limitations": [
+    "HTTP loopback fixture and offline DOM inventory only; live browser HTTP and browser downloads blocked/unavailable. Not actual ServiceNow API/ACL/UI",
+    "No real AWS, Datadog, Git, Brain, ServiceNow or LLM calls",
+    "OCR/video partial; MSG, old Office, audio ASR and complex files untested/unsupported",
+    "Base case demo uses local SQLite snapshots; separate async_lab.py tests checkpointed local workers. No authenticated UI or live web deployment",
+    "One timing observation across non-equivalent transport modes; not a performance comparison or benchmark"
+  ]
+}

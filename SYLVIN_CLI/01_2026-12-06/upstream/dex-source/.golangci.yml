@@ -1,0 +1,78 @@
+version: "2"
+
+run:
+  timeout: 5m
+  concurrency: 4
+  tests: true
+  build-tags:
+    - integration
+  modules-download-mode: readonly
+
+linters:
+  default: none
+  enable:
+    - decorder
+    - funcorder
+    - wsl_v5
+    - staticcheck
+    - nolintlint
+    - errcheck
+    - dupl
+    - gocognit
+    - cyclop
+  settings:
+    gocognit:
+      min-complexity: 15
+    cyclop:
+      max-complexity: 15
+    dupl:
+      threshold: 150
+    errcheck:
+      check-blank: true
+      check-type-assertions: false
+    nolintlint:
+      allow-unused: false
+      require-explanation: true
+      require-specific: true
+    decorder:
+      dec-order:
+        - type
+        - const
+        - var
+        - func
+      disable-dec-order-check: false
+      disable-init-func-first-check: true
+      disable-dec-num-check: true
+    funcorder:
+      constructor: false
+      struct-method: true
+      alphabetical: false
+      function: true
+    wsl_v5:
+      default: default
+      allow-first-in-block: true
+      allow-whole-block: false
+      cuddle-max-statements: 1
+      enable:
+        - after-block
+      disable:
+        - after-decl
+
+  exclusions:
+    rules:
+      # Preserva a separação visual dos comentários BDD no início dos testes.
+      - path: '_test\.go$'
+        linters:
+          - wsl_v5
+        text: '^unnecessary whitespace \(leading-whitespace\)$'
+
+issues:
+  max-issues-per-linter: 0
+  max-same-issues: 0
+  uniq-by-line: false
+
+output:
+  formats:
+    text:
+      colors: false
+      print-issued-lines: false

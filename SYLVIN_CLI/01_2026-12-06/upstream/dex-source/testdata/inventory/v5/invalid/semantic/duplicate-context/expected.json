@@ -1,0 +1,9 @@
+{
+  "id": "S20",
+  "stage": "semantic",
+  "code": "duplicate",
+  "valid": false,
+  "base": "valid/websphere-shared-host",
+  "replace": "contexts.yaml",
+  "reason": "Dois contextos possuem a mesma identidade de organização, projeto e ambiente."
+}

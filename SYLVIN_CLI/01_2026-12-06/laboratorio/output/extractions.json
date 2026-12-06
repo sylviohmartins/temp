@@ -1,0 +1,245 @@
+{
+  "archive.zip": {
+    "name": "archive.zip",
+    "sha256": "7415fc0a2cb52e9d87b70fca20de591a71a94fc245351e22a6e61255be0b514f",
+    "bytes": 138,
+    "state": "EXTRACTED",
+    "segments": [],
+    "children": [
+      {
+        "name": "nested.txt",
+        "sha256": "e22e28454f6fadb12cac489f4cd2f9374814bfff0871f0ef9cb9355c53381caa",
+        "bytes": 20,
+        "state": "EXTRACTED",
+        "segments": [
+          {
+            "locator": "text:1",
+            "text": "SYNTHETIC TRACE 0042",
+            "method": "parser"
+          }
+        ],
+        "children": [],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  "document.docx": {
+    "name": "document.docx",
+    "sha256": "a31e24d9589e5b4536603fa9a80c33f2c590a34e6c204babb8e916884d0f3b2c",
+    "bytes": 36598,
+    "state": "EXTRACTED",
+    "segments": [
+      {
+        "locator": "word/document.xml:paragraph:1",
+        "text": "SYNTHETIC TRACE 0042",
+        "method": "parser"
+      }
+    ],
+    "children": [],
+    "warnings": []
+  },
+  "document.pdf": {
+    "name": "document.pdf",
+    "sha256": "9d657a9408e3e4e75b5bd99873e4c5d7a05f98c18a58c39f70366dbf5def4b7c",
+    "bytes": 1361,
+    "state": "EXTRACTED",
+    "segments": [
+      {
+        "locator": "page:1",
+        "text": "SYNTHETIC TRACE 0042\n",
+        "method": "parser"
+      }
+    ],
+    "children": [],
+    "warnings": []
+  },
+  "mail.eml": {
+    "name": "mail.eml",
+    "sha256": "9fec2489b9ddba2dec0bf8e00d60d8edb9097aa7167418446f70b2f0e59d61ca",
+    "bytes": 553,
+    "state": "EXTRACTED",
+    "segments": [
+      {
+        "locator": "mail:header:Subject",
+        "text": "Synthetic incident",
+        "method": "parser"
+      },
+      {
+        "locator": "mail:header:From",
+        "text": "test@example.invalid",
+        "method": "parser"
+      },
+      {
+        "locator": "mail:header:To",
+        "text": "squad@example.invalid",
+        "method": "parser"
+      },
+      {
+        "locator": "mail:part:1",
+        "text": "SYNTHETIC TRACE 0042\n",
+        "method": "parser"
+      }
+    ],
+    "children": [
+      {
+        "name": "inner.txt",
+        "sha256": "cd37871f55b28c92a4f61e248f18b28415633ada6428ec050283e9c3c855f030",
+        "bytes": 18,
+        "state": "EXTRACTED",
+        "segments": [
+          {
+            "locator": "text:1",
+            "text": "INNER EVIDENCE 777",
+            "method": "parser"
+          }
+        ],
+        "children": [],
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  "note.txt": {
+    "name": "note.txt",
+    "sha256": "e22e28454f6fadb12cac489f4cd2f9374814bfff0871f0ef9cb9355c53381caa",
+    "bytes": 20,
+    "state": "EXTRACTED",
+    "segments": [
+      {
+        "locator": "text:1",
+        "text": "SYNTHETIC TRACE 0042",
+        "method": "parser"
+      }
+    ],
+    "children": [],
+    "warnings": []
+  },
+  "presentation.pptx": {
+    "name": "presentation.pptx",
+    "sha256": "360f9c27729435ebd486b14aaeb60daca2b4efad8f892f655e2a2b7a95ee647d",
+    "bytes": 28282,
+    "state": "EXTRACTED",
+    "segments": [
+      {
+        "locator": "ppt/slides/slide1.xml",
+        "text": "SYNTHETIC TRACE 0042",
+        "method": "parser"
+      }
+    ],
+    "children": [],
+    "warnings": []
+  },
+  "record.json": {
+    "name": "record.json",
+    "sha256": "0b1b89edabf04e6539651a945a2a3e7bdfa4a0e3009d1af3dc7bdaad82e8c95c",
+    "bytes": 46,
+    "state": "EXTRACTED",
+    "segments": [
+      {
+        "locator": "json:$",
+        "text": "{\"id\": \"0042\", \"text\": \"SYNTHETIC TRACE 0042\"}",
+        "method": "parser"
+      }
+    ],
+    "children": [],
+    "warnings": []
+  },
+  "sample.mp4": {
+    "name": "sample.mp4",
+    "sha256": "c5941e079116dd8d022d086dbafe13a6a2b0fad08f9a7fe96027b07164bea756",
+    "bytes": 5990,
+    "state": "PARTIAL",
+    "segments": [],
+    "children": [
+      {
+        "name": "frame.png",
+        "sha256": "f67614bbb84d84c69b814e7faeac319df4f16329016cb419e88e98e0377232f4",
+        "bytes": 12996,
+        "state": "PARTIAL",
+        "segments": [
+          {
+            "locator": "image:1",
+            "text": "SYNTHETIC TRACE 0042",
+            "method": "OCR"
+          }
+        ],
+        "children": [],
+        "warnings": [
+          "OCR is probabilistic; non-text visual semantics not covered"
+        ],
+        "locator": "video:first_frame"
+      }
+    ],
+    "warnings": [
+      "first frame only; no complete video coverage, audio transcription or scene understanding"
+    ]
+  },
+  "screenshot.png": {
+    "name": "screenshot.png",
+    "sha256": "d5a46ecbf8b6b0331229cd9df953c82c488608e78eaeb6202df212eb3e344559",
+    "bytes": 7779,
+    "state": "PARTIAL",
+    "segments": [
+      {
+        "locator": "image:1",
+        "text": "SYNTHETIC TRACE 0042",
+        "method": "OCR"
+      }
+    ],
+    "children": [],
+    "warnings": [
+      "OCR is probabilistic; non-text visual semantics not covered"
+    ]
+  },
+  "sheet.xlsx": {
+    "name": "sheet.xlsx",
+    "sha256": "5f6eb8d4563044182d480c30ba897f9e396b3181e9f926d551a74b7e6ad8777a",
+    "bytes": 3395,
+    "state": "EXTRACTED",
+    "segments": [
+      {
+        "locator": "xl/worksheets/sheet1.xml:A1",
+        "text": "id",
+        "method": "parser"
+      },
+      {
+        "locator": "xl/worksheets/sheet1.xml:B1",
+        "text": "value",
+        "method": "parser"
+      },
+      {
+        "locator": "xl/worksheets/sheet1.xml:A2",
+        "text": "0042",
+        "method": "parser"
+      },
+      {
+        "locator": "xl/worksheets/sheet1.xml:B2",
+        "text": "SYNTHETIC TRACE 0042",
+        "method": "parser"
+      }
+    ],
+    "children": [],
+    "warnings": []
+  },
+  "table.csv": {
+    "name": "table.csv",
+    "sha256": "e7770c66b3154df6f0b29c8ca14aefeba1c67d690579991c0125f367bec6042d",
+    "bytes": 37,
+    "state": "EXTRACTED",
+    "segments": [
+      {
+        "locator": "csv:row:1",
+        "text": "[\"id\", \"value\"]",
+        "method": "parser"
+      },
+      {
+        "locator": "csv:row:2",
+        "text": "[\"0042\", \"SYNTHETIC TRACE 0042\"]",
+        "method": "parser"
+      }
+    ],
+    "children": [],
+    "warnings": []
+  }
+}

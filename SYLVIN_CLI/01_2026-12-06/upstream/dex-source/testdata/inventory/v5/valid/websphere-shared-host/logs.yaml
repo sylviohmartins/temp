@@ -1,0 +1,27 @@
+log_bindings:
+  - id: portal-hml
+    context_ref: exemplo/portal/homologation-1
+    actions: [list, get, search]
+    sources:
+      - kind: filesystem
+        resource_ref: host/was-hml-01
+        connection_ref: was-hml-sftp
+        roots: [/srv/logs/portal]
+    profile:
+      format: was
+      app_prefixes: [portal]
+      jvm_regex: '^Srv[[:alnum:]]+$'
+      timezone: America/Sao_Paulo
+  - id: integracao-hml
+    context_ref: exemplo/integracao/homologation-1
+    actions: [list, get]
+    sources:
+      - kind: filesystem
+        resource_ref: host/was-hml-01
+        connection_ref: was-hml-sftp
+        roots: [/srv/logs/integracao]
+    profile:
+      format: was
+      app_prefixes: [integracao]
+      jvm_regex: '^Srv[[:alnum:]]+-EAI$'
+      timezone: America/Sao_Paulo
