@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "domain": "orders",
+  "team": "Order Operations",
+  "nodes": [
+    {
+      "id": "order-gateway",
+      "owner": "Order Operations",
+      "role": "entry"
+    },
+    {
+      "id": "order-processor",
+      "owner": "Order Operations",
+      "role": "processor"
+    },
+    {
+      "id": "order-ledger",
+      "owner": "Order Operations",
+      "role": "terminal"
+    },
+    {
+      "id": "external-carrier",
+      "owner": "Carrier Integration",
+      "role": "external"
+    }
+  ],
+  "edges": [
+    {
+      "from": "order-gateway",
+      "to": "order-processor"
+    },
+    {
+      "from": "order-processor",
+      "to": "external-carrier"
+    },
+    {
+      "from": "external-carrier",
+      "to": "order-processor"
+    },
+    {
+      "from": "order-processor",
+      "to": "order-ledger"
+    }
+  ],
+  "terminal_event": "COMPLETED"
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "number": "INC-PAYMENTS-01",
+    "sys_id": "PAYMENTS-01",
+    "assignment_group": "Payments Operations",
+    "short_description": "Processing status requested",
+    "description": "Please verify fake-payments-01",
+    "correlation_id": "fake-payments-01",
+    "opened_at": "2026-12-06T12:00:00Z",
+    "parent_incident": null,
+    "problem_id": null,
+    "work_notes": [
+      "Synthetic operator: check runtime and ledger."
+    ],
+    "attachment_ids": [
+      "PAYMENTS-01-txt"
+    ]
+  },
+  {
+    "number": "INC-PAYMENTS-02",
+    "sys_id": "PAYMENTS-02",
+    "assignment_group": "Payments Operations",
+    "short_description": "Processing status requested",
+    "description": "Please verify fake-payments-02",
+    "correlation_id": "fake-payments-02",
+    "opened_at": "2026-12-06T12:00:00Z",
+    "parent_incident": null,
+    "problem_id": null,
+    "work_notes": [
+      "Synthetic operator: check runtime and ledger."
+    ],
+    "attachment_ids": [
+      "PAYMENTS-02-txt"
+    ]
+  },
+  {
+    "number": "INC-PAYMENTS-03",
+    "sys_id": "PAYMENTS-03",
+    "assignment_group": "Payments Operations",
+    "short_description": "Processing status requested",
+    "description": "Please verify fake-payments-03",
+    "correlation_id": "fake-payments-03",
+    "opened_at": "2026-12-06T12:00:00Z",
+    "parent_incident": null,
+    "problem_id": "PRB-SYN-01",
+    "work_notes": [
+      "Synthetic operator: check runtime and ledger."
+    ],
+    "attachment_ids": [
+      "PAYMENTS-03-txt"
+    ]
+  },
+  {
+    "number": "INC-PAYMENTS-04",
+    "sys_id": "PAYMENTS-04",
+    "assignment_group": "Payments Operations",
+    "short_description": "Processing status requested",
+    "description": "Please verify fake-payments-04",
+    "correlation_id": "fake-payments-04",
+    "opened_at": "2026-12-06T12:00:00Z",
+    "parent_incident": null,
+    "problem_id": null,
+    "work_notes": [
+      "Synthetic operator: check runtime and ledger."
+    ],
+    "attachment_ids": [
+      "PAYMENTS-04-txt"
+    ]
+  },
+  {
+    "number": "INC-PAYMENTS-05",
+    "sys_id": "PAYMENTS-05",
+    "assignment_group": "Payments Operations",
+    "short_description": "Processing status requested",
+    "description": "Please verify fake-payments-05",
+    "correlation_id": "fake-payments-05",
+    "opened_at": "2026-12-06T12:00:00Z",
+    "parent_incident": null,
+    "problem_id": null,
+    "work_notes": [
+      "Synthetic operator: check runtime and ledger."
+    ],
+    "attachment_ids": [
+      "PAYMENTS-05-txt"
+    ]
+  },
+  {
+    "number": "INC-PAYMENTS-06",
+    "sys_id": "PAYMENTS-06",
+    "assignment_group": "Payments Operations",
+    "short_description": "Processing status requested",
+    "description": "Please verify fake-payments-06",
+    "correlation_id": "fake-payments-06",
+    "opened_at": "2026-12-06T12:00:00Z",
+    "parent_incident": "INC-PAYMENTS-03",
+    "problem_id": "PRB-SYN-01",
+    "work_notes": [
+      "Synthetic operator: check runtime and ledger."
+    ],
+    "attachment_ids": [
+      "PAYMENTS-06-txt"
+    ]
+  },
+  {
+    "number": "INC-PAYMENTS-07",
+    "sys_id": "PAYMENTS-07",
+    "assignment_group": "Payments Operations",
+    "short_description": "Processing status requested",
+    "description": "Please verify fake-payments-07",
+    "correlation_id": "fake-payments-07",
+    "opened_at": "2026-12-06T12:00:00Z",
+    "parent_incident": null,
+    "problem_id": null,
+    "work_notes": [
+      "Synthetic operator: check runtime and ledger."
+    ],
+    "attachment_ids": [
+      "PAYMENTS-07-txt"
+    ]
+  }
+]

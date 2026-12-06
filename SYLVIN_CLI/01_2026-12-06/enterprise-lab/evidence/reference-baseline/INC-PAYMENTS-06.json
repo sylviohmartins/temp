@@ -1,0 +1,178 @@
+{
+  "incident": "INC-PAYMENTS-06",
+  "domain": "payments",
+  "status": "EXTERNAL",
+  "proposed_owner": "Bank Integration",
+  "deployment": {
+    "main": "c425bbe6461e73cacec7795988874a517f7e19c6",
+    "develop": "5dcece2e2eb85197b08f40d57b62a547c46fa331",
+    "actual": "1ae7113a4cb89473569574ae149546d0abf92b95",
+    "drift": true,
+    "candidate_not_deployed": true
+  },
+  "architecture_nodes": [
+    "clearing-gateway",
+    "payment-processor",
+    "settlement-ledger",
+    "external-bank"
+  ],
+  "related_incidents": [
+    "INC-PAYMENTS-03"
+  ],
+  "reuse_authorized": false,
+  "attachments": [
+    {
+      "id": "PAYMENTS-06-txt",
+      "sha256": "5b4066c66089a14892f2bb2a450d80e4475dca789773c3ce83f5bc1ffef26492"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "PAYMENTS-06-L0",
+      "correlation_id": "fake-payments-06",
+      "service": "clearing-gateway",
+      "event": "ACCEPTED",
+      "level": "info",
+      "timestamp": "2026-12-06T12:00:00Z"
+    },
+    {
+      "id": "PAYMENTS-06-L1",
+      "correlation_id": "fake-payments-06",
+      "service": "payment-processor",
+      "event": "OUTBOUND",
+      "level": "info",
+      "timestamp": "2026-12-06T12:01:00Z"
+    },
+    {
+      "id": "PAYMENTS-06-L2",
+      "correlation_id": "fake-payments-06",
+      "service": "external-bank",
+      "event": "REJECTED",
+      "level": "error",
+      "timestamp": "2026-12-06T12:02:00Z"
+    }
+  ],
+  "mesh": [
+    {
+      "id": "PAYMENTS-06-M0",
+      "correlation_id": "fake-payments-06",
+      "state": "PENDING",
+      "source": "synthetic change event"
+    }
+  ],
+  "ledger": [
+    {
+      "state": "PENDING"
+    }
+  ],
+  "coverage": {
+    "retention": {
+      "earliest": "2026-12-05T00:00:00Z",
+      "latest": "2026-12-06T23:59:59Z",
+      "complete": false,
+      "note": "fixture has known visibility gaps; no error is not success"
+    },
+    "logs_count": 3,
+    "absence_proves_success": false
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "incidents",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "number": "INC-PAYMENTS-06"
+      },
+      "sha256": "0008b2bf0331e45c2d62625edc0750ec46392d05e3b108b09a20b4866d67fac9",
+      "bytes": 477
+    },
+    {
+      "id": "E2",
+      "source": "incidents",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "number": "INC-PAYMENTS-03"
+      },
+      "sha256": "681a20dce6a7deee01a8bf81a250cd37e995f20bc5aa5103e2176eb37a3f6491",
+      "bytes": 464
+    },
+    {
+      "id": "E3",
+      "source": "attachment/PAYMENTS-06-txt",
+      "query": {},
+      "sha256": "5b4066c66089a14892f2bb2a450d80e4475dca789773c3ce83f5bc1ffef26492",
+      "bytes": 83
+    },
+    {
+      "id": "E4",
+      "source": "deployment",
+      "query": {},
+      "sha256": "ac64bab55421357776869e265eaefc83227f167e754542926b4acd0d14aaf6f0",
+      "bytes": 347
+    },
+    {
+      "id": "E5",
+      "source": "retention",
+      "query": {},
+      "sha256": "d57ac3096658a99765494766e2a9ddb7ab25da0d91b10224b7957a0a93112525",
+      "bytes": 159
+    },
+    {
+      "id": "E6",
+      "source": "git deployed source",
+      "sha256": "8fdc6d7c7093950341d033035c302269d186cbe0b82379c9dc028917b0c9ed47",
+      "commit": "1ae7113a4cb89473569574ae149546d0abf92b95"
+    },
+    {
+      "id": "E7",
+      "source": "logs",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "correlation_id": "fake-payments-06"
+      },
+      "sha256": "0b643f0932e82e57e9c0144c80979a6795ffb6b4378a8eed190908923ea87a08",
+      "bytes": 372
+    },
+    {
+      "id": "E8",
+      "source": "logs",
+      "query": {
+        "cursor": "2",
+        "limit": 2,
+        "correlation_id": "fake-payments-06"
+      },
+      "sha256": "4a3d09f9e82ed7c8bbad844371f873ec8bcb3183f6b21af9341fee6f5db7ee5e",
+      "bytes": 200
+    },
+    {
+      "id": "E9",
+      "source": "mesh",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "correlation_id": "fake-payments-06"
+      },
+      "sha256": "3c3aadbaf5846cf53d3bacb0aede7d187ba0a6fc1c9992ea21eaadddae4b4ac0",
+      "bytes": 152
+    },
+    {
+      "id": "E10",
+      "source": "ledger",
+      "query": {
+        "correlation_id": "fake-payments-06"
+      },
+      "sha256": "7a7fc8256f51205b3214eda75c2304c595f1eefd00c6ec06f1ac6ad7ebe3822d",
+      "bytes": 82
+    }
+  ],
+  "external_mutations": 0,
+  "ai_calls": 0,
+  "customer_draft": {
+    "status": "EXTERNAL",
+    "next_step": "Human review required."
+  },
+  "adapter_kind": "REFERENCE_FIXTURE_ONLY"
+}

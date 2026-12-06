@@ -1,0 +1,146 @@
+{
+  "incident": "INC-PAYMENTS-07",
+  "domain": "payments",
+  "status": "INCONCLUSIVE",
+  "proposed_owner": null,
+  "deployment": {
+    "main": "c425bbe6461e73cacec7795988874a517f7e19c6",
+    "develop": "5dcece2e2eb85197b08f40d57b62a547c46fa331",
+    "actual": "1ae7113a4cb89473569574ae149546d0abf92b95",
+    "drift": true,
+    "candidate_not_deployed": true
+  },
+  "architecture_nodes": [
+    "clearing-gateway",
+    "payment-processor",
+    "settlement-ledger",
+    "external-bank"
+  ],
+  "related_incidents": [],
+  "reuse_authorized": false,
+  "attachments": [
+    {
+      "id": "PAYMENTS-07-txt",
+      "sha256": "1ac2d3a1cdba1bb27951191d7121c0142f9a041197ad051bf5d1b0c7a50d32ab"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "PAYMENTS-07-L0",
+      "correlation_id": "fake-payments-07",
+      "service": "clearing-gateway",
+      "event": "ACCEPTED",
+      "level": "info",
+      "timestamp": "2026-12-06T12:00:00Z"
+    },
+    {
+      "id": "PAYMENTS-07-L1",
+      "correlation_id": "fake-payments-07",
+      "service": "settlement-ledger",
+      "event": "COMPLETED",
+      "level": "info",
+      "timestamp": "2026-12-06T12:01:00Z"
+    }
+  ],
+  "mesh": [
+    {
+      "id": "PAYMENTS-07-M0",
+      "correlation_id": "fake-payments-07",
+      "state": "FAILED",
+      "source": "synthetic change event"
+    }
+  ],
+  "ledger": [
+    {
+      "state": "FAILED"
+    }
+  ],
+  "coverage": {
+    "retention": {
+      "earliest": "2026-12-05T00:00:00Z",
+      "latest": "2026-12-06T23:59:59Z",
+      "complete": false,
+      "note": "fixture has known visibility gaps; no error is not success"
+    },
+    "logs_count": 2,
+    "absence_proves_success": false
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "incidents",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "number": "INC-PAYMENTS-07"
+      },
+      "sha256": "ba5d63dfc0cbef23abe1ec77762f758ba989c209da172250d589a658019bb30a",
+      "bytes": 456
+    },
+    {
+      "id": "E2",
+      "source": "attachment/PAYMENTS-07-txt",
+      "query": {},
+      "sha256": "1ac2d3a1cdba1bb27951191d7121c0142f9a041197ad051bf5d1b0c7a50d32ab",
+      "bytes": 83
+    },
+    {
+      "id": "E3",
+      "source": "deployment",
+      "query": {},
+      "sha256": "ac64bab55421357776869e265eaefc83227f167e754542926b4acd0d14aaf6f0",
+      "bytes": 347
+    },
+    {
+      "id": "E4",
+      "source": "retention",
+      "query": {},
+      "sha256": "d57ac3096658a99765494766e2a9ddb7ab25da0d91b10224b7957a0a93112525",
+      "bytes": 159
+    },
+    {
+      "id": "E5",
+      "source": "git deployed source",
+      "sha256": "8fdc6d7c7093950341d033035c302269d186cbe0b82379c9dc028917b0c9ed47",
+      "commit": "1ae7113a4cb89473569574ae149546d0abf92b95"
+    },
+    {
+      "id": "E6",
+      "source": "logs",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "correlation_id": "fake-payments-07"
+      },
+      "sha256": "3a3e6a4e1e02c738e4786e73163262bd80c77170bdc94813cf490bc557d1caf2",
+      "bytes": 374
+    },
+    {
+      "id": "E7",
+      "source": "mesh",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "correlation_id": "fake-payments-07"
+      },
+      "sha256": "0e557c7eee5a68944170345f4ed1a84236322c0b2a7a2773bc0a00b2cb24e588",
+      "bytes": 151
+    },
+    {
+      "id": "E8",
+      "source": "ledger",
+      "query": {
+        "correlation_id": "fake-payments-07"
+      },
+      "sha256": "ef2bd59aa53baa79bce4924a35227c69d3cf92bbecff0fabbec9e10b7edf76b4",
+      "bytes": 81
+    }
+  ],
+  "external_mutations": 0,
+  "ai_calls": 0,
+  "customer_draft": {
+    "status": "INCONCLUSIVE",
+    "next_step": "Human review required."
+  },
+  "adapter_kind": "REFERENCE_FIXTURE_ONLY"
+}

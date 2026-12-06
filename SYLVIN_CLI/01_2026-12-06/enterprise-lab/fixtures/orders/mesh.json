@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ORDERS-01-M0",
+    "correlation_id": "fake-orders-01",
+    "state": "COMPLETED",
+    "source": "synthetic change event"
+  },
+  {
+    "id": "ORDERS-02-M0",
+    "correlation_id": "fake-orders-02",
+    "state": "COMPLETED",
+    "source": "synthetic change event"
+  },
+  {
+    "id": "ORDERS-03-M0",
+    "correlation_id": "fake-orders-03",
+    "state": "FAILED",
+    "source": "synthetic change event"
+  },
+  {
+    "id": "ORDERS-04-M0",
+    "correlation_id": "fake-orders-04",
+    "state": "PENDING",
+    "source": "synthetic change event"
+  },
+  {
+    "id": "ORDERS-06-M0",
+    "correlation_id": "fake-orders-06",
+    "state": "PENDING",
+    "source": "synthetic change event"
+  },
+  {
+    "id": "ORDERS-07-M0",
+    "correlation_id": "fake-orders-07",
+    "state": "FAILED",
+    "source": "synthetic change event"
+  }
+]

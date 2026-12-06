@@ -1,0 +1,6 @@
+{
+  "earliest": "2026-12-05T00:00:00Z",
+  "latest": "2026-12-06T23:59:59Z",
+  "complete": false,
+  "note": "fixture has known visibility gaps; no error is not success"
+}

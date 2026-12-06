@@ -1,0 +1,8 @@
+{
+  "environment": "prod-simulated",
+  "deployed_commit": "1ae7113a4cb89473569574ae149546d0abf92b95",
+  "main_commit": "c425bbe6461e73cacec7795988874a517f7e19c6",
+  "develop_commit": "5dcece2e2eb85197b08f40d57b62a547c46fa331",
+  "artifact": "sha256:4315a67ed22b5b3198de7f7fa72179ebdb2cbd66482250b4c8bfe82f92dc959e",
+  "source": "synthetic deployment registry"
+}

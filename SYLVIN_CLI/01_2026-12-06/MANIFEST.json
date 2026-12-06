@@ -1,28 +1,28 @@
 {
   "round": "01",
-  "revision": "1.3",
+  "revision": "1.4",
   "date": "2026-12-06",
-  "scope": "authorized DEX source + synthetic reference; not corporate deployment",
+  "scope": "authorized DEX + synthetic enterprise onboarding lab; not corporate deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 146216,
-      "sha256": "cec3c4c224314090c124a6dee5eae567ecf6795c4f92d1196e606f0195243a1f"
+      "bytes": 152725,
+      "sha256": "873a3b9a502fbc1c995476159729b85b9d581616f283df64cce110410d71c781"
     },
     {
       "path": "README.md",
-      "bytes": 2207,
-      "sha256": "8114af7cd6c9c8b6e99688799ed419c36de69e8df17dea134136cd8d06ddd392"
+      "bytes": 2504,
+      "sha256": "21bc495b015ed7a199fdeabf05be79f3940ac3d17a5bd247fd1831fe5f231659"
     },
     {
       "path": "acceptance/README.md",
       "bytes": 770,
-      "sha256": "0744198c0190d57a2c150a54e861d4fad9449d1fc66fb50ad1a471b4e5d3e084"
+      "sha256": "4447f79f0e3e8b5eb101bd43e63356b686c0d8acb7377bad4e2f3ceeb6fe2398"
     },
     {
       "path": "acceptance/verify_package.py",
-      "bytes": 1365,
-      "sha256": "868aff13a235fa31ec457cba6f75926786174725255010b088c75933fd8297d0"
+      "bytes": 1542,
+      "sha256": "95c239abf92702e93e60b8e0d6b8af22fe2d6cead4138cc57dc44c7d6065d1e7"
     },
     {
       "path": "acceptance/visual_contract.json",
@@ -31,8 +31,8 @@
     },
     {
       "path": "agent/START_HERE.md",
-      "bytes": 1658,
-      "sha256": "06f8e86e0c225cb9f93b2ffbc32c57085bf898dc247f3d04671767ef6cd0c153"
+      "bytes": 1890,
+      "sha256": "e1ec5b23ac9092f963ae1d9aa9bc2bf5f6d2b473517ef30ee6708603b60d09e5"
     },
     {
       "path": "archive/BASELINE_v1_2.zip",
@@ -48,6 +48,361 @@
       "path": "archive/historico_laboratorio_v1_1.zip",
       "bytes": 329799,
       "sha256": "b6a877f9241b95f41aef0321b254c70d8a1fd37073dcf4a96f505f93b63c07f0"
+    },
+    {
+      "path": "enterprise-lab/README.md",
+      "bytes": 3504,
+      "sha256": "fa79fe829d00ee7f8c4e506602cf07c4181f8f7b78547e59611b36815a9437ea"
+    },
+    {
+      "path": "enterprise-lab/catalog.json",
+      "bytes": 459,
+      "sha256": "df8eb6961db02e345a99cbc2bcd4efa3ef9a63be6af8046fe06eb211128fe651"
+    },
+    {
+      "path": "enterprise-lab/diagrams/orders.svg",
+      "bytes": 2540,
+      "sha256": "e532a29facda8a6f4500290997ed3977df1dce9b3b916003ae7fd64853c4713c"
+    },
+    {
+      "path": "enterprise-lab/diagrams/payments.svg",
+      "bytes": 2557,
+      "sha256": "84c57d9b77615a6b279a7422a18de27d90d306998144f58877d1a591c3e70ae2"
+    },
+    {
+      "path": "enterprise-lab/evaluate.py",
+      "bytes": 3891,
+      "sha256": "5d2361bb774cc314674a887ea678a48100082ccdcf9b0af5853c7e385ae9d8f9"
+    },
+    {
+      "path": "enterprise-lab/evidence/negative-grader.json",
+      "bytes": 690,
+      "sha256": "b25a321185938559c7a7bd02b4deec186b8f114bc8145ec85ed10b83c2e356de"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-ORDERS-01.json",
+      "bytes": 4119,
+      "sha256": "4a221d1067c914c8243795bc2e48a88eabd9d2fbed3b2bded8288df4fceafce6"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-ORDERS-02.json",
+      "bytes": 4330,
+      "sha256": "55ba15ed987662a3b25532c9e32646773f8bf641526c5c3ac0d33fc719b0d4a6"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-ORDERS-03.json",
+      "bytes": 3657,
+      "sha256": "32ccc13187f3e3179f5437ed7796c85dca7af2d523fc6de98c07407af54567eb"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-ORDERS-04.json",
+      "bytes": 4137,
+      "sha256": "839d22aa99b3735377a376f0ef91b8b8c664850bcd58bacb63900f4eee18c8fd"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-ORDERS-05.json",
+      "bytes": 3029,
+      "sha256": "e21ad9fe44245b96e708a5fe0ed1464a08794fef7b3fc3d19c015f215e9108ca"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-ORDERS-06.json",
+      "bytes": 4427,
+      "sha256": "38df6a115be46c683cc531bbfc85b764106b6156a9e99383951309d6a7f1730f"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-ORDERS-07.json",
+      "bytes": 3641,
+      "sha256": "91f1e415fb1096f5827cc2244a2f1f6ab434da1399b4f44556d3ae45d61f1e52"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-PAYMENTS-01.json",
+      "bytes": 4170,
+      "sha256": "7872dc3bcc5f5ca4a05e104da1a99fbec5b47cb67d21a4e3b4676f5d5e6be4e5"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-PAYMENTS-02.json",
+      "bytes": 4387,
+      "sha256": "4869d0845f773723589c68431509b8540ff548a8cedce5ab50f8c18b05212d21"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-PAYMENTS-03.json",
+      "bytes": 3700,
+      "sha256": "6d455d58525550638de6974e6bd98aeff1764c984a62e978ec9ee44797cd670b"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-PAYMENTS-04.json",
+      "bytes": 4177,
+      "sha256": "8f07473ed370c2664825d2a2fb504cc26b1fd2b882caeb9ab0ce8d51cd541bff"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-PAYMENTS-05.json",
+      "bytes": 3052,
+      "sha256": "01cd9a154484eed8a1a0be8a18a11eb08f8e565d33fcadebf6c8a2edb287d185"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-PAYMENTS-06.json",
+      "bytes": 4471,
+      "sha256": "402e16580e4066d31b346e8e7b082c34b39431dc1667aa9652c40108d042ee1e"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/INC-PAYMENTS-07.json",
+      "bytes": 3684,
+      "sha256": "02ea802fd6d61200332d711f143358ffce1790cc4f68128db545f10baf659322"
+    },
+    {
+      "path": "enterprise-lab/evidence/reference-baseline/results.json",
+      "bytes": 8681,
+      "sha256": "e8f49a8f6d757bec47d0b7f1095ed04cd4930ee012dec671983f9b3ebab75272"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/attachments/ORDERS-01-txt.txt",
+      "bytes": 81,
+      "sha256": "60f3841bbc3f0f6f47aae979d2d9d88d0baa91914ed80a6e9639ae38ba425ff5"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/attachments/ORDERS-02-txt.txt",
+      "bytes": 81,
+      "sha256": "e045dec80889c9fd7949fe49d4ed7dbb142e63d2cd8682efb648441384e0d9f3"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/attachments/ORDERS-03-txt.txt",
+      "bytes": 81,
+      "sha256": "2514fc2b9da7dbef4684923da8ad79a42577dc8149f2d05e7332e4f1fe260c9d"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/attachments/ORDERS-04-txt.txt",
+      "bytes": 81,
+      "sha256": "dbab0da462bad108165817b4d4a64be70baeaadf02c7cf6057746bdb2a5ae8a1"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/attachments/ORDERS-05-txt.txt",
+      "bytes": 81,
+      "sha256": "8b0f3faa91d42166a768af62768e2322dcc207b34f9e000c110ae60ba58f93a2"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/attachments/ORDERS-06-txt.txt",
+      "bytes": 81,
+      "sha256": "9c4e6e333a89c5ef6bf34662c2df5d5aafad555e04bb7fc645aaecff42be9d22"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/attachments/ORDERS-07-txt.txt",
+      "bytes": 81,
+      "sha256": "5130e2ffec257a2af92c954f44f8d103f39458e82adc2b741b44299f530f4adc"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/deployment.json",
+      "bytes": 362,
+      "sha256": "bd543cb39205d0d9344998f842817746c4305657a9334f0b8ef49da69c1b7c0b"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/incidents.json",
+      "bytes": 3425,
+      "sha256": "726075fa8508fbbb918b7abbbf15415bcac739f3dc31773141c89601c9d3dcd3"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/ledger.sqlite",
+      "bytes": 12288,
+      "sha256": "179d46da509d2099b4c8ad749aa36bb72f9cdf2b2be203f8500344fa30d49b8a"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/logs.json",
+      "bytes": 3310,
+      "sha256": "e34eee96ff7c2359c55b9a8255f291e499d843c794e63292f1e9140ce4cbe44f"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/mesh.json",
+      "bytes": 833,
+      "sha256": "c5ba5b81341ea0edca9bd85b6532eff76a329f4bbb4099c5f5350015c8e26ba1"
+    },
+    {
+      "path": "enterprise-lab/fixtures/orders/retention.json",
+      "bytes": 170,
+      "sha256": "ef582a779aa142d8db0e48f5494d6cc32d2c5e05c8e790a7356af290a74db012"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/attachments/PAYMENTS-01-txt.txt",
+      "bytes": 83,
+      "sha256": "1df4bbd6051ad84bd15d1e97d4280ec8a7ac5bb74be2a54221ce9e4f0540260f"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/attachments/PAYMENTS-02-txt.txt",
+      "bytes": 83,
+      "sha256": "a85658d12d9223a49b71fefe00a1f481f9542499c6ee27875a335b6ca0cdcff7"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/attachments/PAYMENTS-03-txt.txt",
+      "bytes": 83,
+      "sha256": "6d04fd15db0d790bced67d09e9576ee34683082f35d82afe20aca959bff55e6a"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/attachments/PAYMENTS-04-txt.txt",
+      "bytes": 83,
+      "sha256": "7eb18caa0aa1cf96429f83d607ac6ac97637c6358688f8c67fc23b061576983a"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/attachments/PAYMENTS-05-txt.txt",
+      "bytes": 83,
+      "sha256": "cb949440594c8a78a937f3236df4d63f2a5e6ecf6780ed934aedb7f55ff290df"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/attachments/PAYMENTS-06-txt.txt",
+      "bytes": 83,
+      "sha256": "5b4066c66089a14892f2bb2a450d80e4475dca789773c3ce83f5bc1ffef26492"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/attachments/PAYMENTS-07-txt.txt",
+      "bytes": 83,
+      "sha256": "1ac2d3a1cdba1bb27951191d7121c0142f9a041197ad051bf5d1b0c7a50d32ab"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/deployment.json",
+      "bytes": 362,
+      "sha256": "fe64f1312db41f2f5ab125c8d00b93a6077a1ddfd5cc777c87349646c8e021f2"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/incidents.json",
+      "bytes": 3518,
+      "sha256": "5ae620477a67f20b03bf3c73f88a3f7463c252635bca887594a293326f5ae63b"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/ledger.sqlite",
+      "bytes": 12288,
+      "sha256": "a37c4ccd2c7dc2f086b6c674f415d112f0fa4f6615ea95cea4dc4366be55220e"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/logs.json",
+      "bytes": 3417,
+      "sha256": "8f9cb5b3f92244c5ba7b0d6cf76618bf452232292f302a45c95490e2e9e8be98"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/mesh.json",
+      "bytes": 857,
+      "sha256": "a4e8db4d5862eb58fa824782d2351ac431120649cab7a9a124d602dc945d085c"
+    },
+    {
+      "path": "enterprise-lab/fixtures/payments/retention.json",
+      "bytes": 170,
+      "sha256": "ef582a779aa142d8db0e48f5494d6cc32d2c5e05c8e790a7356af290a74db012"
+    },
+    {
+      "path": "enterprise-lab/mock_server.py",
+      "bytes": 2936,
+      "sha256": "0f31535bcc04d6681163b9365709689f8db39db6eda9fb0dc0ddf2bb58b0ce96"
+    },
+    {
+      "path": "enterprise-lab/profiles/orders.json",
+      "bytes": 725,
+      "sha256": "eb65cb226420ac7531b8e8dfe1e854b800c92c4a1bdef55d233b651609064050"
+    },
+    {
+      "path": "enterprise-lab/profiles/orders.yaml",
+      "bytes": 725,
+      "sha256": "eb65cb226420ac7531b8e8dfe1e854b800c92c4a1bdef55d233b651609064050"
+    },
+    {
+      "path": "enterprise-lab/profiles/payments.json",
+      "bytes": 732,
+      "sha256": "03a45406cdd28d1ee0f32d4c2341ffb56c8fc5f34cb913723d2a4b771faf64ed"
+    },
+    {
+      "path": "enterprise-lab/profiles/payments.yaml",
+      "bytes": 732,
+      "sha256": "03a45406cdd28d1ee0f32d4c2341ffb56c8fc5f34cb913723d2a4b771faf64ed"
+    },
+    {
+      "path": "enterprise-lab/reference_adapter.py",
+      "bytes": 4589,
+      "sha256": "0347cabd2a5a0ef5f55607418345070f46f9bdd46277cefbf26b32c7eda6d2df"
+    },
+    {
+      "path": "enterprise-lab/repositories/orders/README.md",
+      "bytes": 192,
+      "sha256": "aee15fd2879be551817eb5cd97803ebd1b374a9848bf12fcfcf0ab6681dce80a"
+    },
+    {
+      "path": "enterprise-lab/repositories/orders/docs/ARCHITECTURE.md",
+      "bytes": 850,
+      "sha256": "fcae41fc3c246e7bd32096a428846426b8d6b6f15931eba2d37c436d183daa5f"
+    },
+    {
+      "path": "enterprise-lab/repositories/orders/docs/OPERATIONS.md",
+      "bytes": 684,
+      "sha256": "9d11e5ac421251f65fffbefd244c0c6fda612d97cefdedf3f240621d5c5d53ca"
+    },
+    {
+      "path": "enterprise-lab/repositories/orders/docs/RELEASE.md",
+      "bytes": 74,
+      "sha256": "6e03809f113f389727184a27133926dab0ba038b847ce3816c514221e0206cb7"
+    },
+    {
+      "path": "enterprise-lab/repositories/orders/docs/architecture.json",
+      "bytes": 859,
+      "sha256": "bb87ed990d6d310e7c0cc88b2f9be32d4c8132234217c707d658c0fdacf4212d"
+    },
+    {
+      "path": "enterprise-lab/repositories/orders/docs/container.mmd",
+      "bytes": 272,
+      "sha256": "ef4453e1bd96585522e3e2a8cec5d49299e210cfec93005864fc438fa44929be"
+    },
+    {
+      "path": "enterprise-lab/repositories/orders/src/processor.py",
+      "bytes": 221,
+      "sha256": "2f7a2dd0da6f86868653fa5caeb116776a78eb42ac0c599f95cdec51055c3389"
+    },
+    {
+      "path": "enterprise-lab/repositories/orders/tests/test_processor.py",
+      "bytes": 305,
+      "sha256": "bb8ca91a14613d518e02b0639c20fe45ac9931e212982d3f3e7da5a6ea0e5c22"
+    },
+    {
+      "path": "enterprise-lab/repositories/orders.bundle",
+      "bytes": 3549,
+      "sha256": "c264fe6216d7dd018131b3493c4be08cdcff11657ae42466cd2f8b8c9fcb4011"
+    },
+    {
+      "path": "enterprise-lab/repositories/payments/README.md",
+      "bytes": 194,
+      "sha256": "82fb72e85b5dc9f024d3306c747e2b29d6e19a3bcc3db068278ece9b74d3a575"
+    },
+    {
+      "path": "enterprise-lab/repositories/payments/docs/ARCHITECTURE.md",
+      "bytes": 866,
+      "sha256": "4552f96a06e4f08b35a5de3b5e53ff889e87a3bec236a357d9550eef1d99342b"
+    },
+    {
+      "path": "enterprise-lab/repositories/payments/docs/OPERATIONS.md",
+      "bytes": 684,
+      "sha256": "9d11e5ac421251f65fffbefd244c0c6fda612d97cefdedf3f240621d5c5d53ca"
+    },
+    {
+      "path": "enterprise-lab/repositories/payments/docs/RELEASE.md",
+      "bytes": 74,
+      "sha256": "6e03809f113f389727184a27133926dab0ba038b847ce3816c514221e0206cb7"
+    },
+    {
+      "path": "enterprise-lab/repositories/payments/docs/architecture.json",
+      "bytes": 887,
+      "sha256": "fd4bc2587590ee78c69f4ff01ed723460f25035c4a45ac479ecff10bb4f5aa9e"
+    },
+    {
+      "path": "enterprise-lab/repositories/payments/docs/container.mmd",
+      "bytes": 282,
+      "sha256": "c0744497972c2748bd3bca88570dfb1d469e22c5c0cbf11518eebfc48b477c84"
+    },
+    {
+      "path": "enterprise-lab/repositories/payments/src/processor.py",
+      "bytes": 221,
+      "sha256": "2f7a2dd0da6f86868653fa5caeb116776a78eb42ac0c599f95cdec51055c3389"
+    },
+    {
+      "path": "enterprise-lab/repositories/payments/tests/test_processor.py",
+      "bytes": 305,
+      "sha256": "bb8ca91a14613d518e02b0639c20fe45ac9931e212982d3f3e7da5a6ea0e5c22"
+    },
+    {
+      "path": "enterprise-lab/repositories/payments.bundle",
+      "bytes": 3584,
+      "sha256": "3c9fa3eb948a5bdd7585de8102578c37e38ec02c0e15a8da0ed96dd70d033016"
     },
     {
       "path": "hosting/PAGES.md",

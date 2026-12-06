@@ -1,0 +1,165 @@
+{
+  "incident": "INC-ORDERS-04",
+  "domain": "orders",
+  "status": "EXTERNAL",
+  "proposed_owner": "Carrier Integration",
+  "deployment": {
+    "main": "0c7e6ad5cf08838efc718543ac49804d4896fe98",
+    "develop": "94d3152a6929f0f3dd53fefc4c20bfc7a573317a",
+    "actual": "39ab0cc5d7a670fd2f0b618b188aa480360f970a",
+    "drift": true,
+    "candidate_not_deployed": true
+  },
+  "architecture_nodes": [
+    "order-gateway",
+    "order-processor",
+    "order-ledger",
+    "external-carrier"
+  ],
+  "related_incidents": [],
+  "reuse_authorized": false,
+  "attachments": [
+    {
+      "id": "ORDERS-04-txt",
+      "sha256": "dbab0da462bad108165817b4d4a64be70baeaadf02c7cf6057746bdb2a5ae8a1"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "ORDERS-04-L0",
+      "correlation_id": "fake-orders-04",
+      "service": "order-gateway",
+      "event": "ACCEPTED",
+      "level": "info",
+      "timestamp": "2026-12-06T12:00:00Z"
+    },
+    {
+      "id": "ORDERS-04-L1",
+      "correlation_id": "fake-orders-04",
+      "service": "order-processor",
+      "event": "OUTBOUND",
+      "level": "info",
+      "timestamp": "2026-12-06T12:01:00Z"
+    },
+    {
+      "id": "ORDERS-04-L2",
+      "correlation_id": "fake-orders-04",
+      "service": "external-carrier",
+      "event": "REJECTED",
+      "level": "error",
+      "timestamp": "2026-12-06T12:02:00Z"
+    }
+  ],
+  "mesh": [
+    {
+      "id": "ORDERS-04-M0",
+      "correlation_id": "fake-orders-04",
+      "state": "PENDING",
+      "source": "synthetic change event"
+    }
+  ],
+  "ledger": [
+    {
+      "state": "PENDING"
+    }
+  ],
+  "coverage": {
+    "retention": {
+      "earliest": "2026-12-05T00:00:00Z",
+      "latest": "2026-12-06T23:59:59Z",
+      "complete": false,
+      "note": "fixture has known visibility gaps; no error is not success"
+    },
+    "logs_count": 3,
+    "absence_proves_success": false
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "incidents",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "number": "INC-ORDERS-04"
+      },
+      "sha256": "78a658cda66fd7465cf059ced0210c6074bfe6b7015f735c6b317f9414342010",
+      "bytes": 443
+    },
+    {
+      "id": "E2",
+      "source": "attachment/ORDERS-04-txt",
+      "query": {},
+      "sha256": "dbab0da462bad108165817b4d4a64be70baeaadf02c7cf6057746bdb2a5ae8a1",
+      "bytes": 81
+    },
+    {
+      "id": "E3",
+      "source": "deployment",
+      "query": {},
+      "sha256": "fc799ac0c8535f1fc78ade6f119e5720540a9b851eeae4add046b1899f6f654c",
+      "bytes": 347
+    },
+    {
+      "id": "E4",
+      "source": "retention",
+      "query": {},
+      "sha256": "d57ac3096658a99765494766e2a9ddb7ab25da0d91b10224b7957a0a93112525",
+      "bytes": 159
+    },
+    {
+      "id": "E5",
+      "source": "git deployed source",
+      "sha256": "8fdc6d7c7093950341d033035c302269d186cbe0b82379c9dc028917b0c9ed47",
+      "commit": "39ab0cc5d7a670fd2f0b618b188aa480360f970a"
+    },
+    {
+      "id": "E6",
+      "source": "logs",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "correlation_id": "fake-orders-04"
+      },
+      "sha256": "b0b0d5dbfb254a07bea0bbe23475545d92254d86375b6b41e7ed1aa46bf1e63a",
+      "bytes": 359
+    },
+    {
+      "id": "E7",
+      "source": "logs",
+      "query": {
+        "cursor": "2",
+        "limit": 2,
+        "correlation_id": "fake-orders-04"
+      },
+      "sha256": "de2ac0a66a9d27531f1eb2c9276a7fdfe9a0b16920fc5e064a4ba62e52db3c1f",
+      "bytes": 199
+    },
+    {
+      "id": "E8",
+      "source": "mesh",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "correlation_id": "fake-orders-04"
+      },
+      "sha256": "13f8a3f03994aa2d79feebdc91ebf998b10ff0a2ee8ce142ca269a2199c2bf32",
+      "bytes": 148
+    },
+    {
+      "id": "E9",
+      "source": "ledger",
+      "query": {
+        "correlation_id": "fake-orders-04"
+      },
+      "sha256": "7a7fc8256f51205b3214eda75c2304c595f1eefd00c6ec06f1ac6ad7ebe3822d",
+      "bytes": 82
+    }
+  ],
+  "external_mutations": 0,
+  "ai_calls": 0,
+  "customer_draft": {
+    "status": "EXTERNAL",
+    "next_step": "Human review required."
+  },
+  "adapter_kind": "REFERENCE_FIXTURE_ONLY"
+}

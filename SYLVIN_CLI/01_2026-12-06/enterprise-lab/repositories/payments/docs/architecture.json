@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "domain": "payments",
+  "team": "Payments Operations",
+  "nodes": [
+    {
+      "id": "clearing-gateway",
+      "owner": "Payments Operations",
+      "role": "entry"
+    },
+    {
+      "id": "payment-processor",
+      "owner": "Payments Operations",
+      "role": "processor"
+    },
+    {
+      "id": "settlement-ledger",
+      "owner": "Payments Operations",
+      "role": "terminal"
+    },
+    {
+      "id": "external-bank",
+      "owner": "Bank Integration",
+      "role": "external"
+    }
+  ],
+  "edges": [
+    {
+      "from": "clearing-gateway",
+      "to": "payment-processor"
+    },
+    {
+      "from": "payment-processor",
+      "to": "external-bank"
+    },
+    {
+      "from": "external-bank",
+      "to": "payment-processor"
+    },
+    {
+      "from": "payment-processor",
+      "to": "settlement-ledger"
+    }
+  ],
+  "terminal_event": "COMPLETED"
+}

@@ -1,0 +1,2 @@
+Fictional customer reference: fake-payments-04
+Requested check: processing status.

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "organization": "fictional-enterprise",
+  "domain": "orders",
+  "assignment_group": "Order Operations",
+  "repository_bundle": "repositories/orders.bundle",
+  "architecture": "docs/architecture.json",
+  "runbook": "docs/OPERATIONS.md",
+  "environment": "prod-simulated",
+  "control_environment": "qas-simulated",
+  "network": {
+    "allowed_hosts": [
+      "127.0.0.1"
+    ],
+    "mutations": false
+  },
+  "policy": {
+    "read_only": true,
+    "max_pages": 20,
+    "max_attachment_bytes": 100000,
+    "max_ai_calls": 0
+  },
+  "sources": {
+    "itsm": "mock-servicenow",
+    "logs": "mock-datadog",
+    "deployment": "mock-deployment",
+    "ledger": "sqlite-fixture",
+    "mesh": "mock-mesh"
+  }
+}

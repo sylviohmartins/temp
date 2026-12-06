@@ -1,0 +1,138 @@
+[
+  {
+    "id": "PAYMENTS-01-L0",
+    "correlation_id": "fake-payments-01",
+    "service": "clearing-gateway",
+    "event": "ACCEPTED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:00:00Z"
+  },
+  {
+    "id": "PAYMENTS-01-L1",
+    "correlation_id": "fake-payments-01",
+    "service": "payment-processor",
+    "event": "PROCESSED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:01:00Z"
+  },
+  {
+    "id": "PAYMENTS-01-L2",
+    "correlation_id": "fake-payments-01",
+    "service": "settlement-ledger",
+    "event": "COMPLETED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:02:00Z"
+  },
+  {
+    "id": "PAYMENTS-02-L0",
+    "correlation_id": "fake-payments-02",
+    "service": "clearing-gateway",
+    "event": "ACCEPTED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:00:00Z"
+  },
+  {
+    "id": "PAYMENTS-02-L1",
+    "correlation_id": "fake-payments-02",
+    "service": "payment-processor",
+    "event": "TIMEOUT",
+    "level": "error",
+    "timestamp": "2026-12-06T12:01:00Z"
+  },
+  {
+    "id": "PAYMENTS-02-L2",
+    "correlation_id": "fake-payments-02",
+    "service": "payment-processor",
+    "event": "RETRY",
+    "level": "info",
+    "timestamp": "2026-12-06T12:02:00Z"
+  },
+  {
+    "id": "PAYMENTS-02-L3",
+    "correlation_id": "fake-payments-02",
+    "service": "settlement-ledger",
+    "event": "COMPLETED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:03:00Z"
+  },
+  {
+    "id": "PAYMENTS-03-L0",
+    "correlation_id": "fake-payments-03",
+    "service": "clearing-gateway",
+    "event": "ACCEPTED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:00:00Z"
+  },
+  {
+    "id": "PAYMENTS-03-L1",
+    "correlation_id": "fake-payments-03",
+    "service": "payment-processor",
+    "event": "INVALID_PAYLOAD",
+    "level": "error",
+    "timestamp": "2026-12-06T12:01:00Z"
+  },
+  {
+    "id": "PAYMENTS-04-L0",
+    "correlation_id": "fake-payments-04",
+    "service": "clearing-gateway",
+    "event": "ACCEPTED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:00:00Z"
+  },
+  {
+    "id": "PAYMENTS-04-L1",
+    "correlation_id": "fake-payments-04",
+    "service": "payment-processor",
+    "event": "OUTBOUND",
+    "level": "info",
+    "timestamp": "2026-12-06T12:01:00Z"
+  },
+  {
+    "id": "PAYMENTS-04-L2",
+    "correlation_id": "fake-payments-04",
+    "service": "external-bank",
+    "event": "REJECTED",
+    "level": "error",
+    "timestamp": "2026-12-06T12:02:00Z"
+  },
+  {
+    "id": "PAYMENTS-06-L0",
+    "correlation_id": "fake-payments-06",
+    "service": "clearing-gateway",
+    "event": "ACCEPTED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:00:00Z"
+  },
+  {
+    "id": "PAYMENTS-06-L1",
+    "correlation_id": "fake-payments-06",
+    "service": "payment-processor",
+    "event": "OUTBOUND",
+    "level": "info",
+    "timestamp": "2026-12-06T12:01:00Z"
+  },
+  {
+    "id": "PAYMENTS-06-L2",
+    "correlation_id": "fake-payments-06",
+    "service": "external-bank",
+    "event": "REJECTED",
+    "level": "error",
+    "timestamp": "2026-12-06T12:02:00Z"
+  },
+  {
+    "id": "PAYMENTS-07-L0",
+    "correlation_id": "fake-payments-07",
+    "service": "clearing-gateway",
+    "event": "ACCEPTED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:00:00Z"
+  },
+  {
+    "id": "PAYMENTS-07-L1",
+    "correlation_id": "fake-payments-07",
+    "service": "settlement-ledger",
+    "event": "COMPLETED",
+    "level": "info",
+    "timestamp": "2026-12-06T12:01:00Z"
+  }
+]

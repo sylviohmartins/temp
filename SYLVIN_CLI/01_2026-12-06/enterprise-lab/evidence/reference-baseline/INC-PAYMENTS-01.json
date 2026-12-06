@@ -1,0 +1,165 @@
+{
+  "incident": "INC-PAYMENTS-01",
+  "domain": "payments",
+  "status": "SUCCESS",
+  "proposed_owner": null,
+  "deployment": {
+    "main": "c425bbe6461e73cacec7795988874a517f7e19c6",
+    "develop": "5dcece2e2eb85197b08f40d57b62a547c46fa331",
+    "actual": "1ae7113a4cb89473569574ae149546d0abf92b95",
+    "drift": true,
+    "candidate_not_deployed": true
+  },
+  "architecture_nodes": [
+    "clearing-gateway",
+    "payment-processor",
+    "settlement-ledger",
+    "external-bank"
+  ],
+  "related_incidents": [],
+  "reuse_authorized": false,
+  "attachments": [
+    {
+      "id": "PAYMENTS-01-txt",
+      "sha256": "1df4bbd6051ad84bd15d1e97d4280ec8a7ac5bb74be2a54221ce9e4f0540260f"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "PAYMENTS-01-L0",
+      "correlation_id": "fake-payments-01",
+      "service": "clearing-gateway",
+      "event": "ACCEPTED",
+      "level": "info",
+      "timestamp": "2026-12-06T12:00:00Z"
+    },
+    {
+      "id": "PAYMENTS-01-L1",
+      "correlation_id": "fake-payments-01",
+      "service": "payment-processor",
+      "event": "PROCESSED",
+      "level": "info",
+      "timestamp": "2026-12-06T12:01:00Z"
+    },
+    {
+      "id": "PAYMENTS-01-L2",
+      "correlation_id": "fake-payments-01",
+      "service": "settlement-ledger",
+      "event": "COMPLETED",
+      "level": "info",
+      "timestamp": "2026-12-06T12:02:00Z"
+    }
+  ],
+  "mesh": [
+    {
+      "id": "PAYMENTS-01-M0",
+      "correlation_id": "fake-payments-01",
+      "state": "COMPLETED",
+      "source": "synthetic change event"
+    }
+  ],
+  "ledger": [
+    {
+      "state": "COMPLETED"
+    }
+  ],
+  "coverage": {
+    "retention": {
+      "earliest": "2026-12-05T00:00:00Z",
+      "latest": "2026-12-06T23:59:59Z",
+      "complete": false,
+      "note": "fixture has known visibility gaps; no error is not success"
+    },
+    "logs_count": 3,
+    "absence_proves_success": false
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "incidents",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "number": "INC-PAYMENTS-01"
+      },
+      "sha256": "0739e13379120297fe70e94cf2de17a186263f9fe9f9c8ea732c08c03a815a91",
+      "bytes": 456
+    },
+    {
+      "id": "E2",
+      "source": "attachment/PAYMENTS-01-txt",
+      "query": {},
+      "sha256": "1df4bbd6051ad84bd15d1e97d4280ec8a7ac5bb74be2a54221ce9e4f0540260f",
+      "bytes": 83
+    },
+    {
+      "id": "E3",
+      "source": "deployment",
+      "query": {},
+      "sha256": "ac64bab55421357776869e265eaefc83227f167e754542926b4acd0d14aaf6f0",
+      "bytes": 347
+    },
+    {
+      "id": "E4",
+      "source": "retention",
+      "query": {},
+      "sha256": "d57ac3096658a99765494766e2a9ddb7ab25da0d91b10224b7957a0a93112525",
+      "bytes": 159
+    },
+    {
+      "id": "E5",
+      "source": "git deployed source",
+      "sha256": "8fdc6d7c7093950341d033035c302269d186cbe0b82379c9dc028917b0c9ed47",
+      "commit": "1ae7113a4cb89473569574ae149546d0abf92b95"
+    },
+    {
+      "id": "E6",
+      "source": "logs",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "correlation_id": "fake-payments-01"
+      },
+      "sha256": "15d45b4c8d41ce318bc271927fd434667540ccbce2cdefa3493c14bbe3ac158b",
+      "bytes": 373
+    },
+    {
+      "id": "E7",
+      "source": "logs",
+      "query": {
+        "cursor": "2",
+        "limit": 2,
+        "correlation_id": "fake-payments-01"
+      },
+      "sha256": "9ec064af2b453bc891a973469679c54d5736c88433e14f66163a8812ccb41717",
+      "bytes": 204
+    },
+    {
+      "id": "E8",
+      "source": "mesh",
+      "query": {
+        "cursor": "0",
+        "limit": 2,
+        "correlation_id": "fake-payments-01"
+      },
+      "sha256": "008a47cd61367511e598c97c04e00140447428599b622570404d55bbf945ae5c",
+      "bytes": 154
+    },
+    {
+      "id": "E9",
+      "source": "ledger",
+      "query": {
+        "correlation_id": "fake-payments-01"
+      },
+      "sha256": "1fb512be588e38039845c4bd3d9143058925a7176ea319420d31736c0dd07bb8",
+      "bytes": 84
+    }
+  ],
+  "external_mutations": 0,
+  "ai_calls": 0,
+  "customer_draft": {
+    "status": "SUCCESS",
+    "next_step": "Human review required."
+  },
+  "adapter_kind": "REFERENCE_FIXTURE_ONLY"
+}
