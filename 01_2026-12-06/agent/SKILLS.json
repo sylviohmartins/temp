@@ -118,5 +118,7 @@
       ]
     }
   ],
-  "integration": "Discover equivalent registered capability by name, version and content; do not install duplicates. Resolve project-specific skill discovery in authorized runtime. Existing engineering skills and gates stay authoritative; no runtime-specific paths in frozen base."
+  "integration": "Discover equivalent registered capability by name, version and content; do not install duplicates. Resolve project-specific skill discovery in authorized runtime. Existing engineering skills and gates stay authoritative; no runtime-specific paths in frozen base.",
+  "canonical_destination": "SylvIN's Brain authorized repository; package is staging input only",
+  "ownership_contract": "agent/OWNERSHIP.json"
 }

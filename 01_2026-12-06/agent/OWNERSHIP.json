@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "round": "01",
+  "revision": "1.14",
+  "status": "PLANNED_NOT_EXECUTED",
+  "repositories": {
+    "brain": {
+      "role": "canonical_reusable_intelligence",
+      "name_candidate": "sylvin-brain",
+      "owns": [
+        "agent_skills",
+        "specialist_agents",
+        "agent_profiles",
+        "agent_rules",
+        "prompts",
+        "workflows",
+        "orchestration",
+        "model_routing",
+        "task_continuity",
+        "domain_profiles",
+        "business_rules",
+        "knowledge",
+        "reusable_engineering_methods",
+        "source_provenance",
+        "brain_integration_manifest"
+      ]
+    },
+    "cli": {
+      "role": "deterministic_tool",
+      "name_candidate": "sylvin-cli",
+      "owns": [
+        "executable",
+        "commands",
+        "providers",
+        "adapters",
+        "schemas",
+        "capability_contracts",
+        "runtime_validation",
+        "authorization_enforcement",
+        "execution_state",
+        "tests",
+        "synthetic_fixtures",
+        "cli_documentation",
+        "operational_ui"
+      ]
+    }
+  },
+  "local_integration": {
+    "preferred_path": "tools/sylvin-cli",
+    "relative_to": "brain_checkout",
+    "independent_git": true,
+    "mode": "nested_clone_ignored_by_brain_or_sibling_if_policy_requires",
+    "version": "approved_compatible_release_or_commit",
+    "discovery": [
+      "explicit_authorized_config",
+      "brain_relative_path",
+      "trusted_installed_binary"
+    ],
+    "automatic_execution_of_untrusted_path": false,
+    "automatic_clone_or_update_without_authorization": false
+  },
+  "distribution": {
+    "package_role": "handoff_inputs_not_final_repository_layout",
+    "brain_candidates": [
+      "skills/",
+      "agent/SKILLS.json",
+      "agent/PROFILES.json",
+      "agent/FULL_LIFECYCLE.json",
+      "knowledge/FULL_LIFECYCLE.md"
+    ],
+    "source_documents": "extract_reusable_knowledge_to_brain_with_provenance_and_access_controls",
+    "raw_pdf": "retain_only_if_unique_legal_audit_or_reproducible_else_external_authorized_archive",
+    "cli_docs": "same_cli_repo_generated_from_code",
+    "separate_docs_repo": false,
+    "pages_publish": "optional_if_authorized_and_justified",
+    "canonical_copy_only": true
+  },
+  "security": {
+    "profile_grants_authorization": false,
+    "runtime_enforces_trusted_policy": true,
+    "credentials_in_git": false,
+    "restricted_content_public": false
+  },
+  "acceptance": [
+    "R01.4",
+    "R29.3",
+    "R45.6",
+    "R60.4"
+  ]
+}

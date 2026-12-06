@@ -19,5 +19,8 @@ Continuidade: seção 17.10, agent/SKILLS.json e continuity-lab/README.md. Execu
 Integração nativa: seção 17.11, agent/PROFILES.json e native-agent-lab/README.md. Execute python -B native-agent-lab/test_stage.py após validar manifesto. Geração de staging não constitui instalação ou delegação real. Os quatro critérios adicionais integram os gates existentes.
 
 
-## Full Lifecycle — revisão 1.13
-Leia knowledge/FULL_LIFECYCLE.md e agent/FULL_LIFECYCLE.json somente quando pertinentes à classificação e integração. Os seis critérios R01.3, R60.3, R61.6, R61.7, R65.4 e R66.6 integram os gates existentes, totalizando 162 mínimos. Execute python -B acceptance/test_full_lifecycle_catalog.py para validar o insumo; não constitui execução dos agentes. Preserve escopo, autorização, contrato e baseline anteriores.
+## Full Lifecycle — integração da revisão 1.13
+Leia knowledge/FULL_LIFECYCLE.md e agent/FULL_LIFECYCLE.json somente quando pertinentes à classificação e integração. Os seis critérios R01.3, R60.3, R61.6, R61.7, R65.4 e R66.6 integram os gates existentes; ver também o contrato de ownership. Execute python -B acceptance/test_full_lifecycle_catalog.py para validar o insumo; não constitui execução dos agentes. Preserve escopo, autorização, contrato e baseline anteriores.
+
+## Ownership — revisão 1.14
+Leia `agent/OWNERSHIP.json` e `knowledge/OWNERSHIP.md` antes do discovery. Brain é destino canônico de skills, especialistas, regras, perfis e conhecimento extraído de anexos; CLI é repositório independente de código executável, contratos e docs próprias. Separe mudanças por repo; o pacote é handoff. Preserve os 162 critérios anteriores e valide os quatro novos mínimos (166 no total). Pages é opcional; build/preview e segurança continuam obrigatórios. Não execute a rodada durante sua preparação.

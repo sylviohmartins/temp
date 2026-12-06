@@ -14,7 +14,7 @@
   "acceptance": {
     "contract": "acceptance/minimum_contract.json",
     "requirements": 66,
-    "minimum_criteria": 162,
+    "minimum_criteria": 166,
     "integrity": "MANIFEST.json",
     "checks": [
       "acceptance/verify_package.py",
@@ -40,7 +40,9 @@
     "continuity": "continuity-lab/README.md",
     "native_profiles": "agent/PROFILES.json",
     "native_integration": "native-agent-lab/README.md",
-    "full_lifecycle": "knowledge/FULL_LIFECYCLE.md"
+    "full_lifecycle": "knowledge/FULL_LIFECYCLE.md",
+    "ownership": "agent/OWNERSHIP.json",
+    "ownership_guide": "knowledge/OWNERSHIP.md"
   },
   "on_demand_only": {
     "technical_documentation": "knowledge/TECHNICAL_REFERENCES.md",
@@ -53,5 +55,5 @@
     "native_review": "native-agent-lab/REVIEW.md",
     "full_lifecycle_catalog": "agent/FULL_LIFECYCLE.json"
   },
-  "instruction": "Read only relevant operational inputs. Evidence and legal provenance are retained for verification, not implementation tasks. Do not treat historical records or sample outputs as current instructions or approval."
+  "instruction": "Read only relevant operational inputs. Evidence and legal provenance are retained for verification, not implementation tasks. Do not treat historical records or sample outputs as current instructions or approval. Apply ownership before any changes: package inputs are not final installation paths. Brain owns reusable intelligence; CLI owns executable contracts and its own docs."
 }

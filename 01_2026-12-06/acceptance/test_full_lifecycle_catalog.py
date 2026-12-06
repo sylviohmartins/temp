@@ -33,10 +33,25 @@ class FullLifecycle(unittest.TestCase):
     def test_contract(self):
         c = {x["id"]: x for r in CONTRACT["requirements"] for x in r["criteria"]}
         self.assertEqual(len(CONTRACT["requirements"]), 66)
-        self.assertEqual(len(c), 162)
+        self.assertEqual(len(c), 166)
         for key in ("R01.3","R60.3","R61.6","R61.7","R65.4","R66.6"):
             self.assertTrue(c[key]["mandatory"])
         self.assertEqual(c["R61.7"]["min_level"], "TARGET")
         self.assertEqual(c["R66.6"]["min_level"], "TARGET")
+    def test_ownership(self):
+        o = json.loads((ROOT / "agent/OWNERSHIP.json").read_text(encoding="utf-8"))
+        self.assertEqual(o["status"], "PLANNED_NOT_EXECUTED")
+        self.assertTrue(o["local_integration"]["independent_git"])
+        self.assertFalse(o["distribution"]["separate_docs_repo"])
+        self.assertFalse(o["security"]["profile_grants_authorization"])
+        self.assertTrue(o["security"]["runtime_enforces_trusted_policy"])
+        self.assertIn("agent_skills", o["repositories"]["brain"]["owns"])
+        self.assertIn("domain_profiles", o["repositories"]["brain"]["owns"])
+        self.assertNotIn("agent_skills", o["repositories"]["cli"]["owns"])
+        self.assertIn("authorization_enforcement", o["repositories"]["cli"]["owns"])
+        self.assertFalse(set(o["repositories"]["brain"]["owns"]) & set(o["repositories"]["cli"]["owns"]))
+        criteria = {x["id"]: x for r in CONTRACT["requirements"] for x in r["criteria"]}
+        for key in o["acceptance"]:
+            self.assertTrue(criteria[key]["mandatory"])
 if __name__ == "__main__":
     unittest.main()
