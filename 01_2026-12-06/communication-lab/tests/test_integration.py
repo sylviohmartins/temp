@@ -9,8 +9,8 @@ def files(p):return {x.relative_to(p).as_posix():sha(x) for x in p.rglob("*") if
 def run(args,**kw):return subprocess.run([sys.executable,"-B",*map(str,args)],capture_output=True,text=True,timeout=45,**kw)
 class Integration(unittest.TestCase):
  def test_registry(self):
-  reg=json.loads((R/"agent/SKILLS.json").read_text());self.assertEqual(len(reg["skills"]),1)
-  v=reg["skills"][0];self.assertEqual(v["name"],S.name);self.assertEqual((R/v["path"]).resolve(),(S/"SKILL.md").resolve());self.assertIn('version: "'+v["version"]+'"',(S/"SKILL.md").read_text())
+  reg=json.loads((R/"agent/SKILLS.json").read_text());self.assertEqual(len(reg["skills"]),3)
+  v=next(x for x in reg["skills"] if x["name"]==S.name);self.assertEqual(v["name"],S.name);self.assertEqual((R/v["path"]).resolve(),(S/"SKILL.md").resolve());self.assertIn('version: "'+v["version"]+'"',(S/"SKILL.md").read_text())
   self.assertEqual(v["authority"],"draft_only");self.assertEqual(v["semantic_review"],"required");self.assertEqual(v["resources"],"on_demand")
   self.assertEqual(v["phases"]["draft_value"],"persuasive")
   for phase in ["draft_incident","revise_incident","draft_handoff"]:self.assertEqual(v["phases"][phase],"neutral")
@@ -95,7 +95,7 @@ class Integration(unittest.TestCase):
    z=run(args+["--execute"]);self.assertEqual(z.returncode,0,z.stderr)
    rows=[json.loads(x) for x in (p/"out.jsonl").read_text().splitlines()];self.assertEqual(len(rows),5);self.assertFalse(any("error" in x for x in rows));self.assertTrue(all(x["output"]["adapter_kind"]=="fixture" for x in rows))
  def test_minimum_criteria(self):
-  c=json.loads((R/"acceptance/minimum_contract.json").read_text());self.assertEqual(len(c["requirements"]),66);self.assertEqual(sum(len(q["criteria"]) for q in c["requirements"]),135)
+  c=json.loads((R/"acceptance/minimum_contract.json").read_text());self.assertEqual(len(c["requirements"]),66);self.assertEqual(sum(len(q["criteria"]) for q in c["requirements"]),146)
   ids={x["id"]:x for q in c["requirements"] for x in q["criteria"]}
   self.assertEqual(ids["R24.3"]["min_level"],"CANDIDATE");self.assertEqual(ids["R38.3"]["min_level"],"TARGET")
 if __name__=="__main__":unittest.main()

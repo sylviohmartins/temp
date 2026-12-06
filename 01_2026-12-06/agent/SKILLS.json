@@ -34,6 +34,61 @@
         "action_approval",
         "readback"
       ]
+    },
+    {
+      "name": "intelligent-model-routing",
+      "path": "skills/intelligent-model-routing/SKILL.md",
+      "version": "1.0.0",
+      "phases": {
+        "preflight_model": "recommendation",
+        "material_phase_change": "reassess",
+        "validation_failure": "reassess"
+      },
+      "excluded_phases": [
+        "collect",
+        "deterministic",
+        "send",
+        "publish",
+        "close"
+      ],
+      "authority": "recommendation_only",
+      "resources": "on_demand",
+      "external_gates": [
+        "acl",
+        "budget",
+        "runtime_capabilities",
+        "action_approval",
+        "readback",
+        "independent_review"
+      ]
+    },
+    {
+      "name": "mission-control",
+      "path": "skills/mission-control/SKILL.md",
+      "version": "1.0.0",
+      "phases": {
+        "compound_plan": "plan",
+        "coordinate_mission": "coordinate",
+        "resume_mission": "reconcile",
+        "verify_mission": "coordinate_review"
+      },
+      "excluded_phases": [
+        "trivial_task",
+        "draft_value",
+        "send",
+        "publish",
+        "close"
+      ],
+      "authority": "coordination_only",
+      "resources": "on_demand",
+      "external_gates": [
+        "acl",
+        "budget",
+        "runtime_capabilities",
+        "action_approval",
+        "readback",
+        "independent_review"
+      ]
     }
   ],
   "integration": "Discover equivalent registered capability by name, version and content; do not install duplicates. Resolve project-specific skill discovery in authorized runtime. Existing engineering skills and gates stay authoritative; no runtime-specific paths in frozen base."

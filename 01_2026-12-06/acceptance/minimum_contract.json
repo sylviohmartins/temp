@@ -356,6 +356,18 @@
           "description": "medição real de modelo/tokens/custo/qualidade",
           "mandatory": true,
           "min_level": "TARGET"
+        },
+        {
+          "id": "R21.3",
+          "description": "roteamento por intenção, efeito, risco e capacidade; trivial, crítico, adversarial, override e indisponibilidade",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R21.4",
+          "description": "runtime autorizado, modelo solicitado/aceito/confirmado; recomendação honesta sem troca suportada",
+          "mandatory": true,
+          "min_level": "TARGET"
         }
       ]
     },
@@ -371,6 +383,12 @@
         {
           "id": "R22.2",
           "description": "crash, retomada e progresso observado",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R22.3",
+          "description": "workflow durável, estado completo, entrega e revisão, rejeitar falso sucesso, ciclo, approval falso e retry incerto",
           "mandatory": true,
           "min_level": "CANDIDATE"
         }
@@ -623,6 +641,12 @@
           "description": "concorrência distribuída, takeover e orçamento em store autorizado",
           "mandatory": true,
           "min_level": "TARGET"
+        },
+        {
+          "id": "R36.3",
+          "description": "reutilizar store/protocolo, restore, fencing, crash após efeito, revogação e isolamento distribuído",
+          "mandatory": true,
+          "min_level": "TARGET"
         }
       ]
     },
@@ -695,6 +719,18 @@
         {
           "id": "R40.2",
           "description": "comparação A/B/C/D real de custo e qualidade",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R40.3",
+          "description": "catálogo datado, decimal, cache/tier/contexto, tipos inválidos e preço desconhecido",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R40.4",
+          "description": "reserva e reconciliação no ledger existente; concorrência, timeout após dispatch, limites e telemetria real",
           "mandatory": true,
           "min_level": "TARGET"
         }
@@ -782,6 +818,12 @@
           "description": "integração Brain e seleção contextual",
           "mandatory": true,
           "min_level": "TARGET"
+        },
+        {
+          "id": "R45.3",
+          "description": "descoberta, instalação seletiva, coexistência das duas skills e avaliação de adapters sem duplicação",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
         }
       ]
     },
@@ -1054,6 +1096,18 @@
           "description": "delegação real ou fallback evidenciado e revisão independente",
           "mandatory": true,
           "min_level": "TARGET"
+        },
+        {
+          "id": "R61.3",
+          "description": "coordenação adaptativa, rota direta, DAG, conflitos de ownership e verificação independente",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R61.4",
+          "description": "delegação nativa autorizada ou fallback efetivo rotulado, handoffs e orçamento",
+          "mandatory": true,
+          "min_level": "TARGET"
         }
       ]
     },
@@ -1122,6 +1176,12 @@
           "description": "rejeitar falsos positivos, stale, níveis e testes omitidos",
           "mandatory": true,
           "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R65.3",
+          "description": "regressão e gate contra omissão, evidência ausente e estado inconsistente em três contextos",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
         }
       ]
     },
@@ -1137,6 +1197,12 @@
         {
           "id": "R66.2",
           "description": "medir IA real e custo por investigação, sem extrapolar fixture",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R66.3",
+          "description": "comparação pareada rota fixa/adaptativa e execução direta/delegada; qualidade, tokens, latência, custo por sucesso",
           "mandatory": true,
           "min_level": "TARGET"
         }

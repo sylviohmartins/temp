@@ -1,23 +1,23 @@
 {
   "round": "01",
-  "revision": "1.9",
+  "revision": "1.10",
   "date": "2026-12-06",
-  "scope": "operational package with selective communication skill; synthetic tests, not corporate deployment",
+  "scope": "operational handoff with adaptive model routing and mission control; no corporate deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 163498,
-      "sha256": "98b93a04cf161c71f87a8ce55d0717ce6dc6aaa1b4c8bdb00bd859095a38d956"
+      "bytes": 168680,
+      "sha256": "8dfdefa6ea23cfd2ffe9bd1e082f45e07b6a14c900defc9174148a6f6eddb819"
     },
     {
       "path": "README.md",
-      "bytes": 1680,
-      "sha256": "edcef76cedaaed1123bc12bfb16571497b3bcefc929b1dc45cbee4998a1bdaee"
+      "bytes": 1969,
+      "sha256": "b8a5a3a27a100221a6b0a83d46c2c49cf6158a5f44fc5cf2707c2f570d616288"
     },
     {
       "path": "acceptance/README.md",
-      "bytes": 2701,
-      "sha256": "ca6fd408606270135c8b4291325fbe77fce10299f76eace0f7e522e5d3b1ec30"
+      "bytes": 2989,
+      "sha256": "1d887155432268f2f793d06c5107f446d775c87b669b23b6b0ec387733a98869"
     },
     {
       "path": "acceptance/check_decisions.py",
@@ -36,8 +36,8 @@
     },
     {
       "path": "acceptance/minimum_contract.json",
-      "bytes": 29021,
-      "sha256": "01a7224409e9099bf3a0cc662ee4fd4b44f655a4514729926902b6a91bce3a8a"
+      "bytes": 31663,
+      "sha256": "4260aa97f55ec99efe1e84d46867dd025407ab5ff0085198b8ce29be66ecbc0c"
     },
     {
       "path": "acceptance/test_decisions.py",
@@ -51,8 +51,8 @@
     },
     {
       "path": "acceptance/verify_package.py",
-      "bytes": 2621,
-      "sha256": "a10f589bf26b9a0b7336ede9f29e091e25ed389917b2001e957258ea5f070b43"
+      "bytes": 2847,
+      "sha256": "ff104440ee51516918a6a0f46ab356985b28eb8a09132d1b97b7d69c555b00a9"
     },
     {
       "path": "acceptance/visual_contract.json",
@@ -60,19 +60,44 @@
       "sha256": "9cc09398eea9ab6156d3aed533faec5cd920a8147a26608660600a1cd5f14b69"
     },
     {
+      "path": "adaptive-execution-lab/README.md",
+      "bytes": 909,
+      "sha256": "aa6c95d70a7c7cf74abdf39ea0f04300106380fcc356c25d79e6c834abde45cd"
+    },
+    {
+      "path": "adaptive-execution-lab/REVIEW.md",
+      "bytes": 1256,
+      "sha256": "a8da94d0802c30a451bd7375c1743cfc5ca80c22a5a19077aca1289e845ca185"
+    },
+    {
+      "path": "adaptive-execution-lab/policy.py",
+      "bytes": 3201,
+      "sha256": "fbd56b50d0f505022a517bed1bb88c364d533e0dfb689c44c3798bf4d6316462"
+    },
+    {
+      "path": "adaptive-execution-lab/results.json",
+      "bytes": 1577,
+      "sha256": "547b7071f94e0e037f425a5a7b3185d2700f259584c658aef6a9d2cbfae3cf2f"
+    },
+    {
+      "path": "adaptive-execution-lab/test_policy.py",
+      "bytes": 3801,
+      "sha256": "b50172031f9635bd608e720f3a9a16934f52fe2c0e3d1af12bac5f475dcb1c19"
+    },
+    {
       "path": "agent/INPUTS.json",
-      "bytes": 1941,
-      "sha256": "eda00e774ee5193646a1a9bcb62e3e866b83d4157bffa2124b36bff0768556f8"
+      "bytes": 2062,
+      "sha256": "40b322a4a5290b4d4f0c32ff49613c1424aaaf1c911547db30e08563bfa4befe"
     },
     {
       "path": "agent/SKILLS.json",
-      "bytes": 1114,
-      "sha256": "31285a640cdfc4d240db4e80fa76c04df47b2595f9921f051d6f9bc310f32ec3"
+      "bytes": 2484,
+      "sha256": "4811ce6e805ec7327b823c53534ec830895fb2a47dddb0c8edf24c9a9b4a826d"
     },
     {
       "path": "agent/START_HERE.md",
-      "bytes": 1836,
-      "sha256": "7282699b7adb828a2ecd5d05e7e5a1f5b0ce5524dc9910afc99050b6a9888291"
+      "bytes": 2124,
+      "sha256": "577aa93368fa41befd310d201a19eb5993d2fdcad411dcb750138acf42736780"
     },
     {
       "path": "communication-lab/.gitignore",
@@ -271,8 +296,8 @@
     },
     {
       "path": "communication-lab/tests/test_integration.py",
-      "bytes": 8941,
-      "sha256": "ee3176c3ee52bf62bb5984b8c89732e2123c1df00e25d9fd1e5aa647de2daead"
+      "bytes": 8976,
+      "sha256": "3f601ac8ec34d0c546fe8beccadf01ddcdf7296964812df06444bd9e33c5ecdc"
     },
     {
       "path": "communication-lab/tests/test_skill.py",
@@ -1223,6 +1248,26 @@
       "path": "referencia/test_profiles.py",
       "bytes": 2872,
       "sha256": "c6e46195767dd807bd3dcd4c04d3e944534898464ca1a6bc88ccf828dbd582fb"
+    },
+    {
+      "path": "skills/intelligent-model-routing/SKILL.md",
+      "bytes": 2186,
+      "sha256": "89b07663dc2ab4b9ae8dd6704c7320d2209878f0f90b4f5073bd6e338c3933a7"
+    },
+    {
+      "path": "skills/intelligent-model-routing/references/policy.md",
+      "bytes": 830,
+      "sha256": "985d5ef49c559b1465df3b8a77c66b97f6405deab027a154aeaacbb8d7ffb60b"
+    },
+    {
+      "path": "skills/mission-control/SKILL.md",
+      "bytes": 2047,
+      "sha256": "5f884de8e4796704484cd996b6b2b1eacaeae4b02a603330359d2136e4214533"
+    },
+    {
+      "path": "skills/mission-control/references/workflow.md",
+      "bytes": 754,
+      "sha256": "4b5a6b841cdab7ecc5ce023aca407abde2f030066ae479271f8ee225ed4e99fd"
     },
     {
       "path": "skills/persuasive-communication/LICENSE",
