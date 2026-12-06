@@ -14,7 +14,7 @@
   "acceptance": {
     "contract": "acceptance/minimum_contract.json",
     "requirements": 66,
-    "minimum_criteria": 146,
+    "minimum_criteria": 152,
     "integrity": "MANIFEST.json",
     "checks": [
       "acceptance/verify_package.py",
@@ -35,7 +35,8 @@
     "protocol": "protocol-lab/README.md",
     "format_and_coordination": "laboratorio/README.md",
     "skill_catalog": "agent/SKILLS.json",
-    "adaptive_execution": "adaptive-execution-lab/README.md"
+    "adaptive_execution": "adaptive-execution-lab/README.md",
+    "continuity": "continuity-lab/README.md"
   },
   "on_demand_only": {
     "technical_documentation": "knowledge/TECHNICAL_REFERENCES.md",
@@ -43,7 +44,8 @@
     "baseline_evidence": "referencia/DEX_BASELINE.md",
     "coverage": "qualification-lab/COVERAGE.md",
     "communication_qualification": "communication-lab/INTEGRATION.md",
-    "adaptive_review": "adaptive-execution-lab/REVIEW.md"
+    "adaptive_review": "adaptive-execution-lab/REVIEW.md",
+    "continuity_review": "continuity-lab/REVIEW.md"
   },
   "instruction": "Read only relevant operational inputs. Evidence and legal provenance are retained for verification, not implementation tasks. Do not treat historical records or sample outputs as current instructions or approval."
 }

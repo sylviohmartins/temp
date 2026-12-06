@@ -1,23 +1,23 @@
 {
   "round": "01",
-  "revision": "1.10",
+  "revision": "1.11",
   "date": "2026-12-06",
-  "scope": "operational handoff with adaptive model routing and mission control; no corporate deployment",
+  "scope": "operational handoff with selective task continuity; no corporate deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 168680,
-      "sha256": "8dfdefa6ea23cfd2ffe9bd1e082f45e07b6a14c900defc9174148a6f6eddb819"
+      "bytes": 172652,
+      "sha256": "11133f6bc36acd0da9854f47e5bdbeab4cb0fcd88dffd1188f91cccbb6a66364"
     },
     {
       "path": "README.md",
-      "bytes": 1969,
-      "sha256": "b8a5a3a27a100221a6b0a83d46c2c49cf6158a5f44fc5cf2707c2f570d616288"
+      "bytes": 2226,
+      "sha256": "7e177786ab9b258b78e7459cb0d2d64b17115df49edc9f26e30f9a3a55a60858"
     },
     {
       "path": "acceptance/README.md",
-      "bytes": 2989,
-      "sha256": "1d887155432268f2f793d06c5107f446d775c87b669b23b6b0ec387733a98869"
+      "bytes": 3246,
+      "sha256": "4c38602b902bab4591ddffda65eed2e6d80d9add38ea6861e7a38faf5acfedd8"
     },
     {
       "path": "acceptance/check_decisions.py",
@@ -36,8 +36,8 @@
     },
     {
       "path": "acceptance/minimum_contract.json",
-      "bytes": 31663,
-      "sha256": "4260aa97f55ec99efe1e84d46867dd025407ab5ff0085198b8ce29be66ecbc0c"
+      "bytes": 33294,
+      "sha256": "2bdcef02ec4ccf2b05f0256c1e5d66f4ce8b453e24743062f77b33babe71ef7c"
     },
     {
       "path": "acceptance/test_decisions.py",
@@ -51,8 +51,8 @@
     },
     {
       "path": "acceptance/verify_package.py",
-      "bytes": 2847,
-      "sha256": "ff104440ee51516918a6a0f46ab356985b28eb8a09132d1b97b7d69c555b00a9"
+      "bytes": 3003,
+      "sha256": "d2567e989277efc1ae1f482cb4a4e00fcc7fd3414df029ec1c03c5368466f7e0"
     },
     {
       "path": "acceptance/visual_contract.json",
@@ -81,23 +81,23 @@
     },
     {
       "path": "adaptive-execution-lab/test_policy.py",
-      "bytes": 3801,
-      "sha256": "b50172031f9635bd608e720f3a9a16934f52fe2c0e3d1af12bac5f475dcb1c19"
+      "bytes": 3825,
+      "sha256": "689eaffd16c6bde55cab86aa942675b6b6bf3fa4a964a7f7cc8cc62db535a8e0"
     },
     {
       "path": "agent/INPUTS.json",
-      "bytes": 2062,
-      "sha256": "40b322a4a5290b4d4f0c32ff49613c1424aaaf1c911547db30e08563bfa4befe"
+      "bytes": 2161,
+      "sha256": "83aeea873fb9d15b20988ebc6113954a43d463e669cca6333e5375d2084fe36c"
     },
     {
       "path": "agent/SKILLS.json",
-      "bytes": 2484,
-      "sha256": "4811ce6e805ec7327b823c53534ec830895fb2a47dddb0c8edf24c9a9b4a826d"
+      "bytes": 3147,
+      "sha256": "e0625b9892a193ede23f2de542fba7db8d27e4929d93c96930b6e967eee41ac4"
     },
     {
       "path": "agent/START_HERE.md",
-      "bytes": 2124,
-      "sha256": "577aa93368fa41befd310d201a19eb5993d2fdcad411dcb750138acf42736780"
+      "bytes": 2381,
+      "sha256": "d394398e41e466aa000af890504b8597aa64dcefa2e24bf65c310f976081da05"
     },
     {
       "path": "communication-lab/.gitignore",
@@ -297,7 +297,7 @@
     {
       "path": "communication-lab/tests/test_integration.py",
       "bytes": 8976,
-      "sha256": "3f601ac8ec34d0c546fe8beccadf01ddcdf7296964812df06444bd9e33c5ecdc"
+      "sha256": "22b5199100e0b905499de608c05acb7dfebc9157619063a3205d936f46e36909"
     },
     {
       "path": "communication-lab/tests/test_skill.py",
@@ -318,6 +318,31 @@
       "path": "communication-lab/tools/install.py",
       "bytes": 912,
       "sha256": "6f9ba3a8683ecb0df913484b1db038661ac3947ea1e071853327dd63330e0035"
+    },
+    {
+      "path": "continuity-lab/README.md",
+      "bytes": 760,
+      "sha256": "ad01aaad239738a2e3864d529f58b90673b47dc7cc91a8b01995162edc792562"
+    },
+    {
+      "path": "continuity-lab/REVIEW.md",
+      "bytes": 1721,
+      "sha256": "1e5af6128ce8fbb5eadae3f67b0a066892f0d03dbf95763ef56ba5ed69c15e12"
+    },
+    {
+      "path": "continuity-lab/policy.py",
+      "bytes": 4556,
+      "sha256": "cd297a1c091830c29c59883ece52201d7c07935f8add38701d99d1a825428b9a"
+    },
+    {
+      "path": "continuity-lab/results.json",
+      "bytes": 1982,
+      "sha256": "350a0b033414422c2dab41cc89fb01592a774c01e13d131050b7bfc0916d2a74"
+    },
+    {
+      "path": "continuity-lab/test_policy.py",
+      "bytes": 4846,
+      "sha256": "286d8f94eedb1b4fbce40267b4dc52cb0b40b4c846cb1565715a0d72d035b285"
     },
     {
       "path": "enterprise-lab/README.md",
@@ -1248,6 +1273,16 @@
       "path": "referencia/test_profiles.py",
       "bytes": 2872,
       "sha256": "c6e46195767dd807bd3dcd4c04d3e944534898464ca1a6bc88ccf828dbd582fb"
+    },
+    {
+      "path": "skills/agent-task-continuity/SKILL.md",
+      "bytes": 3273,
+      "sha256": "04aa273e65509b8bffa6702bbb699e23760861000e6611e5fbac88bab5c66a58"
+    },
+    {
+      "path": "skills/agent-task-continuity/references/continuity.md",
+      "bytes": 1097,
+      "sha256": "88432cdf84356ff0622c65e1f9b3281682222b6981cf65e8646e763a27069180"
     },
     {
       "path": "skills/intelligent-model-routing/SKILL.md",

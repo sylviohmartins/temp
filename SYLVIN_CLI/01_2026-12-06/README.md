@@ -1,4 +1,4 @@
-# SylvIN CLI — rodada 01 · 06/12/2026 · revisão 1.10
+# SylvIN CLI — rodada 01 · 06/12/2026 · revisão 1.11
 
 **Execute [PROMPT_MESTRE_01.md](PROMPT_MESTRE_01.md).** Comece em [agent/START_HERE.md](agent/START_HERE.md). O mapa [agent/INPUTS.json](agent/INPUTS.json) identifica a base única congelada e os insumos operacionais. Preserve licenças, integridade, compatibilidade e segurança.
 
@@ -12,7 +12,7 @@
 | protocol-lab/ | Protocolo sequencial, idempotência e concorrência |
 | qualification-lab/ | Patch experimental, três ambientes, avaliador e resultados |
 | hosting/ | Implantação e fallback com fidelidade visual |
-| acceptance/ | 66 requisitos, 146 critérios mínimos, verificadores e testes |
+| acceptance/ | 66 requisitos, 152 critérios mínimos, verificadores e testes |
 | MANIFEST.json | Integridade do pacote |
 
 Use somente os arquivos pertinentes a cada fase. Os registros de origem, referências técnicas e resultados históricos ficam disponíveis para consulta sob demanda, sem tarefas de pesquisa ou reconstrução da origem. Não reexecute versões anteriores. Não confunda fixtures ou evidências parciais com homologação. CNABX permanece independente.
@@ -20,3 +20,5 @@ Use somente os arquivos pertinentes a cada fase. Os registros de origem, referê
 A capacidade de comunicação está em skills/persuasive-communication, registrada em agent/SKILLS.json. Consulte communication-lab/INTEGRATION.md somente na fase de instalação/validação; laboratório e dados não integram o contexto de operação.
 
 Roteamento e missões: seção 17.9, agent/SKILLS.json e adaptive-execution-lab/README.md. Execute python -B adaptive-execution-lab/test_policy.py; a prova local não homologa runtime ou execução distribuída. Preserve os critérios anteriores e valide os 11 adicionais no mesmo gate.
+
+Continuidade: seção 17.10, agent/SKILLS.json e continuity-lab/README.md. Execute python -B continuity-lab/test_policy.py; os seis critérios adicionais são parte dos mesmos gates. Provas locais não homologam runtime, ACL ou coordenação distribuída.

@@ -1,0 +1,3 @@
+# Continuidade — laboratório de referência
+
+Execute python -B continuity-lab/test_policy.py. Usa Python/Git e repositórios temporários locais; não chama modelos nem publica em remotos externos. Valida JSON estrito, paths, completude, vínculo de evidência a plano/commit, fencing sintético, confirmação remota, histórico de commits e transferência por clone. O mapa aprovado de commits/paths e a ACL são fixtures, não autorizações autenticadas. Não fornece secret scanner, store distribuído ou CLI final; o produto deve integrar o mecanismo existente e verificar todos os efeitos. Não instale nem execute o protótipo original como motor concorrente. Consulte REVIEW.md sob demanda. Git incremental permanece baseline para tarefas simples.

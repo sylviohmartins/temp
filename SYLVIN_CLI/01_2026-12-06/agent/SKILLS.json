@@ -89,6 +89,33 @@
         "readback",
         "independent_review"
       ]
+    },
+    {
+      "name": "agent-task-continuity",
+      "path": "skills/agent-task-continuity/SKILL.md",
+      "version": "0.1.1",
+      "phases": {
+        "checkpoint_work": "checkpoint",
+        "resume_work": "resume",
+        "handoff_work": "handoff",
+        "interrupted_work": "reconcile"
+      },
+      "excluded_phases": [
+        "trivial_task",
+        "send",
+        "publish",
+        "close"
+      ],
+      "authority": "continuity_only",
+      "resources": "on_demand",
+      "external_gates": [
+        "acl",
+        "fencing",
+        "repository_policy",
+        "action_approval",
+        "readback",
+        "independent_review"
+      ]
     }
   ],
   "integration": "Discover equivalent registered capability by name, version and content; do not install duplicates. Resolve project-specific skill discovery in authorized runtime. Existing engineering skills and gates stay authoritative; no runtime-specific paths in frozen base."

@@ -39,11 +39,11 @@ class Integration(unittest.TestCase):
  def test_catalog(self):
   root=Path(__file__).resolve().parents[1];reg=json.loads((root/"agent/SKILLS.json").read_text())["skills"]
   self.assertEqual(len({x["name"] for x in reg}),len(reg))
-  self.assertEqual({x["name"] for x in reg},{"persuasive-communication","intelligent-model-routing","mission-control"})
+  self.assertEqual({x["name"] for x in reg},{"persuasive-communication","intelligent-model-routing","mission-control","agent-task-continuity"})
   for x in reg:
    self.assertTrue((root/x["path"]).is_file())
    self.assertEqual(set(x["phases"])&set(x["excluded_phases"]),set())
  def test_contract(self):
   root=Path(__file__).resolve().parents[1];c=json.loads((root/"acceptance/minimum_contract.json").read_text())
-  self.assertEqual(len(c["requirements"]),66);self.assertEqual(sum(len(q["criteria"]) for q in c["requirements"]),146)
+  self.assertEqual(len(c["requirements"]),66);self.assertEqual(sum(len(q["criteria"]) for q in c["requirements"]),152)
 if __name__=="__main__":unittest.main()
