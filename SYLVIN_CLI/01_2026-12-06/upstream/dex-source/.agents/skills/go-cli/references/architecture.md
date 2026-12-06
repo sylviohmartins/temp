@@ -6,7 +6,8 @@
 | --- | --- |
 | Comando | Argumentos, opções, ajuda e entrada da execução. |
 | Orquestração | Coordenação de pré-requisitos, interação, etapas e resultado. |
-| Serviço | Regras e operações independentes da interface de linha de comando. |
+| Capacidade | Regras, validações, coordenação e resultados independentes das modalidades de interação. |
+| TUI | Navegação, estado, eventos e apresentação das capacidades. |
 | Provider | Comunicação e tradução de contratos externos. |
 | Domínio compartilhado | Contratos e operações comuns entre consumidores do mesmo domínio. |
 | Mecanismos técnicos | Capacidades independentes de domínio, como arquivos, streams e compactação. |
@@ -22,14 +23,16 @@ internal/
 ├── commands/
 │   └── app/
 │       ├── command.go
-│       ├── shared/
 │       └── deploy/
 │           ├── command.go
 │           ├── options.go
 │           ├── preflight.go
 │           ├── run.go
-│           ├── output.go
-│           └── service/
+│           └── output.go
+├── features/
+│   └── app/
+│       └── deploy/
+├── tui/
 ├── providers/
 ├── shared/
 └── core/
@@ -45,13 +48,15 @@ internal/
 | prompt.go | Interação assistida. |
 | plan.go | Planejamento dos efeitos. |
 | apply.go | Aplicação das alterações planejadas. |
-| service/ | Lógica operacional independente da CLI. |
+| Pacote da capacidade | Lógica operacional independente da interface. |
 
 Não crie arquivos ou diretórios apenas para reproduzir essa estrutura.
 
 ## Dependências e reutilização
 
-- Mantenha serviços e providers independentes de Cobra e da apresentação.
+- Mantenha capacidades e providers independentes de Cobra, Huh e bibliotecas de apresentação. Interfaces convertem entradas em contratos tipados e consomem resultados; não repetem regras, autorizações ou auditoria.
+- A TUI usa diretamente capacidades compartilhadas, sem executar comandos ou interpretar stdout; utilize um único ciclo operacional e preserve os adaptadores existentes durante migrações.
+- Siga a referência de [TUI](tui.md) para composição visual e eventos.
 - Realize a composição das dependências em pontos explícitos.
 - Não importe outro comando para reutilizar suas regras de negócio.
 - Compartilhe contratos no menor escopo que represente sua responsabilidade: comando, namespace ou domínio transversal.

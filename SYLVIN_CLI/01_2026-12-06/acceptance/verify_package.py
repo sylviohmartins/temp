@@ -12,8 +12,10 @@ for name in sorted(set(actual)&set(expected)):
     if len(b)!=e["bytes"] or hashlib.sha256(b).hexdigest()!=e["sha256"]:errors.append("hash/size: "+name)
 s=(root/"PROMPT_MESTRE_01.md").read_text()
 ids=re.findall(r"^\| (R\d\d) \|",s,re.M)
-if ids!=[f"R{i:02}" for i in range(1,60)]:errors.append("requirements mismatch")
-for rel in ["upstream/dex.bundle","upstream/dex-source/go.mod","upstream/dex-source/docs/.vitepress/config.mts","referencia/overview.html","referencia/preview-dark.png","referencia/preview-light.png","referencia/preview-mobile.png","laboratorio/lab.py","agent/START_HERE.md","enterprise-lab/repositories/payments.bundle","enterprise-lab/repositories/orders.bundle","enterprise-lab/evaluate.py","enterprise-lab/evidence/reference-baseline/results.json"]:
+if ids!=[f"R{i:02}" for i in range(1,63)]:errors.append("requirements mismatch")
+for rel in ["upstream/SELECTION.json","upstream/dex-source/go.mod","upstream/dex-source/docs/.vitepress/config.mts","referencia/overview.html","referencia/preview-dark.png","referencia/preview-light.png","referencia/preview-mobile.png","laboratorio/lab.py","agent/START_HERE.md","enterprise-lab/repositories/payments.bundle","enterprise-lab/repositories/orders.bundle","enterprise-lab/evaluate.py","enterprise-lab/evidence/reference-baseline/results.json","knowledge/AI_MASTERY_DECISIONS.md","acceptance/check_decisions.py"]:
     if rel not in actual:errors.append("missing "+rel)
+if (root/"upstream/dex.bundle").exists() or (root/"archive").exists():errors.append("obsolete DEX or prompt archive present")
+if json.loads((root/"upstream/SELECTION.json").read_text()).get("commit")!="ad97cb577894a37eb9adfe5ef418b7b4fda33758":errors.append("wrong DEX selection")
 print(json.dumps({"scope":"package integrity only","files":len(expected),"requirements":len(ids),"errors":errors},ensure_ascii=False,indent=2))
 sys.exit(bool(errors))

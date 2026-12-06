@@ -32,3 +32,7 @@ Teste efeitos observáveis e resultados, incluindo situações em que nenhum efe
 ## CLIs
 
 Considere argumentos, opções, ajuda, códigos de saída, saídas humanas e estruturadas, modos interativos e não interativos, prévia, confirmação, efeitos autorizados, cancelamento e redirecionamento. Verifique os contratos realmente oferecidos pela aplicação.
+
+## TUI
+
+Teste as regras nas capacidades compartilhadas e os adapters pela equivalência de entradas e resultados. Nas páginas, valide transições de estado, roteamento de eventos, foco, atalhos, dimensões em células, estados de erro e cancelamento, descarte de eventos obsoletos e sanitização de dados. Use mensagens determinísticas e dependências controladas; complemente com sessões PTY para inicialização, restauração do terminal e fluxos reais. Verifique fronteiras arquiteturais com casos permitidos e proibidos, sem criar pacotes de produção artificiais.

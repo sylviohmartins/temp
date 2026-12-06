@@ -362,6 +362,85 @@ func TestCatalogRejectsLegacySchemas(t *testing.T) {
 	}
 }
 
+func TestEnforcesInteractionBoundaries(t *testing.T) {
+	// Cenário: Verifica as fronteiras entre interfaces e capacidades sem exigir diretórios vazios
+
+	for _, root := range []string{"..", "../../main.go", "../../cmd", "../../schemas"} {
+		err := walkReportedImports(t, root, func(path, name string) {
+			if strings.HasSuffix(path, "_test.go") {
+				return
+			}
+
+			source := strings.TrimPrefix(filepath.ToSlash(filepath.Dir(path)), "../")
+			if forbiddenInteractionImport(source, name) {
+				t.Errorf("%s não deve importar %q: responsabilidade fora de sua fronteira", path, name)
+			}
+		})
+		if err != nil {
+			t.Fatal(err)
+		}
+	}
+}
+
+func TestInteractionBoundaryRules(t *testing.T) {
+	// Cenário: Distingue dependências permitidas e proibidas na arquitetura compartilhada
+
+	cases := []struct {
+		name      string
+		source    string
+		imported  string
+		forbidden bool
+	}{
+		{"command-feature", "commands/logs/search", "dex/internal/features/logs/search", false},
+		{"console-tui", "commands/console", "dex/internal/tui", false},
+		{"command-tui", "commands/logs/search", "dex/internal/tui", true},
+		{"console-page", "commands/console", "dex/internal/tui/pages/logs", true},
+		{"nested-console-tui", "commands/console/other", "dex/internal/tui", true},
+		{"main-tui", "..", "dex/internal/tui", true},
+		{"core-feature", "core/operation", "dex/internal/features/logs/search", true},
+		{"shared-feature", "shared/inventory", "dex/internal/features/logs/search", true},
+		{"provider-feature", "providers/sshfs", "dex/internal/features/logs/search", true},
+		{"feature-feature", "features/logs/search", "dex/internal/features/logs/shared", false},
+		{"feature-core", "features/logs/search", "dex/internal/core/files", false},
+		{"feature-shared", "features/logs/search", "dex/internal/shared/inventory", false},
+		{"feature-provider", "features/logs/search", "dex/internal/providers/remote", false},
+		{"feature-stdlib", "features/logs/search", "context", false},
+		{"feature-command", "features/logs/search", "dex/internal/commands/logs", true},
+		{"feature-tui", "features/logs/search", "dex/internal/tui/pages/logs", true},
+		{"feature-ui", "features/logs/search", "dex/internal/core/ui", true},
+		{"feature-output", "features/logs/search", "dex/internal/core/output", true},
+		{"feature-cobra", "features/logs/search", "github.com/spf13/cobra", true},
+		{"feature-pflag", "features/logs/search", "github.com/spf13/pflag", true},
+		{"feature-huh", "features/logs/search", "charm.land/huh/v2", true},
+		{"feature-bubbletea", "features/logs/search", "charm.land/bubbletea/v2", true},
+		{"feature-bubbles", "features/logs/search", "charm.land/bubbles/v2/textinput", true},
+		{"feature-lipgloss", "features/logs/search", "charm.land/lipgloss/v2", true},
+		{"feature-legacy-bubbletea", "features/logs/search", "github.com/charmbracelet/bubbletea", true},
+		{"feature-tools", "features/logs/search", "dex/internal/tools/testreport", true},
+		{"tui-page", "tui", "dex/internal/tui/pages/logs", false},
+		{"tui-feature", "tui/pages/logs", "dex/internal/features/logs/search", false},
+		{"tui-ui", "tui", "dex/internal/core/ui", false},
+		{"tui-output", "tui", "dex/internal/core/output", false},
+		{"tui-shared", "tui", "dex/internal/shared/inventory", false},
+		{"tui-bubbletea", "tui", "charm.land/bubbletea/v2", false},
+		{"tui-command", "tui", "dex/internal/commands/logs/search", true},
+		{"tui-provider", "tui", "dex/internal/providers/sshfs", true},
+		{"tui-config", "tui", "dex/internal/core/config", true},
+		{"tui-audit", "tui", "dex/internal/core/audit", true},
+		{"tui-cobra", "tui", "github.com/spf13/cobra", true},
+		{"tui-pflag", "tui", "github.com/spf13/pflag", true},
+		{"tui-tools", "tui", "dex/internal/tools/testreport", true},
+		{"similar-prefix", "features/logs/search", "charm.land/huh-example", false},
+	}
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			if got := forbiddenInteractionImport(tc.source, tc.imported); got != tc.forbidden {
+				t.Errorf("importação %s → %s: proibida=%t, esperado=%t", tc.source, tc.imported, got, tc.forbidden)
+			}
+		})
+	}
+}
+
 func walkReportedImports(t *testing.T, root string, visit func(path, name string)) error {
 	t.Helper()
 
@@ -411,8 +490,81 @@ func forbiddenDomainImport(root, path, name string) bool {
 		(strings.HasPrefix(root, "../shared/inventory") && strings.HasPrefix(name, "dex/internal/") &&
 			(filepath.ToSlash(path) != "../shared/inventory/v5/load.go" || name != "dex/internal/core/files")) ||
 		strings.HasPrefix(name, "dex/internal/core/ui") ||
-		name == "github.com/spf13/cobra" ||
-		strings.HasPrefix(name, "charm.land/huh")
+		inPackage(name, "dex/internal/tui") ||
+		isPresentationImport(name)
+}
+
+func forbiddenInteractionImport(source, imported string) bool {
+	switch {
+	case inPackage(source, "features"):
+		return forbiddenFeatureImport(imported)
+	case inPackage(source, "tui"):
+		return forbiddenTUIImport(imported)
+	case inPackage(imported, "dex/internal/tui"):
+		return source != "commands/console" || imported != "dex/internal/tui"
+	case inPackage(imported, "dex/internal/features"):
+		return !inPackage(source, "commands")
+	default:
+		return false
+	}
+}
+
+func forbiddenFeatureImport(imported string) bool {
+	if isPresentationImport(imported) {
+		return true
+	}
+
+	if !inPackage(imported, "dex/internal") {
+		return false
+	}
+
+	if inPackage(imported, "dex/internal/core") {
+		return inPackage(imported, "dex/internal/core/ui") ||
+			inPackage(imported, "dex/internal/core/output")
+	}
+
+	return !inPackage(imported, "dex/internal/features") &&
+		!inPackage(imported, "dex/internal/shared") &&
+		!inPackage(imported, "dex/internal/providers")
+}
+
+func forbiddenTUIImport(imported string) bool {
+	if inPackage(imported, "github.com/spf13/cobra") || inPackage(imported, "github.com/spf13/pflag") {
+		return true
+	}
+
+	if !inPackage(imported, "dex/internal") {
+		return false
+	}
+
+	if inPackage(imported, "dex/internal/core") {
+		return inPackage(imported, "dex/internal/core/config") ||
+			inPackage(imported, "dex/internal/core/audit")
+	}
+
+	return !inPackage(imported, "dex/internal/tui") &&
+		!inPackage(imported, "dex/internal/features") &&
+		!inPackage(imported, "dex/internal/shared")
+}
+
+func isPresentationImport(imported string) bool {
+	if inPackage(imported, "github.com/spf13/cobra") || inPackage(imported, "github.com/spf13/pflag") {
+		return true
+	}
+
+	for _, prefix := range []string{"charm.land/", "github.com/charmbracelet/"} {
+		for _, name := range []string{"huh", "bubbletea", "bubbles", "lipgloss"} {
+			if inPackage(imported, prefix+name) {
+				return true
+			}
+		}
+	}
+
+	return false
+}
+
+func inPackage(name, root string) bool {
+	return name == root || strings.HasPrefix(name, root+"/")
 }
 
 func forbiddenConfigImport(root, name string) bool {

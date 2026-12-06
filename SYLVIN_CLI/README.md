@@ -2,10 +2,10 @@
 
 **Próximo a executar: [Rodada 01 — 06/12/2026](01_2026-12-06/README.md)**
 
-[Baixar pacote único v1.4 (ZIP)](SylvIN_CLI_01_v1_4.zip) · [Prompt Mestre 01](01_2026-12-06/PROMPT_MESTRE_01.md)
+[Baixar pacote único v1.5 (ZIP)](SylvIN_CLI_01_v1_5.zip) · [Prompt Mestre 01](01_2026-12-06/PROMPT_MESTRE_01.md)
 
 | Rodada | Data | Revisão | Estado |
 |---|---|---|---|
-| 01 | 06/12/2026 | 1.4 | A EXECUTAR |
+| 01 | 06/12/2026 | 1.5 | A EXECUTAR |
 
-Uma rodada ainda não executada recebe complementos; após execução, novas tarefas formam a próxima rodada numerada. O pacote inclui fonte/histórico DEX autorizado, design, perfis, laboratórios e critérios de aceite. CNABX é independente. TEMP é público neste momento; não incluir segredos ou dados corporativos.
+Base DEX única ad97cb5, 62 requisitos, laboratório empresarial e AI Mastery. Revisões antigas preservadas no histórico Git, não na pasta ativa. Nova rodada somente depois de execução. CNABX independente. Não incluir segredos ou dados corporativos.

@@ -34,6 +34,7 @@ Projete CLIs previsíveis, seguras, descobríveis e adequadas tanto à interaç�
 | Integrações e capacidades externas | [providers.md](references/providers.md) |
 | Configuração, contexto e políticas | [configuration.md](references/configuration.md) |
 | Apresentação, interação e automação | [terminal.md](references/terminal.md) |
+| TUI, App Shell, estado e eventos | [tui.md](references/tui.md) |
 | Redação e mensagens | [editorial.md](references/editorial.md) |
 | Exemplos de experiências completas | [examples.md](references/examples.md) |
 

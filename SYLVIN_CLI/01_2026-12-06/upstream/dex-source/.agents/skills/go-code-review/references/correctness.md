@@ -34,6 +34,8 @@ Em CLIs, considere ajuda, códigos de saída, interação, prévia, confirmaçã
 
 Verifique coesão, dependências e fronteiras estabelecidas pelo projeto. Identifique abstrações que introduzem complexidade sem benefício demonstrável. Diferencie violações arquiteturais de alternativas igualmente válidas. Evite propor refactorings fora do escopo apenas por uniformidade estética.
 
+Ao revisar interfaces de terminal, confirme que as modalidades consomem as mesmas capacidades e não contornam autorização, validação ou auditoria. Investigue bloqueio do loop de eventos, efeitos durante renderização, cancelamento incompleto, mensagens obsoletas e estado sensível compartilhado indevidamente.
+
 ## Legibilidade e manutenção
 
 - Revise a ordem de tipos, constantes, variáveis, funções e métodos segundo a convenção do projeto, inclusive exportados antes de privados quando exigido. Preserve inicialização, comentários, diretivas e a organização própria de testes.

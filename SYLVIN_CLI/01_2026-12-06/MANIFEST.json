@@ -1,28 +1,43 @@
 {
   "round": "01",
-  "revision": "1.4",
+  "revision": "1.5",
   "date": "2026-12-06",
-  "scope": "authorized DEX + synthetic enterprise onboarding lab; not corporate deployment",
+  "scope": "single authorized DEX snapshot and synthetic labs; not deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 152725,
-      "sha256": "873a3b9a502fbc1c995476159729b85b9d581616f283df64cce110410d71c781"
+      "bytes": 156272,
+      "sha256": "aae72ab10a49f8db5b426a43f53383621d2c7a9f354794bb430b483f4a421fac"
     },
     {
       "path": "README.md",
-      "bytes": 2504,
-      "sha256": "21bc495b015ed7a199fdeabf05be79f3940ac3d17a5bd247fd1831fe5f231659"
+      "bytes": 1611,
+      "sha256": "dddabc0a6c2370d5101e020dfa22e21ad7a342be52707619662f15ffb829941e"
     },
     {
       "path": "acceptance/README.md",
-      "bytes": 770,
-      "sha256": "4447f79f0e3e8b5eb101bd43e63356b686c0d8acb7377bad4e2f3ceeb6fe2398"
+      "bytes": 1275,
+      "sha256": "e58795dc7f2cba019243c71b51a9c1bfcb764a2448cb82430eb4be90349a13f5"
+    },
+    {
+      "path": "acceptance/check_decisions.py",
+      "bytes": 3768,
+      "sha256": "4929db5cbcd4cb509548650d833f5f50485ee1fdb0bb2bcb87c388bf218ebbd9"
+    },
+    {
+      "path": "acceptance/decision_gate_results.json",
+      "bytes": 221,
+      "sha256": "f57ee245e44a128f0339768b3a6a2f7a95e3bf6891e136add316f0d53ef6bf98"
+    },
+    {
+      "path": "acceptance/test_decisions.py",
+      "bytes": 2619,
+      "sha256": "51fd18dd19dc084267add982ba10f46224b573e781ff3b48b74d8fab18184b96"
     },
     {
       "path": "acceptance/verify_package.py",
-      "bytes": 1542,
-      "sha256": "95c239abf92702e93e60b8e0d6b8af22fe2d6cead4138cc57dc44c7d6065d1e7"
+      "bytes": 1895,
+      "sha256": "d926d6cd134c8d753b2743954bc6b85a26344492ef8e2f715158bb77a2ec20c0"
     },
     {
       "path": "acceptance/visual_contract.json",
@@ -31,23 +46,8 @@
     },
     {
       "path": "agent/START_HERE.md",
-      "bytes": 1890,
-      "sha256": "e1ec5b23ac9092f963ae1d9aa9bc2bf5f6d2b473517ef30ee6708603b60d09e5"
-    },
-    {
-      "path": "archive/BASELINE_v1_2.zip",
-      "bytes": 1081451,
-      "sha256": "9236a3cd49a3458442f8ce007c5d1f97dc8b25944bdaa9f59030161df3021400"
-    },
-    {
-      "path": "archive/PROMPT_v1_2.md",
-      "bytes": 134130,
-      "sha256": "3bbbc22fb6509875d050202bd0534d0ead15591e66cad2f55589b8a34e9b0b1b"
-    },
-    {
-      "path": "archive/historico_laboratorio_v1_1.zip",
-      "bytes": 329799,
-      "sha256": "b6a877f9241b95f41aef0321b254c70d8a1fd37073dcf4a96f505f93b63c07f0"
+      "bytes": 1657,
+      "sha256": "b9257d9d32b73dc9da37fdc0e0f05df2edcb97f530a9429ebde68040b46d7d0b"
     },
     {
       "path": "enterprise-lab/README.md",
@@ -406,8 +406,13 @@
     },
     {
       "path": "hosting/PAGES.md",
-      "bytes": 1804,
-      "sha256": "6917dec80f9ca5438e77dbdbaed61b478cf4ad7c2854ad0914e3873e253dfca5"
+      "bytes": 1811,
+      "sha256": "ab154164ac9724adbc4075d148d164eed5ae0126b35472d3178c12634058cd1e"
+    },
+    {
+      "path": "knowledge/AI_MASTERY_DECISIONS.md",
+      "bytes": 2663,
+      "sha256": "95e49a17a0df30173bb0eab3950c6fc423dc33d65aa23b6061db46081ad5c86a"
     },
     {
       "path": "laboratorio/README.md",
@@ -676,8 +681,8 @@
     },
     {
       "path": "referencia/DEX_BASELINE.md",
-      "bytes": 3730,
-      "sha256": "cf7f480e6f9d82669f38b230bd5135ac69b3ff91bfc1bc4e158612630ee4ac85"
+      "bytes": 3875,
+      "sha256": "c2027421fb0564b2e21094d6134b1cb15eb0b4eb204ae2f7b9fcf732372ca16d"
     },
     {
       "path": "referencia/NAMING.md",
@@ -836,8 +841,13 @@
     },
     {
       "path": "upstream/PROVENANCE.md",
-      "bytes": 1860,
-      "sha256": "9987679c629c51230be84c82d13d280c2e1444f51cde59a57fb5675808ecab6d"
+      "bytes": 1642,
+      "sha256": "022018aafc4cefef40505deee209da213bf16685acb1b140d89080a947f3d6ec"
+    },
+    {
+      "path": "upstream/SELECTION.json",
+      "bytes": 545,
+      "sha256": "1d8eb3c3d26bc288565f956adf906939445cfe505e4195e3123df8190c4ddec4"
     },
     {
       "path": "upstream/dex-source/.agents/skills/gitlab-workflow/SKILL.md",
@@ -916,13 +926,13 @@
     },
     {
       "path": "upstream/dex-source/.agents/skills/go-cli/SKILL.md",
-      "bytes": 2389,
-      "sha256": "17f13b6e79b7ed78114940c1e2305d2ea93c6f451a17dec169b56ffd9e020178"
+      "bytes": 2456,
+      "sha256": "75b1d4493b4321642256a900e88ac16b0cf1ffcd0cee700d2500ee5fbe81deba"
     },
     {
       "path": "upstream/dex-source/.agents/skills/go-cli/references/architecture.md",
-      "bytes": 2835,
-      "sha256": "1c2f2e3c05fc77f6c591995ccdebf12cd3e4f354704ad773b598cb3704cfa2a9"
+      "bytes": 3385,
+      "sha256": "ce9af21a2b6bc283b10498fa4063e5799fb8defa780a7b01fbf9f26c6c9bdc62"
     },
     {
       "path": "upstream/dex-source/.agents/skills/go-cli/references/commands.md",
@@ -955,14 +965,19 @@
       "sha256": "ccfc158b4e109bd15773fd0f7330962a1b601a6f8c798a5a4e1f7eda34f6949d"
     },
     {
+      "path": "upstream/dex-source/.agents/skills/go-cli/references/tui.md",
+      "bytes": 3770,
+      "sha256": "fb7756bf77495e265268fc12b6f5c8325a912f5dd8750f53db4209cb99a100c4"
+    },
+    {
       "path": "upstream/dex-source/.agents/skills/go-code-review/SKILL.md",
       "bytes": 1885,
       "sha256": "50556a148f66309e7ceea9f15b5a6cf8e8e1128569b3f2a7274bbe374ca62bb3"
     },
     {
       "path": "upstream/dex-source/.agents/skills/go-code-review/references/correctness.md",
-      "bytes": 3388,
-      "sha256": "a143a87f29d3d3c19113deb87f0caf1ac7197a8e2680aaa86f9e3c5a83d857d4"
+      "bytes": 3706,
+      "sha256": "932c31591cabb327817cdb1c95b55c1cbdd14f98eac217523ec7831196d84748"
     },
     {
       "path": "upstream/dex-source/.agents/skills/go-code-review/references/findings.md",
@@ -991,8 +1006,8 @@
     },
     {
       "path": "upstream/dex-source/.agents/skills/go-practices/references/idioms.md",
-      "bytes": 3127,
-      "sha256": "4dc8dd12f57d53df9c8a16aa20f8758f4a1081f7b21fc1cad945895352de782f"
+      "bytes": 3266,
+      "sha256": "058ffdcbef02753d032fa4f53453f3b7da6454232671a3ccf46da79b568dee90"
     },
     {
       "path": "upstream/dex-source/.agents/skills/go-practices/references/tooling.md",
@@ -1026,8 +1041,8 @@
     },
     {
       "path": "upstream/dex-source/.agents/skills/go-testing/references/strategy.md",
-      "bytes": 1677,
-      "sha256": "50e147446abaa0bd0faaae02f8bb696c8307b792892ad22db6f733ae4a90f076"
+      "bytes": 2254,
+      "sha256": "5c8152b2605866e04c19a42701cd54ace96036a5698e7bfd0a4347b5944e5a23"
     },
     {
       "path": "upstream/dex-source/.agents/skills/go-testing/references/verification.md",
@@ -1201,13 +1216,13 @@
     },
     {
       "path": "upstream/dex-source/AGENTS.md",
-      "bytes": 24950,
-      "sha256": "6f2a6afa9c58a10ab779d405f47d577afad2edd810c17c98510e3e719bad259e"
+      "bytes": 26090,
+      "sha256": "659ddb40b8d198701233affc20ab8ed1866c1574743436410b49afdc1420e13a"
     },
     {
       "path": "upstream/dex-source/README.md",
-      "bytes": 42832,
-      "sha256": "98d428681347b54277632b8c7d5838e9eefa3b3c54140c18b8e255cd8e51317b"
+      "bytes": 45498,
+      "sha256": "a19cb51671b9e3b8fea35c462d5b684be87d92b4d70f0e7cae2e6285c869d67b"
     },
     {
       "path": "upstream/dex-source/VERSION",
@@ -1536,8 +1551,8 @@
     },
     {
       "path": "upstream/dex-source/internal/commands/architecture_test.go",
-      "bytes": 17342,
-      "sha256": "f4555b6704ac82faa0f61c749bef341ef6138cfc43dbd7c2f26eaea9c0bc7087"
+      "bytes": 23440,
+      "sha256": "d3a3d69ed98bcede8dc76075000013e3e4c2ce642ba6e5e1072d4f5aca6bf72e"
     },
     {
       "path": "upstream/dex-source/internal/commands/config/command.go",
@@ -4293,16 +4308,6 @@
       "path": "upstream/dex-source/tests/integration/terminal_linux_test.go",
       "bytes": 11936,
       "sha256": "b459f316b53a07259b32a5fb78af193a4e4407eb7bc383e1b7aae6f6224162d9"
-    },
-    {
-      "path": "upstream/dex.bundle",
-      "bytes": 2184232,
-      "sha256": "5e512e1dda835c898b146a4def44292a280959c0c77445e448b50a0c0f721fac"
-    },
-    {
-      "path": "upstream/refs.txt",
-      "bytes": 776,
-      "sha256": "4b681ba88d68e0ddf391fac4a46ae37b1af496407366b9249b28b36be3301ba4"
     }
   ]
 }

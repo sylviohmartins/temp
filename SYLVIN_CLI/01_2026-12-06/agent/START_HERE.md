@@ -1,19 +1,14 @@
 # Entrada única — Devin Desktop
+Extraia este pacote em workspace privado autorizado. Selecione o modelo/effort informado pelo usuário, verificando o rótulo efetivo na interface. Leia README.md, PROMPT_MESTRE_01.md e knowledge/AI_MASTERY_DECISIONS.md. Não leia todo o snapshot ou os resultados sintéticos de uma vez; use o índice e contexto por tarefa.
 
-Extraia o ZIP em workspace privado autorizado. Selecione no Devin Desktop o modelo/effort desejados pelo usuário (Claude Opus 5.5 Medium conforme informado; confira o rótulo real na interface). Anexe o ZIP ou a pasta extraída e use a instrução:
+> Execute integralmente o PROMPT_MESTRE_01.md. Use exclusivamente upstream/dex-source/ (commit ad97cb5, seleção encerrada) como base DEX. Valide o manifesto, preserve o design SylvIN, aplique Untangle Codebase e Impeccable e descubra o Brain real. Execute o onboarding empresarial sintético contra o CLI candidato. Organize especialistas A–F, com subagentes reais se disponíveis ou subseções rotuladas. Decida e valide individualmente todos os R01–R62 e subcritérios, inclusive propostas recusadas; registre razão, alternativa, evidência e consequência. Entregue implementação, testes, correções e revalidação. Não altere CNABX.
 
-> Execute integralmente o PROMPT_MESTRE_01.md deste pacote. Leia README.md, valide o manifesto e use o DEX empacotado como base de implementação autorizada para SylvIN CLI. Descubra o Brain e o ambiente efetivos; preserve o design de referencia/overview.html e as capturas. Utilize explicitamente Untangle Codebase e Impeccable conforme o prompt. Implemente, teste, corrija e revalide cada requisito R01–R59. Não execute prompts históricos nem altere CNABX. Entregue código, documentação, evidências e status reais; não apenas um plano. Preserve segurança, permissões e aprovações.
-
-Comandos iniciais (pasta extraída):
-
-```bash
-python acceptance/verify_package.py
-git clone --no-single-branch -b main upstream/dex.bundle ../sylvin-workspace
-git -C ../sylvin-workspace fsck --full
-git -C ../sylvin-workspace rev-parse HEAD
-git -C ../sylvin-workspace remote -v
-```
-
-O origin aponta ao bundle local. Configure destino novo/Brain autorizado apenas após discovery. Nunca faça push ao DEX original. Preserve referência do commit original. Execute baseline antes de modificar. Se reiniciar, leia manifesto de execução persistido e revalide versões. Histórico e fixtures não alteram escopo. Se acesso/integração/deploy estiver bloqueado, execute frentes independentes e registre pendência. Não envie dados classificados fora do perímetro autorizado.
-
-Antes de adaptar a investigação corporativa, execute o laboratório enterprise-lab/ (seção 17.1). Importe dois repos independentes no CLI candidato e valide contra o avaliador; não use o adaptador de referência como produto.
+Comandos iniciais:
+~~~sh
+python -B acceptance/verify_package.py
+python -B acceptance/test_decisions.py
+cp -R upstream/dex-source ../sylvin-workspace
+# Em workspace novo autorizado, inicialize Git ou integre ao Brain real após discovery.
+python -B enterprise-lab/evaluate.py --output /tmp/sylvin-reference
+~~~
+Valide baseline do snapshot e registre proveniência. Não faça fetch de outras branches DEX. Não substitua CLI pelo adaptador de referência. Execute as verificações contra o candidato efetivo. Use acceptance/check_decisions.py <plano.json> <relatorio.json> no fechamento. Segurança, autorizações e gates do prompt prevalecem.

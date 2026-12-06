@@ -58,7 +58,7 @@ Siga o README e as fronteiras verificadas por `internal/commands/architecture_te
 - Organize comandos em `internal/commands/<namespace>/<command>/`, com `New() *cobra.Command` e registro pelo namespace correspondente.
 - Mantenha na raiz dos namespaces somente `command.go` entre arquivos de produção, os testes e diretórios de comandos e `shared/`.
 - Utilize Cobra para argumentos, opções, ajuda e composição dos comandos. Não implemente parsers ou renderizadores de ajuda paralelos.
-- Introduza `options.go`, `preflight.go`, `run.go`, `output.go`, `prompt.go`, `plan.go`, `apply.go` e `service/` conforme as responsabilidades efetivas.
+- Introduza `options.go`, `preflight.go`, `run.go`, `output.go`, `prompt.go`, `plan.go` e `apply.go` conforme as responsabilidades efetivas. Preserve `service/` legado até a migração autorizada; novas capacidades compartilháveis pertencem a `internal/features/`.
 - Preserve a validação de entradas antes dos pré-requisitos operacionais. Os comandos de logs mantêm `preflight.go`.
 - Reserve `run.go` para orquestração do comando; nomeie arquivos de serviço por responsabilidade.
 - Utilize nomes de pacotes correspondentes aos diretórios e preserve dependências acíclicas.
@@ -70,12 +70,14 @@ Siga o README e as fronteiras verificadas por `internal/commands/architecture_te
 | Local | Responsabilidade |
 | --- | --- |
 | `internal/commands/kit/` | Integrações compartilhadas com Cobra, sem carregar inventário ou estado ativo. |
-| `internal/commands/<namespace>/shared/` | Contratos e operações comuns ao namespace. |
+| `internal/commands/<namespace>/shared/` | Adaptadores comuns à CLI e contratos/serviços legados em transição. |
+| `internal/features/<namespace>/<capacidade>/` | Capacidades operacionais, validação semântica e contratos tipados independentes de interface. |
+| `internal/tui/` | Sessão, App Shell, navegação, páginas e apresentação, sem regras de negócio. |
 | `internal/shared/` | Contratos de domínio compartilhados entre namespaces. |
 | `internal/core/` | Mecanismos técnicos independentes das operações de domínio e infraestrutura compartilhada existente. |
 | `internal/providers/` | Integrações concretas e contratos de comunicação externa. |
 
-Serviços e providers não dependem de Cobra, Huh ou apresentação. Providers recebem parâmetros técnicos, sem resolver inventários, contextos ou políticas de negócio. Preserve as fronteiras de importação verificadas pelos testes de arquitetura. Não importe outro comando para reutilizar suas operações nem introduza uma camada paralela de CLI.
+Siga as fronteiras do README e preserve as restrições específicas verificadas pelos testes de arquitetura. Features, serviços legados e providers não dependem de bibliotecas de apresentação. Somente `commands/console` inicializa a TUI; páginas não importam comandos, providers, carregadores de configuração ou escritores de auditoria. Providers recebem parâmetros técnicos, sem resolver inventários, contextos ou políticas de negócio. Não importe outro comando para reutilizar operações nem introduza uma camada paralela de CLI. Migre capacidades por entregas independentes, sem criar diretórios vazios ou alterar contratos públicos incidentalmente.
 
 ## Inventário e configuração
 
@@ -103,6 +105,7 @@ Siga a experiência de terminal definida no README e reutilize `internal/core/ui
 - Preserve códigos de saída e contratos JSON, CSV e Markdown, sem mensagens decorativas misturadas aos dados. `--json` não abre formulários; `--no-input` preserva o comportamento de ajuda quando nenhuma ação é selecionada.
 - Em `--verbose`, mantenha diagnósticos úteis e sanitizados, sem truncamento arbitrário nem exposição de segredos.
 - Não altere a identidade visual ou a apresentação de comandos não relacionados à tarefa.
+- Ao trabalhar na TUI, consulte [tui.md](.agents/skills/go-cli/references/tui.md). Reutilize a identidade semântica existente; mantenha renderização livre de I/O e operações, estado de página isolado, eventos canceláveis e dados não confiáveis sanitizados.
 
 ## Segurança e contratos operacionais
 
@@ -148,7 +151,7 @@ Consulte `internal/commands/logs/shared/`, os serviços e seus testes para os co
 
 Preserve o ciclo compartilhado em `internal/commands/lifecycle.go`.
 
-- Registre início e fim das operações abrangidas pelo mecanismo.
+- Registre início e fim das operações abrangidas pelo mecanismo. A evolução do ciclo para outras interfaces deve preservar uma única auditoria por operação, sem vincular a autorização à navegação ou à renderização.
 - Bloqueie a execução quando a auditoria inicial falhar.
 - Retorne erro quando a auditoria final falhar após sucesso operacional.
 - Preserve a causa original quando a operação já tiver falhado.

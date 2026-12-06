@@ -1,3 +1,5 @@
+> Evidência histórica da investigação anterior; seleção definitiva em ../upstream/SELECTION.json. Não executar novas buscas de branches.
+
 # DEX — evidências de referência (06/12/2026)
 
 Análise autorizada no PREDATORH300 via DCR. Clone privado mantido no dispositivo. Este documento contém apenas resumo técnico; nenhum código/ativo privado do DEX foi copiado para o pacote.

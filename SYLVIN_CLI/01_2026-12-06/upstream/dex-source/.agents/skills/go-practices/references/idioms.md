@@ -26,7 +26,7 @@
 
 ## Reutilização
 
-Diferencie consulta, validação, transformação e efeito pelos nomes e contratos. Compartilhe responsabilidades semanticamente coesas, no menor escopo adequado. Evite wrappers triviais, abstrações antecipadas e mudanças incompatíveis incidentais.
+Diferencie consulta, validação, transformação e efeito pelos nomes e contratos. Compartilhe responsabilidades semanticamente coesas, no menor escopo adequado. Quando houver múltiplas interfaces, mantenha contratos tipados na capacidade consumida; preserve o estado de interação nos adaptadores. Evite wrappers triviais, abstrações antecipadas e mudanças incompatíveis incidentais.
 
 ## Referências
 

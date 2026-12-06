@@ -31,22 +31,22 @@ Para configurar e utilizar a CLI, consulte o guia de [primeiro uso](docs/guide/g
 
 ## Arquitetura
 
-O Dex é organizado como uma aplicação modular em Go, distribuída em um único executável. A arquitetura separa a interface de linha de comando, a lógica das operações, os mecanismos compartilhados e as integrações externas.
+O Dex é organizado como uma aplicação modular em Go, distribuída em um único executável. A arquitetura separa as interfaces de interação das capacidades operacionais, dos mecanismos técnicos e das integrações externas.
 
-Os comandos coordenam a execução, resolvendo os parâmetros e o contexto necessário antes de delegar as operações aos serviços.
+A CLI por argumentos e a interação assistida utilizam Cobra e Huh. A arquitetura também prevê uma TUI (Terminal User Interface) com Bubble Tea. As modalidades traduzem entradas em contratos tipados, acionam as mesmas capacidades e apresentam resultados sem duplicar regras de negócio, validações, autorizações ou auditoria.
 
 ```mermaid
 flowchart TD
-    A["CLI"] --> B["Commands"]
-    B --> C["Services"]
-    B --> D["Core"]
-    B --> E["Shared"]
-    C --> D
-    C --> E
+    A["CLI / Interativo"] --> B["Commands"]
+    B --> C["Features"]
+    B --> T["TUI"]
+    T --> C
+    C --> D["Core"]
+    C --> E["Shared"]
     C --> F["Providers"]
 ```
 
-O diagrama representa as responsabilidades conceituais, não todas as dependências entre pacotes. Essa separação favorece a reutilização de código, o isolamento das integrações e a execução de testes independentes da interface de linha de comando.
+O diagrama representa a arquitetura aprovada para evolução incremental, não a disponibilidade de todas as interfaces ou a migração concluída dos serviços existentes. Somente o comando de entrada do console pode inicializar a TUI; ela não depende dos comandos Cobra. As capacidades não dependem de apresentação. A separação favorece a reutilização, o isolamento das integrações e os testes independentes da interface.
 
 ### Estrutura do projeto
 
@@ -56,7 +56,9 @@ O código-fonte está organizado por responsabilidade, separando as operações 
 .
 ├── main.go             # Ponto de entrada e inicialização da aplicação
 ├── internal/
-│   ├── commands/       # Comandos organizados por namespace, com suas operações e regras de negócio
+│   ├── commands/      # CLI convencional e interação assistida; serviços legados em transição
+│   ├── features/      # Capacidades operacionais independentes da interface (estrutura prevista)
+│   ├── tui/           # Console e páginas (estrutura prevista)
 │   ├── core/           # Funcionalidades de uso comum, independentes dos comandos e das regras de negócio
 │   ├── shared/         # Modelos, contratos e validações compartilhados entre os componentes
 │   ├── providers/      # Implementações responsáveis pela comunicação com sistemas e serviços externos
@@ -72,7 +74,22 @@ O código-fonte está organizado por responsabilidade, separando as operações 
     └── ci/             # Definições dos jobs e recursos compartilhados pela pipeline de CI/CD
 ```
 
-Os comandos públicos do Dex estão em `internal/commands/`. O diretório `cmd/` contém executáveis auxiliares utilizados no desenvolvimento, sem integrar a interface pública da CLI.
+Os comandos públicos do Dex estão em `internal/commands/`. O diretório `cmd/` contém executáveis auxiliares utilizados no desenvolvimento, sem integrar a interface pública da CLI. Os diretórios `features/` e `tui/` são introduzidos quando houver implementações concretas; serviços legados permanecem nos comandos até sua migração autorizada, preservando os testes e contratos.
+
+### Fronteiras e interfaces
+
+| Pacote | Responsabilidade |
+| --- | --- |
+| `commands` | Adaptar argumentos, flags e formulários assistidos; apresentar resultados e códigos de saída. |
+| `features` | Coordenar casos de uso, validação semântica, contexto autorizado, ciclo operacional e resultados tipados. |
+| `tui` | Gerenciar sessão, navegação, foco, estado e apresentação; consumir capacidades compartilhadas. |
+| `core` | Fornecer mecanismos técnicos; `core/ui` e `core/output` atendem à apresentação. |
+| `shared` | Manter contratos de domínio transversais. |
+| `providers` | Implementar comunicação externa sem assumir decisões de negócio. |
+
+As capacidades podem consumir outras capacidades, mecanismos técnicos, contratos compartilhados e providers, mas não comandos, TUI ou pacotes de apresentação. A TUI não executa comandos Cobra nem interpreta suas saídas; utiliza contratos de features e mecanismos de apresentação, sem acessar providers ou contornar resolução de contexto e auditoria. Core, shared e providers não dependem de features ou TUI. Preserve as fronteiras específicas existentes, inclusive dos serviços legados.
+
+A TUI utiliza um App Shell com header, barra de contexto, sidebar, área principal substituível, status bar e footer contextual. A inicialização será explícita por `dex console`, sem substituir o menu atual. As regiões compartilhadas permanecem estáveis durante a navegação; cada página controla seu conteúdo e estado local. Consulte a [referência de TUI](.agents/skills/go-cli/references/tui.md) para as convenções de implementação.
 
 ### Inventário e contexto
 
@@ -139,8 +156,8 @@ O desenvolvimento do Dex prioriza simplicidade, legibilidade, reutilização e s
 
 - **Nomenclatura:** utilize inglês nos identificadores do código e português brasileiro nos comentários, na documentação, nos cenários de teste e nas mensagens apresentadas ao usuário.
 - **Organização:** mantenha os comandos agrupados por namespace, com arquivos e pacotes nomeados de acordo com suas responsabilidades.
-- **Responsabilidades:** separe a interface de linha de comando, a orquestração, a lógica das operações e a comunicação com sistemas externos.
-- **Reutilização:** compartilhe funcionalidades quando houver uma responsabilidade comum, evitando duplicidade e acoplamento entre comandos.
+- **Responsabilidades:** separe apresentação, coordenação de capacidades, lógica operacional e comunicação externa.
+- **Reutilização:** compartilhe regras e contratos na capacidade apropriada, evitando duplicação e acoplamento entre interfaces.
 - **Contratos:** preserve o comportamento dos argumentos, opções, formatos de saída e códigos de retorno.
 - **Segurança:** valide os pré-requisitos e as autorizações antes da execução, respeitando os limites operacionais, o cancelamento e a integridade dos dados.
 
@@ -151,7 +168,7 @@ As fronteiras arquiteturais são verificadas pelos [testes de arquitetura](inter
 
 Os comandos são organizados em `internal/commands/<namespace>/<command>/`. Cada comando disponibiliza um construtor `New() *cobra.Command`, registrado pelo namespace correspondente.
 
-A estrutura abaixo representa a organização de um comando com responsabilidades distintas:
+A estrutura abaixo representa a organização legada de um comando com responsabilidades distintas; na evolução, a lógica operacional compartilhada passa para `features/<namespace>/<capacidade>/`.
 
 ```text
 internal/commands/
@@ -167,7 +184,7 @@ internal/commands/
         └── service/    # Implementação da lógica da operação, independente da CLI
 ```
 
-Apenas `command.go` é obrigatório. Os demais arquivos e diretórios são introduzidos conforme as necessidades da operação.
+Apenas `command.go` é obrigatório. Os demais arquivos e diretórios são introduzidos conforme as necessidades da operação. Não crie novos serviços dentro de comandos para capacidades destinadas ao compartilhamento; mantenha adaptadores de entrada e saída nos comandos e migre os serviços legados por entregas verificáveis.
 
 Responsabilidades adicionais podem ser isoladas em arquivos como `prompt.go`, `plan.go` e `apply.go`, quando necessário.
 
