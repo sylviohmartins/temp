@@ -1,3 +1,0 @@
-{"component": "entrada", "evidence_id": "inc-b-E01", "owner": "CNAB-LAB", "signature": "", "status": "ACCEPTED", "time": "09:00"}
-{"component": "integracao", "evidence_id": "inc-b-E02", "owner": "UPSTREAM-LAB", "signature": "UPSTREAM_INVALID", "status": "REJECTED", "time": "09:02"}
-{"component": "cnab", "evidence_id": "inc-b-E03", "owner": "CNAB-LAB", "signature": "UPSTREAM_INVALID", "status": "REJECTED_AS_EXPECTED", "time": "09:03"}

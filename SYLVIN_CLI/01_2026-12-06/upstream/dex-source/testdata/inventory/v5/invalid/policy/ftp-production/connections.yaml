@@ -1,7 +1,0 @@
-connections:
-  - id: was-hml-sftp
-    target_ref: host/was-hml-01
-    transport: ftp
-    endpoint: {host: was-hml-01.example.org, port: 21}
-    auth: {method: password, user: leitor, ref: exemplo/ftp/main}
-    allow_insecure: true

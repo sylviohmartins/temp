@@ -1,3 +1,0 @@
-{"component": "entrada", "evidence_id": "inc-c-E01", "owner": "CNAB-LAB", "signature": "", "status": "ACCEPTED", "time": "10:00"}
-{"component": "cnab", "evidence_id": "inc-c-E02", "owner": "CNAB-LAB", "signature": "", "status": "PROCESSED", "time": "10:01"}
-{"component": "retorno", "evidence_id": "inc-c-E03", "owner": "CNAB-LAB", "signature": "", "status": "DELIVERED", "time": "10:02"}

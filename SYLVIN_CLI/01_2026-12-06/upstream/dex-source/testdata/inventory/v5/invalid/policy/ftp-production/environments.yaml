@@ -1,4 +1,0 @@
-environments:
-  - id: homologation-1
-    label: Homologação
-    tier: production

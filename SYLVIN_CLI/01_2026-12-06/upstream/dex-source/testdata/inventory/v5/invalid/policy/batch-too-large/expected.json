@@ -1,9 +1,0 @@
-{
-  "id": "S26",
-  "stage": "policy",
-  "code": "batch_limit",
-  "valid": false,
-  "base": "valid/policies-presets",
-  "replace": "index.yaml",
-  "reason": "Default explícito de 200 MiB ultrapassa a policy de 100 MiB."
-}

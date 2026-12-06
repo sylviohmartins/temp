@@ -1,6 +1,0 @@
-# Estratégias por situação
-Tecnologia: dor observada → mecanismo → exemplo de uso → link; se ganho não medido, diga “pode ajudar”, não prometa. Especialistas precisam de compatibilidade, trade-offs, pré-requisitos, código correto. Leigos: resultado, analogia precisa e como começar.
-Corporativo: decisão desejada → benefício/riscos → evidência ou piloto → responsável e próximo passo. Evite autoridade artificial. Para resistência, reconheça objeção real e proponha experimento reversível.
-Comercial: tarefa do cliente → resultado → condições → ação; preço, validade, elegibilidade e limitações ficam juntos. Retenção: explique opção de cancelamento ou suporte sem criar atrito.
-Social/educação: conhecimento ou oportunidade → quem se beneficia → como participar; não faça pressão. Colaboração: peça contribuição específica, explique por que importa. Cotidiano: pedido claro, respeito, prazo só se real. Para incidentes, notícias e feedback delicado, neutralidade pode ser a melhor opção.
-Escolha um mecanismo de valor, não uma lista de gatilhos. Objeções: custo, tempo, risco, compatibilidade, credibilidade, esforço; responda somente se relevantes. CTA: testar, consultar, comparar, participar, enviar ou aprovar; não exija compromisso maior que o justificável.

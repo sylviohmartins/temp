@@ -1,8 +1,0 @@
-deployment_bindings:
-  - id: portal-prod
-    context_ref: exemplo/portal/production
-    target_ref: service/portal-prod
-    actions: [status, deploy]
-    source:
-      kind: repository
-      repository_binding_ref: project-repository/portal-primary

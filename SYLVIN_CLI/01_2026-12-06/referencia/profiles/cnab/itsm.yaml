@@ -1,9 +1,0 @@
-schema_version: '1.0'
-type: itsm
-project_id: cnab
-source_ref: synthetic_fixture
-content:
-  connector: fixture
-  group_ref: cnab-fixture
-  fields:
-    record_id: synthetic_id

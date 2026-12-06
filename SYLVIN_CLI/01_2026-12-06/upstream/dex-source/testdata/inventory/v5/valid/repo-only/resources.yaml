@@ -1,8 +1,0 @@
-resources:
-  - id: biblioteca-source
-    kind: repository
-    provider: github
-    integration_ref: github-main
-    spec:
-      owner: exemplo
-      repo: biblioteca

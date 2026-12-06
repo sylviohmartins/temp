@@ -1,4 +1,0 @@
-environments:
-  - id: production
-    label: Produção
-    tier: production

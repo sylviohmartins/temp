@@ -1,7 +1,0 @@
-schema_version: '1.0'
-type: templates
-project_id: orders
-source_ref: synthetic_fixture
-content:
-  central: synthetic response only
-  technical: evidence references required

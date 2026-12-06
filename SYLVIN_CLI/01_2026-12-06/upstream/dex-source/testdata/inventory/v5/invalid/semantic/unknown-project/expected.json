@@ -1,9 +1,0 @@
-{
-  "id": "S16",
-  "stage": "semantic",
-  "code": "reference_missing",
-  "valid": false,
-  "base": "valid/websphere-shared-host",
-  "replace": "contexts.yaml",
-  "reason": "O contexto referencia projeto não declarado."
-}

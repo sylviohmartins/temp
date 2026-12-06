@@ -1,6 +1,0 @@
-resources:
-  - id: api
-    kind: service
-    provider: render
-    integration_ref: render-main
-    spec: {}

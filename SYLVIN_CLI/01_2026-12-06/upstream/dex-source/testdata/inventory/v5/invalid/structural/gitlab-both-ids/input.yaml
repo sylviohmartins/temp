@@ -1,6 +1,0 @@
-resources:
-  - id: repo
-    kind: repository
-    provider: gitlab
-    integration_ref: gitlab-main
-    spec: {project_id: 5, full_path: org/repo}

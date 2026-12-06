@@ -1,8 +1,0 @@
-log_bindings:
-  - id: app
-    context_ref: exemplo/app/production
-    actions: [list]
-    sources:
-      - kind: platform
-        resource_ref: workload/app
-    profile: {format: was, app_prefixes: [app], jvm_regex: '^Srv.*$'}

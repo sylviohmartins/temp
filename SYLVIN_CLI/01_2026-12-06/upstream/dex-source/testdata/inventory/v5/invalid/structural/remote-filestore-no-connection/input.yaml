@@ -1,5 +1,0 @@
-resources:
-  - id: remote-share
-    kind: file-store
-    spec:
-      storage_type: sftp

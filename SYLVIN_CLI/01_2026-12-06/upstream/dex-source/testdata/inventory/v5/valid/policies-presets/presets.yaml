@@ -1,8 +1,0 @@
-presets:
-  - id: was-standard
-    kind: logs
-    version: 1
-    params:
-      format: was
-      timezone: America/Sao_Paulo
-      jvm_regex: '^Srv[[:alnum:]]+$'

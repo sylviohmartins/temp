@@ -1,8 +1,0 @@
-log_bindings:
-  - id: api-prod
-    context_ref: exemplo/api/production
-    actions: [list, get]
-    sources:
-      - kind: platform
-        resource_ref: workload/api-workload
-        container: api

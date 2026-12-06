@@ -1,2 +1,0 @@
-{"id": "EV1", "source": "mock-flow", "event": "TRANSIENT_FAILURE", "time": "2026-12-06T04:55:00Z", "classification": "SYNTHETIC"}
-{"id": "EV2", "source": "mock-flow", "event": "TERMINAL_SUCCESS", "time": "2026-12-06T04:56:00Z", "classification": "SYNTHETIC"}

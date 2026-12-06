@@ -1,9 +1,0 @@
-resources:
-  - id: pedidos
-    kind: deployment-target
-    provider: jboss-eap
-    integration_ref: jboss-main
-    spec:
-      deployment: pedidos.war
-      mode: standalone
-      server_group: main

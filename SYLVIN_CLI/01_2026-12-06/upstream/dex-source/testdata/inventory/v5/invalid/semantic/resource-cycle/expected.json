@@ -1,9 +1,0 @@
-{
-  "id": "S22",
-  "stage": "semantic",
-  "code": "resource_cycle",
-  "valid": false,
-  "base": null,
-  "replace": "resources.yaml",
-  "reason": "A hierarquia parent_ref contém um ciclo."
-}
