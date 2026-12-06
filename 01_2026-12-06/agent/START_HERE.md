@@ -11,7 +11,7 @@ python -B acceptance/test_decisions.py
 python -B acceptance/test_qualification.py
 ~~~
 
-Resolva o caminho da base por agent/INPUTS.json e copie para workspace novo separado. Congele plano com acceptance/minimum_contract.json (156 mínimos); não remova critérios nem rebaixe evidência. Execute os laboratórios e o produto real conforme o prompt. Utilize o patch experimental quando compatível, não como substituto da implementação. Organize especialistas A–F e registre fallback se não houver delegação real. Execute os dois gates finais. Não declare homologação integral com testes parciais ou sintéticos. Consulte documentação técnica e registros legais somente quando necessários. Segurança, autorizações e critérios prevalecem.
+Resolva o caminho da base por agent/INPUTS.json e copie para workspace novo separado. Congele plano com acceptance/minimum_contract.json (162 mínimos); não remova critérios nem rebaixe evidência. Execute os laboratórios e o produto real conforme o prompt. Utilize o patch experimental quando compatível, não como substituto da implementação. Organize especialistas A–F e registre fallback se não houver delegação real. Execute os dois gates finais. Não declare homologação integral com testes parciais ou sintéticos. Consulte documentação técnica e registros legais somente quando necessários. Segurança, autorizações e critérios prevalecem.
 
 Na etapa de redação e revisão, use agent/SKILLS.json e seção 15.2; valide R24.3 e R38.3. Não carregue a skill para diagnosticar nem o laboratório na operação. As etapas e os gates anteriores permanecem.
 
@@ -20,3 +20,7 @@ Roteamento e missões: seção 17.9, agent/SKILLS.json e adaptive-execution-lab/
 Continuidade: seção 17.10, agent/SKILLS.json e continuity-lab/README.md. Execute python -B continuity-lab/test_policy.py; os seis critérios adicionais são parte dos mesmos gates. Provas locais não homologam runtime, ACL ou coordenação distribuída.
 
 Integração nativa: seção 17.11, agent/PROFILES.json e native-agent-lab/README.md. Execute python -B native-agent-lab/test_stage.py após validar manifesto. Geração de staging não constitui instalação ou delegação real. Os quatro critérios adicionais integram os gates existentes.
+
+
+## Full Lifecycle — revisão 1.13
+Leia knowledge/FULL_LIFECYCLE.md e agent/FULL_LIFECYCLE.json somente quando pertinentes à classificação e integração. Os seis critérios R01.3, R60.3, R61.6, R61.7, R65.4 e R66.6 integram os gates existentes, totalizando 162 mínimos. Execute python -B acceptance/test_full_lifecycle_catalog.py para validar o insumo; não constitui execução dos agentes. Preserve escopo, autorização, contrato e baseline anteriores.

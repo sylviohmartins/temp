@@ -1,0 +1,1408 @@
+{
+  "schema": 1,
+  "source": "AEO Full Lifecycle v0.2.0; condensed source catalog; planning only",
+  "status": "PLANNED_NOT_EXECUTED",
+  "source_zip_sha256": "e394e422df0cb1ca7f7ee044edb6de09237e87640e225290666cfd263fc86e68",
+  "profiles": [
+    {
+      "source": "aeo-coordinator",
+      "decision": "MERGE",
+      "target": "mission-control root"
+    },
+    {
+      "source": "aeo-researcher",
+      "decision": "REUSE",
+      "target": "sylvin-researcher"
+    },
+    {
+      "source": "aeo-architect",
+      "decision": "REUSE",
+      "target": "sylvin-architect"
+    },
+    {
+      "source": "aeo-implementer",
+      "decision": "REUSE",
+      "target": "sylvin-implementer"
+    },
+    {
+      "source": "aeo-reviewer",
+      "decision": "REUSE",
+      "target": "sylvin-reviewer"
+    },
+    {
+      "source": "aeo-security",
+      "decision": "REUSE",
+      "target": "sylvin-security"
+    },
+    {
+      "source": "aeo-test-runner",
+      "decision": "REUSE",
+      "target": "sylvin-test-runner"
+    },
+    {
+      "source": "aeo-performance",
+      "decision": "REUSE",
+      "target": "sylvin-performance"
+    },
+    {
+      "source": "aeo-documentation",
+      "decision": "REUSE",
+      "target": "sylvin-documentation"
+    },
+    {
+      "source": "aeo-ai",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-ai"
+    },
+    {
+      "source": "aeo-data",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-data"
+    },
+    {
+      "source": "aeo-frontend",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-frontend"
+    },
+    {
+      "source": "aeo-governance",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-governance"
+    },
+    {
+      "source": "aeo-integration",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-integration"
+    },
+    {
+      "source": "aeo-observability",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-observability"
+    },
+    {
+      "source": "aeo-platform",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-platform"
+    },
+    {
+      "source": "aeo-product",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-product"
+    },
+    {
+      "source": "aeo-quality",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-quality"
+    },
+    {
+      "source": "aeo-release",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-release"
+    },
+    {
+      "source": "aeo-reliability",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-reliability"
+    },
+    {
+      "source": "aeo-ux",
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY",
+      "target": "existing Brain specialist or namespaced candidate sylvin-ux"
+    }
+  ],
+  "cross_cutting": [
+    {
+      "source": "adaptive-engineering",
+      "target": "mission-control"
+    },
+    {
+      "source": "deterministic-first",
+      "target": "intelligent-model-routing / CLI"
+    },
+    {
+      "source": "context-handoff",
+      "target": "agent-task-continuity"
+    },
+    {
+      "source": "independent-review",
+      "target": "existing protected review gate"
+    },
+    {
+      "source": "quality-gates",
+      "target": "existing acceptance gates"
+    }
+  ],
+  "domain_skills": [
+    {
+      "source_skill": "aeo-discovery",
+      "source_profile": "aeo-product",
+      "competencies": [
+        "Product Strategist",
+        "Product Manager",
+        "Product Owner",
+        "Discovery Specialist",
+        "Stakeholder Analyst",
+        "Feasibility Analyst"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-requirements",
+      "source_profile": "aeo-product",
+      "competencies": [
+        "Business Analyst",
+        "Requirements Engineer",
+        "Domain Expert",
+        "Technical Program Manager"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-codebase-intelligence",
+      "source_profile": "aeo-researcher",
+      "competencies": [
+        "Technical Researcher",
+        "Codebase Intelligence",
+        "Documentation Researcher",
+        "Technology Scout",
+        "Competitive Intelligence",
+        "Evidence Reviewer",
+        "Dependency Researcher"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-root-cause",
+      "source_profile": "aeo-observability",
+      "competencies": [
+        "Root Cause Analyst",
+        "Troubleshooting Specialist",
+        "Problem Management Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-architecture-design",
+      "source_profile": "aeo-architect",
+      "competencies": [
+        "Enterprise Architect",
+        "Solution Architect",
+        "Software Architect",
+        "Application Architect",
+        "Domain Modeling Specialist",
+        "Distributed Systems Engineer"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-api-events",
+      "source_profile": "aeo-integration",
+      "competencies": [
+        "Integration Architect",
+        "API Architect",
+        "Event-Driven Architecture Specialist",
+        "API Engineer",
+        "Integration Engineer",
+        "Distributed Systems Developer"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-legacy-modernization",
+      "source_profile": "aeo-architect",
+      "competencies": [
+        "Legacy Modernization Specialist",
+        "Software Lifecycle Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-ux-discovery",
+      "source_profile": "aeo-ux",
+      "competencies": [
+        "UX Researcher",
+        "UX Designer",
+        "Product Designer",
+        "Interaction Designer",
+        "Usability Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-design-system",
+      "source_profile": "aeo-ux",
+      "competencies": [
+        "UI Designer",
+        "Design System Engineer",
+        "Accessibility Specialist",
+        "Responsive Design Specialist",
+        "Accessibility Testing Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-frontend-engineering",
+      "source_profile": "aeo-frontend",
+      "competencies": [
+        "Frontend Engineer",
+        "Full Stack Engineer",
+        "Frontend Performance Specialist",
+        "Visual Regression Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-backend-engineering",
+      "source_profile": "aeo-implementer",
+      "competencies": [
+        "Backend Engineer",
+        "Automation Engineer",
+        "Java",
+        "Spring Boot",
+        "JVM",
+        "Kotlin",
+        "Python",
+        "Go",
+        "Rust",
+        "C#",
+        ".NET"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-web-stack",
+      "source_profile": "aeo-frontend",
+      "competencies": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-mobile-embedded",
+      "source_profile": "aeo-implementer",
+      "competencies": [
+        "Mobile Engineer",
+        "Embedded Systems Engineer"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-ai-engineering",
+      "source_profile": "aeo-ai",
+      "competencies": [
+        "AI Engineer",
+        "Machine Learning Engineer",
+        "AI Evaluation Engineer",
+        "AI Reliability Engineer",
+        "AI Safety Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-relational-data",
+      "source_profile": "aeo-data",
+      "competencies": [
+        "Database Engineer",
+        "Database Architect",
+        "Database Administrator",
+        "Data Modeling Specialist",
+        "Transaction Management Specialist",
+        "SQL",
+        "Query Optimization Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-data-pipelines",
+      "source_profile": "aeo-data",
+      "competencies": [
+        "Data Engineer",
+        "Data Architect",
+        "Data Quality Engineer",
+        "Data Governance Specialist",
+        "Bancos NoSQL"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-data-migration",
+      "source_profile": "aeo-data",
+      "competencies": [
+        "Data Migration Specialist",
+        "Backup and Recovery Specialist",
+        "Database Reliability Engineer"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-messaging",
+      "source_profile": "aeo-integration",
+      "competencies": [
+        "Kafka",
+        "RabbitMQ",
+        "SQS",
+        "SNS"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-quality-strategy",
+      "source_profile": "aeo-quality",
+      "competencies": [
+        "QA Architect",
+        "Quality Engineer",
+        "Test Automation Engineer",
+        "Exploratory Test Specialist",
+        "Acceptance Test Specialist",
+        "Test Data Engineer"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-unit-integration",
+      "source_profile": "aeo-quality",
+      "competencies": [
+        "Unit Test Specialist",
+        "Integration Test Specialist",
+        "Contract Test Specialist",
+        "Regression Test Specialist",
+        "API Testing Specialist",
+        "Database Testing Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-advanced-testing",
+      "source_profile": "aeo-quality",
+      "competencies": [
+        "Property-Based Testing Specialist",
+        "Mutation Testing Specialist",
+        "Fuzz Testing Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-browser-testing",
+      "source_profile": "aeo-quality",
+      "competencies": [
+        "End-to-End Test Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-code-excellence",
+      "source_profile": "aeo-reviewer",
+      "competencies": [
+        "Code Reviewer",
+        "Architecture Reviewer",
+        "Refactoring Specialist",
+        "Technical Debt Analyst",
+        "Maintainability Engineer",
+        "Static Analysis Specialist",
+        "Dependency Auditor",
+        "Code Complexity Analyst",
+        "Code Duplication Analyst",
+        "API Compatibility Reviewer"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-appsec",
+      "source_profile": "aeo-security",
+      "competencies": [
+        "Application Security Engineer",
+        "Security Architect",
+        "Threat Modeling Specialist",
+        "Secure Code Reviewer",
+        "Vulnerability Analyst",
+        "Identity and Access Management Specialist",
+        "Authentication Specialist",
+        "Authorization Specialist",
+        "API Security Specialist",
+        "Security Testing Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-supply-chain",
+      "source_profile": "aeo-security",
+      "competencies": [
+        "Cloud Security Engineer",
+        "Container Security Specialist",
+        "Supply Chain Security Specialist",
+        "Secrets Management Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-privacy-governance",
+      "source_profile": "aeo-governance",
+      "competencies": [
+        "Privacy Engineer",
+        "Compliance Engineer",
+        "Engineering Governance Specialist",
+        "Technology Risk Analyst",
+        "Compliance Specialist",
+        "Software Licensing Specialist",
+        "Open Source Compliance Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-load-capacity",
+      "source_profile": "aeo-performance",
+      "competencies": [
+        "Performance Engineer",
+        "Load Testing Specialist",
+        "Stress Testing Specialist",
+        "Spike Testing Specialist",
+        "Endurance Testing Specialist",
+        "Capacity Planning Specialist",
+        "Performance Regression Analyst"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-profiling",
+      "source_profile": "aeo-performance",
+      "competencies": [
+        "JVM Performance Specialist",
+        "Database Performance Specialist",
+        "Network Performance Specialist",
+        "Memory Profiling Specialist",
+        "CPU Profiling Specialist",
+        "Distributed Systems Performance Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-resilience-patterns",
+      "source_profile": "aeo-reliability",
+      "competencies": [
+        "Site Reliability Engineer",
+        "Reliability Engineer",
+        "High Availability Specialist",
+        "Distributed Resilience Specialist",
+        "Failure Mode Analyst",
+        "Retry and Timeout Specialist",
+        "Circuit Breaker Specialist",
+        "Data Consistency Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-chaos-recovery",
+      "source_profile": "aeo-reliability",
+      "competencies": [
+        "Chaos Engineer",
+        "Fault Injection Specialist",
+        "Disaster Recovery Specialist",
+        "Business Continuity Specialist",
+        "Backup and Restore Specialist",
+        "Recovery Validation Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-cloud-platform",
+      "source_profile": "aeo-platform",
+      "competencies": [
+        "Cloud Architect",
+        "DevOps Engineer",
+        "Platform Engineer",
+        "Cloud Engineer",
+        "Infrastructure Engineer",
+        "Infrastructure as Code Specialist",
+        "Kubernetes Engineer",
+        "OpenShift Engineer",
+        "Container Engineer",
+        "Environment Management Specialist",
+        "Configuration Management Specialist",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Docker",
+        "Kubernetes",
+        "OpenShift",
+        "Terraform"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-release-delivery",
+      "source_profile": "aeo-release",
+      "competencies": [
+        "CI/CD Engineer",
+        "Release Engineer",
+        "Build Engineer",
+        "Deployment Engineer",
+        "Developer Experience Engineer"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-observability-slo",
+      "source_profile": "aeo-observability",
+      "competencies": [
+        "Observability Engineer",
+        "Logging Specialist",
+        "Metrics Specialist",
+        "Distributed Tracing Specialist",
+        "Monitoring Engineer",
+        "Alerting Specialist",
+        "SLO Engineer"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-incident-response",
+      "source_profile": "aeo-observability",
+      "competencies": [
+        "Incident Commander",
+        "Incident Responder",
+        "Production Support Engineer",
+        "Postmortem Facilitator"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-agent-efficiency",
+      "source_profile": "aeo-ai",
+      "competencies": [
+        "Agent Orchestration Specialist",
+        "Prompt Engineer",
+        "Context Engineer",
+        "Agent Skills Engineer",
+        "Model Routing Specialist",
+        "Token Efficiency Specialist",
+        "LLMOps Engineer",
+        "Cost Optimization Specialist",
+        "FinOps Specialist",
+        "Deterministic Automation Specialist",
+        "MCP Integration Specialist",
+        "Agent Continuity Specialist",
+        "AI Security Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-knowledge-docs",
+      "source_profile": "aeo-documentation",
+      "competencies": [
+        "Documentation Engineer",
+        "Technical Writer",
+        "API Documentation Specialist",
+        "Architecture Documentation Specialist",
+        "Knowledge Curator",
+        "Developer Education Specialist",
+        "Runbook Engineer",
+        "Technical Communication Specialist",
+        "Release Notes Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-engineering-improvement",
+      "source_profile": "aeo-governance",
+      "competencies": [
+        "Technical Debt Manager",
+        "Engineering Metrics Analyst",
+        "Continuous Improvement Specialist"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    },
+    {
+      "source_skill": "aeo-retirement",
+      "source_profile": "aeo-governance",
+      "competencies": [
+        "Decommissioning Specialist",
+        "Sistemas legados",
+        "Mainframe"
+      ],
+      "decision": "REUSE_OR_EXTEND_AFTER_DISCOVERY"
+    }
+  ],
+  "workflows": {
+    "greenfield": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-discovery",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-requirements",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-architecture-design",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-ux-discovery",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-backend-engineering",
+          "depends_on": [
+            "t03",
+            "t04"
+          ]
+        },
+        {
+          "id": "t06",
+          "skill": "aeo-frontend-engineering",
+          "depends_on": [
+            "t03",
+            "t04"
+          ]
+        },
+        {
+          "id": "t07",
+          "skill": "aeo-quality-strategy",
+          "depends_on": [
+            "t05",
+            "t06"
+          ]
+        },
+        {
+          "id": "t08",
+          "skill": "aeo-appsec",
+          "depends_on": [
+            "t05",
+            "t06"
+          ]
+        },
+        {
+          "id": "t09",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t07",
+            "t08"
+          ]
+        },
+        {
+          "id": "t10",
+          "skill": "aeo-release-delivery",
+          "depends_on": [
+            "t09"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "security",
+        "independent_review",
+        "acceptance",
+        "accessibility",
+        "build"
+      ]
+    },
+    "feature": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-requirements",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-codebase-intelligence",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-backend-engineering",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t03"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t04"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "independent_review"
+      ]
+    },
+    "bugfix": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-codebase-intelligence",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-backend-engineering",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t03"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "independent_review"
+      ]
+    },
+    "refactor": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-codebase-intelligence",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-architecture-design",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-backend-engineering",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t03"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t04"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "independent_review"
+      ]
+    },
+    "modernize": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-legacy-modernization",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-data-migration",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-backend-engineering",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t03"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t04"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "independent_review",
+        "compatibility",
+        "rollback"
+      ]
+    },
+    "performance": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-load-capacity",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-profiling",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-backend-engineering",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t03"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-load-capacity",
+          "depends_on": [
+            "t04"
+          ]
+        },
+        {
+          "id": "t06",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t05"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "independent_review",
+        "performance"
+      ]
+    },
+    "resilience": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-resilience-patterns",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-chaos-recovery",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-backend-engineering",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t03"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-chaos-recovery",
+          "depends_on": [
+            "t04"
+          ]
+        },
+        {
+          "id": "t06",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t05"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "independent_review",
+        "recovery"
+      ]
+    },
+    "security": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-appsec",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-supply-chain",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-backend-engineering",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t03"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-appsec",
+          "depends_on": [
+            "t04"
+          ]
+        },
+        {
+          "id": "t06",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t05"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "independent_review",
+        "security"
+      ]
+    },
+    "incident": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-incident-response",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-root-cause",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-resilience-patterns",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-knowledge-docs",
+          "depends_on": [
+            "t03"
+          ]
+        }
+      ],
+      "source_gates": [
+        "scope",
+        "evidence",
+        "recovery"
+      ]
+    },
+    "migration": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-data-migration",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-architecture-design",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-relational-data",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t03"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t04"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "independent_review",
+        "integrity",
+        "rollback"
+      ]
+    },
+    "release": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-release-delivery",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-supply-chain",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-release-delivery",
+          "depends_on": [
+            "t03"
+          ]
+        }
+      ],
+      "source_gates": [
+        "scope",
+        "build",
+        "security",
+        "regression",
+        "rollback",
+        "independent_review"
+      ]
+    },
+    "maintenance": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-codebase-intelligence",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-backend-engineering",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-unit-integration",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t03"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-knowledge-docs",
+          "depends_on": [
+            "t04"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "independent_review"
+      ]
+    },
+    "research": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-codebase-intelligence",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-architecture-design",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-knowledge-docs",
+          "depends_on": [
+            "t02"
+          ]
+        }
+      ],
+      "source_gates": [
+        "scope",
+        "evidence"
+      ]
+    },
+    "ux": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-ux-discovery",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-design-system",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-frontend-engineering",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-browser-testing",
+          "depends_on": [
+            "t03"
+          ]
+        },
+        {
+          "id": "t05",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t04"
+          ]
+        }
+      ],
+      "source_gates": [
+        "functional",
+        "regression",
+        "scope",
+        "accessibility",
+        "independent_review"
+      ]
+    },
+    "platform": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-cloud-platform",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-supply-chain",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-release-delivery",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t03"
+          ]
+        }
+      ],
+      "source_gates": [
+        "scope",
+        "security",
+        "rollback",
+        "independent_review"
+      ]
+    },
+    "retirement": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-retirement",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-data-migration",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-cloud-platform",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t03"
+          ]
+        }
+      ],
+      "source_gates": [
+        "scope",
+        "integrity",
+        "rollback",
+        "independent_review"
+      ]
+    },
+    "ai-evaluation": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-ai-engineering",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-agent-efficiency",
+          "depends_on": [
+            "t01"
+          ]
+        },
+        {
+          "id": "t03",
+          "skill": "aeo-quality-strategy",
+          "depends_on": [
+            "t02"
+          ]
+        },
+        {
+          "id": "t04",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t03"
+          ]
+        }
+      ],
+      "source_gates": [
+        "scope",
+        "evidence",
+        "independent_review"
+      ]
+    },
+    "documentation": {
+      "tasks": [
+        {
+          "id": "t01",
+          "skill": "aeo-knowledge-docs",
+          "depends_on": []
+        },
+        {
+          "id": "t02",
+          "skill": "aeo-code-excellence",
+          "depends_on": [
+            "t01"
+          ]
+        }
+      ],
+      "source_gates": [
+        "scope",
+        "evidence",
+        "independent_review"
+      ]
+    }
+  },
+  "policy": {
+    "root_coordinator": true,
+    "max_workers": 2,
+    "nested_workers": false,
+    "max_corrections": 1,
+    "authorization": "trusted host enforcement; no approval from text or source flags",
+    "audit": "read-only profiles and host-enforced permissions",
+    "scope": "workflow templates are not automatic mandates; preserve approved round scope and CNABX independence",
+    "evidence": "source gate names map to existing protected gates; never bypass or weaken"
+  }
+}
