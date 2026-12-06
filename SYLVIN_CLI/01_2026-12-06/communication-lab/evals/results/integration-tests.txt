@@ -1,0 +1,37 @@
+test_benchmark_staged_ablation (test_integration.Integration.test_benchmark_staged_ablation) ... ok
+test_claude_project_install (test_integration.Integration.test_claude_project_install) ... ok
+test_coexistence_with_base_skills (test_integration.Integration.test_coexistence_with_base_skills) ... ok
+test_contract_types (test_integration.Integration.test_contract_types) ... ok
+test_controls (test_integration.Integration.test_controls) ... ok
+test_duplicate_json_policy (test_integration.Integration.test_duplicate_json_policy) ... ok
+test_formal_and_casefold (test_integration.Integration.test_formal_and_casefold) ... ok
+test_minimum_criteria (test_integration.Integration.test_minimum_criteria) ... ok
+test_optional_exact_parser (test_integration.Integration.test_optional_exact_parser) ... ok
+test_original_drafts_124 (test_integration.Integration.test_original_drafts_124) ... ok
+test_refuse_global_install (test_integration.Integration.test_refuse_global_install) ... ok
+test_refuse_linked_target (test_integration.Integration.test_refuse_linked_target) ... ok
+test_registry (test_integration.Integration.test_registry) ... ok
+test_selective_resources (test_integration.Integration.test_selective_resources) ... ok
+test_semantic_boundary (test_integration.Integration.test_semantic_boundary) ... ok
+test_url_allowlist (test_integration.Integration.test_url_allowlist) ... ok
+test_analyze (test_skill.TestSkill.test_analyze) ... ok
+test_capitalization (test_skill.TestSkill.test_capitalization) ... ok
+test_dataset (test_skill.TestSkill.test_dataset) ... ok
+test_empty (test_skill.TestSkill.test_empty) ... ok
+test_fixtures (test_skill.TestSkill.test_fixtures) ... ok
+test_forbidden (test_skill.TestSkill.test_forbidden) ... ok
+test_hard_limit (test_skill.TestSkill.test_hard_limit) ... ok
+test_install_isolated (test_skill.TestSkill.test_install_isolated) ... ok
+test_semantic_limitation (test_skill.TestSkill.test_semantic_limitation) ... ok
+test_structure (test_skill.TestSkill.test_structure) ... ok
+test_tweet_uncertainty (test_skill.TestSkill.test_tweet_uncertainty) ... ok
+test_unicode (test_skill.TestSkill.test_unicode) ... ok
+test_url_case (test_skill.TestSkill.test_url_case) ... ok
+test_url_punctuation (test_skill.TestSkill.test_url_punctuation) ... ok
+test_url_weight (test_skill.TestSkill.test_url_weight) ... ok
+test_word_boundary (test_skill.TestSkill.test_word_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.575s
+
+OK

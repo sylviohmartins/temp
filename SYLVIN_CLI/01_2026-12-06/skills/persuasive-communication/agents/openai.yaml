@@ -1,0 +1,6 @@
+interface:
+  display_name: "Persuasive Communication"
+  short_description: "Comunicação persuasiva, concisa e factual"
+  default_prompt: "Use $persuasive-communication para redigir ou revisar este rascunho com fidelidade aos fatos e ao público; em incidentes, use tom neutro."
+policy:
+  allow_implicit_invocation: true

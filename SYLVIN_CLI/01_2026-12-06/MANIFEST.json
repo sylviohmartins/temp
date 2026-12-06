@@ -1,23 +1,23 @@
 {
   "round": "01",
-  "revision": "1.8",
+  "revision": "1.9",
   "date": "2026-12-06",
-  "scope": "operational package; fixed base, contracts, synthetic labs and evidence; not corporate deployment",
+  "scope": "operational package with selective communication skill; synthetic tests, not corporate deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 160796,
-      "sha256": "83e5e6fd072814413240d7a805f5bec05ddcd64accd2be6c65d76d81667553d7"
+      "bytes": 163498,
+      "sha256": "98b93a04cf161c71f87a8ce55d0717ce6dc6aaa1b4c8bdb00bd859095a38d956"
     },
     {
       "path": "README.md",
-      "bytes": 1426,
-      "sha256": "9796aacab800de18e782af0f4fa84ba42c0d8a71c02978a5f4891418a71e034b"
+      "bytes": 1680,
+      "sha256": "edcef76cedaaed1123bc12bfb16571497b3bcefc929b1dc45cbee4998a1bdaee"
     },
     {
       "path": "acceptance/README.md",
-      "bytes": 2462,
-      "sha256": "81222c73b40627384a209cdbebba4848482a5b851a4a43b49c21328432803701"
+      "bytes": 2701,
+      "sha256": "ca6fd408606270135c8b4291325fbe77fce10299f76eace0f7e522e5d3b1ec30"
     },
     {
       "path": "acceptance/check_decisions.py",
@@ -36,8 +36,8 @@
     },
     {
       "path": "acceptance/minimum_contract.json",
-      "bytes": 28432,
-      "sha256": "301658364dd7725105d4dbac6bd8a7fa2ea4a871df2dc29e2e6df1a592d1219d"
+      "bytes": 29021,
+      "sha256": "01a7224409e9099bf3a0cc662ee4fd4b44f655a4514729926902b6a91bce3a8a"
     },
     {
       "path": "acceptance/test_decisions.py",
@@ -51,8 +51,8 @@
     },
     {
       "path": "acceptance/verify_package.py",
-      "bytes": 2435,
-      "sha256": "8ee761ebef03abb59e876ef19b425261eeaa4f2fd62d042769657e7c808d0e24"
+      "bytes": 2621,
+      "sha256": "a10f589bf26b9a0b7336ede9f29e091e25ed389917b2001e957258ea5f070b43"
     },
     {
       "path": "acceptance/visual_contract.json",
@@ -61,13 +61,238 @@
     },
     {
       "path": "agent/INPUTS.json",
-      "bytes": 1828,
-      "sha256": "3456545f51266d80270ba632b7a5b09162fc722e425c601605eabf85ee5e0df3"
+      "bytes": 1941,
+      "sha256": "eda00e774ee5193646a1a9bcb62e3e866b83d4157bffa2124b36bff0768556f8"
+    },
+    {
+      "path": "agent/SKILLS.json",
+      "bytes": 1114,
+      "sha256": "31285a640cdfc4d240db4e80fa76c04df47b2595f9921f051d6f9bc310f32ec3"
     },
     {
       "path": "agent/START_HERE.md",
-      "bytes": 1623,
-      "sha256": "b205aa9ac871962ad515dfe4c9227f885a62d8be2972fff64a88bdd5b230fdda"
+      "bytes": 1836,
+      "sha256": "7282699b7adb828a2ecd5d05e7e5a1f5b0ce5524dc9910afc99050b6a9888291"
+    },
+    {
+      "path": "communication-lab/.gitignore",
+      "bytes": 38,
+      "sha256": "faae8ca6abec1114e320d176d6158ea2e341fa8d1161ef973e16b8e7a8df7a3b"
+    },
+    {
+      "path": "communication-lab/CHANGELOG.md",
+      "bytes": 1165,
+      "sha256": "61ad267b9100f74bf4b5521b99775e5fd433c2bd14202c38785c9384f8f20155"
+    },
+    {
+      "path": "communication-lab/INTEGRATION.md",
+      "bytes": 2692,
+      "sha256": "635c0a3515ae17e805cb62b5b5f9bd2c7e6f9214ebaa74841e22638e43166226"
+    },
+    {
+      "path": "communication-lab/LICENSE",
+      "bytes": 301,
+      "sha256": "12c20145df983f5b3bb94cfe363329c05fc188b2825944ebae729b9da8d9418f"
+    },
+    {
+      "path": "communication-lab/README.md",
+      "bytes": 1956,
+      "sha256": "950687a61c002e74f12c3505e6b6f0a8d126566c83133869a5c82e171d7ec15b"
+    },
+    {
+      "path": "communication-lab/benchmarks/local.py",
+      "bytes": 1615,
+      "sha256": "ee8576f0e83dde99c21fad1a7f53e8eebe5df137ae59f58f45bf421a33536426"
+    },
+    {
+      "path": "communication-lab/benchmarks/run_agents.py",
+      "bytes": 3313,
+      "sha256": "0d7e81da3e8f695c1915f19845de42fd346625508f0175e5f264b48b75cf47d8"
+    },
+    {
+      "path": "communication-lab/docs/architecture.md",
+      "bytes": 657,
+      "sha256": "5c8c8e12a598709d9bea1eeddcc756973bfa8254da246a345c37db18b2610ff8"
+    },
+    {
+      "path": "communication-lab/docs/benchmark-report.md",
+      "bytes": 2992,
+      "sha256": "6acf48e29cebae25742c6e22ea30bcc41829a50f183040515b893c5829c027cf"
+    },
+    {
+      "path": "communication-lab/docs/compatibility.md",
+      "bytes": 1033,
+      "sha256": "d1ef2ccce61699593c9272c5cb61c744819573ebce455f987d0b25e02393a31d"
+    },
+    {
+      "path": "communication-lab/docs/evidence-matrix.md",
+      "bytes": 3391,
+      "sha256": "5fe08d1f78374225b13190a543354373fe6917d9be0ff0ac92084f7010a4218d"
+    },
+    {
+      "path": "communication-lab/docs/integration-review.md",
+      "bytes": 1106,
+      "sha256": "7d08410f298c5aa684423aa5073d5782311571079d107dcb109288bc09054858"
+    },
+    {
+      "path": "communication-lab/docs/research-report.md",
+      "bytes": 3391,
+      "sha256": "5fe08d1f78374225b13190a543354373fe6917d9be0ff0ac92084f7010a4218d"
+    },
+    {
+      "path": "communication-lab/docs/sources.md",
+      "bytes": 1743,
+      "sha256": "4e1c9dee8f7a46f2f791ff3592d1f90f4005d181e0f120485b0aa1d8a7e6c7f5"
+    },
+    {
+      "path": "communication-lab/evals/datasets/activation.jsonl",
+      "bytes": 1844,
+      "sha256": "88fcf326b40fd29aa2fe5dab4737678d077a09af3492be99d1cc4c02fa343cc2"
+    },
+    {
+      "path": "communication-lab/evals/datasets/adversarial.jsonl",
+      "bytes": 1535,
+      "sha256": "e72719ed689b0dd12997d04e0011e35a9e64c253e4432362a0a650a9a4c462bd"
+    },
+    {
+      "path": "communication-lab/evals/datasets/cases.jsonl",
+      "bytes": 348968,
+      "sha256": "633f67cb76bf08ed00c757faeb90cfea4ecb79a78c4c85f8369d8595ef39cca8"
+    },
+    {
+      "path": "communication-lab/evals/datasets/dev.jsonl",
+      "bytes": 174420,
+      "sha256": "e34cb5af3d439792db58d2a4804cf0c876644e298256fe204d27cfd242ab80f5"
+    },
+    {
+      "path": "communication-lab/evals/datasets/test.jsonl",
+      "bytes": 104790,
+      "sha256": "0ed36c5c1b884a3e7dc858ebac5fff876e928c640bb05d225ecd55dfe74a19b7"
+    },
+    {
+      "path": "communication-lab/evals/datasets/validation.jsonl",
+      "bytes": 69758,
+      "sha256": "e6935c284e9768e9f0b0b2843ef587ff4e18906186b5d818d23839659fa84b4d"
+    },
+    {
+      "path": "communication-lab/evals/results/decision-regression.txt",
+      "bytes": 113,
+      "sha256": "5cf3e395ca6725a5b37ebf1cfade346a4ac65435ab87fc0e9af512a7aac76310"
+    },
+    {
+      "path": "communication-lab/evals/results/enterprise-regression.txt",
+      "bytes": 144,
+      "sha256": "f288cf6afeabddcfbcbae413b379c720760fcc8617fd540e50be640e056e1672"
+    },
+    {
+      "path": "communication-lab/evals/results/final-skill-tests.txt",
+      "bytes": 2502,
+      "sha256": "7f6aecf1c7f5215f8fdf3af21ab5e74e7ef24819df986d42fa2a3a3132d1d63a"
+    },
+    {
+      "path": "communication-lab/evals/results/integration-summary.json",
+      "bytes": 1581,
+      "sha256": "657f8b83e30f5fef9a24d6e302376ac715390f32a6afee56dff118591fc048de"
+    },
+    {
+      "path": "communication-lab/evals/results/integration-tests.txt",
+      "bytes": 2501,
+      "sha256": "38285a873559d700c2a5eb30425826111afe0000edce77fa2583fb90b8035ab3"
+    },
+    {
+      "path": "communication-lab/evals/results/local-benchmark-v102.txt",
+      "bytes": 978,
+      "sha256": "c66c2c958ef2440a1e7cc259655c485295a3f8cb3a3b952fdb79c9efdaa508b2"
+    },
+    {
+      "path": "communication-lab/evals/results/local-raw.jsonl",
+      "bytes": 608155,
+      "sha256": "39a007c64bd80bac7e9fe45812fea51248afca1153fcbcc252972e17ef2fb17f"
+    },
+    {
+      "path": "communication-lab/evals/results/local-summary.json",
+      "bytes": 976,
+      "sha256": "a5a5af6dd4fcb1ff5c31c50fbd17e20e1b486b66cd4fc5ea261fafd55c441e3b"
+    },
+    {
+      "path": "communication-lab/evals/results/protocol-regression.txt",
+      "bytes": 115,
+      "sha256": "2a9442d3dd6f2bb10ba578cf68e4202db2d41df7a05ef9042f35d610bca4d0c5"
+    },
+    {
+      "path": "communication-lab/evals/results/qualification-regression.txt",
+      "bytes": 119,
+      "sha256": "666cc0c3822a445f03912e23678c1e6b729f0c1384cfca00828f5c596b58154e"
+    },
+    {
+      "path": "communication-lab/evals/results/source-v101-structure.json",
+      "bytes": 151,
+      "sha256": "825810c1b5ec6be63c2a021c19139f4878e7a0e145bc697aa2ff2075bf5c9e6e"
+    },
+    {
+      "path": "communication-lab/evals/results/source-v101-summary.json",
+      "bytes": 987,
+      "sha256": "411ab4295e41b0ccb6bc460c9407badf32beacd55d52c7b704e1076bc6006f04"
+    },
+    {
+      "path": "communication-lab/evals/results/structure-v102.txt",
+      "bytes": 152,
+      "sha256": "1487776992fb2f371440e08ce7d83603aa3c7216d4f06bf67c2e0cf6dfa972b3"
+    },
+    {
+      "path": "communication-lab/evals/results/structure.json",
+      "bytes": 151,
+      "sha256": "825810c1b5ec6be63c2a021c19139f4878e7a0e145bc697aa2ff2075bf5c9e6e"
+    },
+    {
+      "path": "communication-lab/evals/results/unit-tests-initial.txt",
+      "bytes": 10369,
+      "sha256": "cb050bef9867e81cda5c693ffaa652efc6634a72e057c50b0ec2580d4acb158f"
+    },
+    {
+      "path": "communication-lab/evals/results/unit-tests.txt",
+      "bytes": 1119,
+      "sha256": "0af4077480710a489fa01c9007644268ef9e3056dbad113a580978623997789f"
+    },
+    {
+      "path": "communication-lab/evals/rubrics/quality.json",
+      "bytes": 786,
+      "sha256": "dd9a97992820cc54524371e9cc748eeeb716a3e7c1dd514171301c7204d31350"
+    },
+    {
+      "path": "communication-lab/integration-coverage.json",
+      "bytes": 506,
+      "sha256": "201e189ad33ffbf26cda0c9b1bd1319402553fee9772aaa42aa556153e939fb8"
+    },
+    {
+      "path": "communication-lab/requirements-dev.txt",
+      "bytes": 13,
+      "sha256": "865bbefc83398c2d53d4d494e8c0ad2302c93e657b78b860a1eba3ac71044309"
+    },
+    {
+      "path": "communication-lab/tests/test_integration.py",
+      "bytes": 8941,
+      "sha256": "ee3176c3ee52bf62bb5984b8c89732e2123c1df00e25d9fd1e5aa647de2daead"
+    },
+    {
+      "path": "communication-lab/tests/test_skill.py",
+      "bytes": 2886,
+      "sha256": "13ef07b84cf2e0a5376baccd30cedf83225473e44e57a8a92614b7be16eca05d"
+    },
+    {
+      "path": "communication-lab/tools/build_dataset.py",
+      "bytes": 13135,
+      "sha256": "5f912c26682e827ff1be89bd34cfcba606fc5e93b90715861b2daa0c759d6e5e"
+    },
+    {
+      "path": "communication-lab/tools/check_structure.py",
+      "bytes": 1194,
+      "sha256": "04098fc58f509c745838f599c89347ed1c5d1aca254e51e160a79a41729794fb"
+    },
+    {
+      "path": "communication-lab/tools/install.py",
+      "bytes": 912,
+      "sha256": "6f9ba3a8683ecb0df913484b1db038661ac3947ea1e071853327dd63330e0035"
     },
     {
       "path": "enterprise-lab/README.md",
@@ -998,6 +1223,86 @@
       "path": "referencia/test_profiles.py",
       "bytes": 2872,
       "sha256": "c6e46195767dd807bd3dcd4c04d3e944534898464ca1a6bc88ccf828dbd582fb"
+    },
+    {
+      "path": "skills/persuasive-communication/LICENSE",
+      "bytes": 301,
+      "sha256": "12c20145df983f5b3bb94cfe363329c05fc188b2825944ebae729b9da8d9418f"
+    },
+    {
+      "path": "skills/persuasive-communication/SKILL.md",
+      "bytes": 5560,
+      "sha256": "237e976f46217980a500bb89811aefa9d30828bc6695ad090febfcd8d486832c"
+    },
+    {
+      "path": "skills/persuasive-communication/agents/openai.yaml",
+      "bytes": 322,
+      "sha256": "418395c899962fbf82fcd19a4b0d7ae6a941acee67a8bb60041172da33656a62"
+    },
+    {
+      "path": "skills/persuasive-communication/assets/examples/library.jsonl",
+      "bytes": 39699,
+      "sha256": "1c280d835bc8ba8832ff983354ffb4c5d2379e91c106fd2110970f8f9cb4be2c"
+    },
+    {
+      "path": "skills/persuasive-communication/references/channel-adaptation.md",
+      "bytes": 1420,
+      "sha256": "65db36eb1464160fcd9181538f24aa9c33f85b9fc2e82f3289c6610e589d44d6"
+    },
+    {
+      "path": "skills/persuasive-communication/references/communication-strategies.md",
+      "bytes": 1340,
+      "sha256": "e62727223699e77160b2527aed04a32746b29acd079503258c7fd9951ba2e26d"
+    },
+    {
+      "path": "skills/persuasive-communication/references/compression-strategies.md",
+      "bytes": 957,
+      "sha256": "ae20fd46666ece9c792d83a87d19da7b50a209d7644c641eb26d6862718cc5c3"
+    },
+    {
+      "path": "skills/persuasive-communication/references/copywriting-frameworks.md",
+      "bytes": 1469,
+      "sha256": "84693691b0c1c44cabee9758780f4a03fd7eb19f12974e8efb713a3c33270357"
+    },
+    {
+      "path": "skills/persuasive-communication/references/ethical-persuasion.md",
+      "bytes": 764,
+      "sha256": "205091aac66306add2d31e9a1c191e6f42e5a9da9e6c7e1db68ace54128ab916"
+    },
+    {
+      "path": "skills/persuasive-communication/references/examples-index.md",
+      "bytes": 1080,
+      "sha256": "1e4c0a7cf4995533c4e0a0e31942082c3286abb4ea974cb2a2c240babcc9c73d"
+    },
+    {
+      "path": "skills/persuasive-communication/references/linguistic-quality.md",
+      "bytes": 1059,
+      "sha256": "600df7a7b09ec0151e446cfbd13a812028159832bfb54437e55ff84c443a8876"
+    },
+    {
+      "path": "skills/persuasive-communication/references/persuasion-science.md",
+      "bytes": 1751,
+      "sha256": "92ad63da352a0b5232a8b0694fd415e5fb14c694f12f3eadd0995dc6f88eb657"
+    },
+    {
+      "path": "skills/persuasive-communication/references/writing-style.md",
+      "bytes": 872,
+      "sha256": "b8d3b90a88b85fe6213342242b26fe6c2264030dfa8e4d49c9f6e042a09b00dd"
+    },
+    {
+      "path": "skills/persuasive-communication/scripts/analyze_text.py",
+      "bytes": 964,
+      "sha256": "c6e78fa422c46c9214d86d81cac2dbc0ac80466a92ef04ec14b360a1878c4835"
+    },
+    {
+      "path": "skills/persuasive-communication/scripts/validate_output.py",
+      "bytes": 5783,
+      "sha256": "786511e666f2a008c4a8cf45d9c28a8bdb29a9d52c0d110a420a17a3738f1f7b"
+    },
+    {
+      "path": "skills/persuasive-communication/scripts/x_count.cjs",
+      "bytes": 293,
+      "sha256": "7689a43412772a275308e30d0448803464ac9b53acde0a18b5fc9d39999c524b"
     },
     {
       "path": "upstream/PROVENANCE.md",

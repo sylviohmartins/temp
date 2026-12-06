@@ -11,4 +11,6 @@ python -B acceptance/test_decisions.py
 python -B acceptance/test_qualification.py
 ~~~
 
-Resolva o caminho da base por agent/INPUTS.json e copie para workspace novo separado. Congele plano com acceptance/minimum_contract.json (133 mínimos); não remova critérios nem rebaixe evidência. Execute os laboratórios e o produto real conforme o prompt. Utilize o patch experimental quando compatível, não como substituto da implementação. Organize especialistas A–F e registre fallback se não houver delegação real. Execute os dois gates finais. Não declare homologação integral com testes parciais ou sintéticos. Consulte documentação técnica e registros legais somente quando necessários. Segurança, autorizações e critérios prevalecem.
+Resolva o caminho da base por agent/INPUTS.json e copie para workspace novo separado. Congele plano com acceptance/minimum_contract.json (135 mínimos); não remova critérios nem rebaixe evidência. Execute os laboratórios e o produto real conforme o prompt. Utilize o patch experimental quando compatível, não como substituto da implementação. Organize especialistas A–F e registre fallback se não houver delegação real. Execute os dois gates finais. Não declare homologação integral com testes parciais ou sintéticos. Consulte documentação técnica e registros legais somente quando necessários. Segurança, autorizações e critérios prevalecem.
+
+Na etapa de redação e revisão, use agent/SKILLS.json e seção 15.2; valide R24.3 e R38.3. Não carregue a skill para diagnosticar nem o laboratório na operação. As etapas e os gates anteriores permanecem.

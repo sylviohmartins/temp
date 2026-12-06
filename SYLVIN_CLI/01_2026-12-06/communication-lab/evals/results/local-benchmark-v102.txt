@@ -1,0 +1,39 @@
+{
+  "generic_fixture": {
+    "n": 300,
+    "literal_pass": 0,
+    "certified_literal": 0,
+    "mean_literal_retention": 0.0,
+    "mean_chars": 62.24,
+    "mean_density": 0.0,
+    "median_validator_us": 31.3815
+  },
+  "fabricated_claim_mutation": {
+    "n": 300,
+    "literal_pass": 0,
+    "certified_literal": 0,
+    "mean_literal_retention": 1.0,
+    "mean_chars": 124.56666666666666,
+    "mean_density": 5.32475391887252,
+    "median_validator_us": 35.918
+  },
+  "authored_fixture": {
+    "n": 300,
+    "literal_pass": 300,
+    "certified_literal": 250,
+    "mean_literal_retention": 1.0,
+    "mean_chars": 109.56666666666666,
+    "mean_density": 6.103421271296389,
+    "median_validator_us": 34.8835
+  },
+  "omission_mutation": {
+    "n": 300,
+    "literal_pass": 0,
+    "certified_literal": 0,
+    "mean_literal_retention": 0.5277777777777778,
+    "mean_chars": 103.92666666666666,
+    "mean_density": 3.444148031075239,
+    "median_validator_us": 35.667500000000004
+  }
+}
+

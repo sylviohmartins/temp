@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "skills": [
+    {
+      "name": "persuasive-communication",
+      "path": "skills/persuasive-communication/SKILL.md",
+      "version": "1.0.2",
+      "phases": {
+        "draft_value": "persuasive",
+        "draft_incident": "neutral",
+        "revise_incident": "neutral",
+        "draft_handoff": "neutral"
+      },
+      "excluded_phases": [
+        "collect",
+        "diagnose",
+        "classify",
+        "refactor",
+        "test",
+        "ui_audit",
+        "publish",
+        "send",
+        "close"
+      ],
+      "authority": "draft_only",
+      "resources": "on_demand",
+      "semantic_review": "required",
+      "external_gates": [
+        "schema",
+        "audience",
+        "acl",
+        "redaction",
+        "human_review",
+        "action_approval",
+        "readback"
+      ]
+    }
+  ],
+  "integration": "Discover equivalent registered capability by name, version and content; do not install duplicates. Resolve project-specific skill discovery in authorized runtime. Existing engineering skills and gates stay authoritative; no runtime-specific paths in frozen base."
+}

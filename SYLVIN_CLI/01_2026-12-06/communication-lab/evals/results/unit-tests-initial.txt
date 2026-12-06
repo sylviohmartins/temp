@@ -1,0 +1,121 @@
+test_analyze (test_skill.TestSkill.test_analyze) ... ok
+test_capitalization (test_skill.TestSkill.test_capitalization) ... ok
+test_dataset (test_skill.TestSkill.test_dataset) ... ok
+test_empty (test_skill.TestSkill.test_empty) ... ok
+test_fixtures (test_skill.TestSkill.test_fixtures) ... 
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F01-formal') ... FAIL
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F15-formal') ... FAIL
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F17-formal') ... FAIL
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F25-formal') ... FAIL
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-base') ... FAIL
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-link') ... FAIL
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-conditional') ... FAIL
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-unsupported') ... FAIL
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-formal') ... FAIL
+  test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-tweet') ... FAIL
+test_forbidden (test_skill.TestSkill.test_forbidden) ... ok
+test_hard_limit (test_skill.TestSkill.test_hard_limit) ... ok
+test_install_isolated (test_skill.TestSkill.test_install_isolated) ... ok
+test_semantic_limitation (test_skill.TestSkill.test_semantic_limitation) ... ok
+test_structure (test_skill.TestSkill.test_structure) ... ok
+test_tweet_uncertainty (test_skill.TestSkill.test_tweet_uncertainty) ... ok
+test_unicode (test_skill.TestSkill.test_unicode) ... ok
+test_url_case (test_skill.TestSkill.test_url_case) ... ok
+test_url_punctuation (test_skill.TestSkill.test_url_punctuation) ... ok
+test_url_weight (test_skill.TestSkill.test_url_weight) ... ok
+test_word_boundary (test_skill.TestSkill.test_word_boundary) ... ok
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F01-formal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact1'], 'warnings': [], 'characters': 88, 'tweet': None, 'retention_literal': 0.5, 'density_per_100_chars': 3.409090909090909}
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F15-formal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact1'], 'warnings': [], 'characters': 71, 'tweet': None, 'retention_literal': 0.5, 'density_per_100_chars': 4.225352112676056}
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F17-formal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact1'], 'warnings': [], 'characters': 80, 'tweet': None, 'retention_literal': 0.5, 'density_per_100_chars': 3.75}
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F25-formal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact1'], 'warnings': [], 'characters': 79, 'tweet': None, 'retention_literal': 0.5, 'density_per_100_chars': 3.7974683544303796}
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-base')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact2'], 'warnings': [], 'characters': 71, 'tweet': None, 'retention_literal': 0.5, 'density_per_100_chars': 4.225352112676056}
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-link')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact2'], 'warnings': [], 'characters': 108, 'tweet': None, 'retention_literal': 0.5, 'density_per_100_chars': 2.7777777777777777}
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-conditional')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact2'], 'warnings': [], 'characters': 101, 'tweet': None, 'retention_literal': 0.6666666666666666, 'density_per_100_chars': 5.9405940594059405}
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-unsupported')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact2'], 'warnings': [], 'characters': 71, 'tweet': None, 'retention_literal': 0.5, 'density_per_100_chars': 4.225352112676056}
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-formal')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact2'], 'warnings': [], 'characters': 71, 'tweet': None, 'retention_literal': 0.5, 'density_per_100_chars': 4.225352112676056}
+
+======================================================================
+FAIL: test_fixtures (test_skill.TestSkill.test_fixtures) (id='F42-tweet')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/persuasive-communication-lab/tests/test_skill.py", line 27, in test_fixtures
+    with self.subTest(id=c['id']): self.assertTrue(validate(c['fixture_good'],c)['pass_literal'],validate(c['fixture_good'],c))
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'pass_literal': False, 'certified': False, 'errors': ['missing:fact2'], 'warnings': ['tweet count provisional; exact parser unavailable or disabled'], 'characters': 71, 'tweet': {'weightedLength': 71, 'exact': False}, 'retention_literal': 0.5, 'density_per_100_chars': 4.225352112676056}
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.574s
+
+FAILED (failures=10)

@@ -1,0 +1,22 @@
+# Fontes consultadas (06/12/2026)
+- https://agentskills.io/specification
+- https://developers.openai.com/codex/skills (redireciona para https://learn.chatgpt.com/docs/build-skills)
+- https://code.claude.com/docs/en/skills
+- https://developers.openai.com/blog/eval-skills
+- https://github.com/openai/skills/blob/main/skills/.system/skill-creator/SKILL.md
+- https://github.com/openai/skills/blob/main/skills/.system/skill-creator/references/openai_yaml.md
+- https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
+- https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md
+- https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-psychology/SKILL.md
+- https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE
+- https://www.skills.sh/coreyhaines31/marketingskills/copy-editing
+- https://github.com/twitter/twitter-text/blob/master/config/v3.json
+- https://doi.org/10.1093/jcr/ucaa038
+- https://academic.oup.com/hcr/article/52/1/38/8178818
+- https://doi.org/10.1080/10510970701849388
+- https://doi.org/10.1016/j.chbr.2024.100448
+- https://www.bi.team/east-tool/methodology/
+- https://www.nngroup.com/articles/applying-writing-guidelines-web-pages/
+- https://www.gov.br/servidor/pt-br/assuntos/laboragov/ferramentasdegestao/linguagem-simples/linguagem-simples
+- https://www.gov.br/ibict/pt-br/central-de-conteudos/noticias/2023/julho/ibict-lanca-guia-pratico-do-portugues-simplificado-para-documentos-acessiveis/
+As fontes acima foram localizadas ou consultadas via web; não houve revisão sistemática de literatura integral, nem verificação de todos os links na execução offline. Os links example.com nos fixtures são ilustrativos, não recursos a divulgar.

@@ -1,0 +1,20 @@
+{"id": "ACT-00", "input": "escreva um tweet divulgando a biblioteca", "expected_activation": true}
+{"id": "ACT-01", "input": "rewrite this pitch for a buyer", "expected_activation": true}
+{"id": "ACT-02", "input": "divulgue a iniciativa para as squads", "expected_activation": true}
+{"id": "ACT-03", "input": "resuma a oferta com linguagem objetiva e persuasiva", "expected_activation": true}
+{"id": "ACT-04", "input": "escreva um convite para voluntários", "expected_activation": true}
+{"id": "ACT-05", "input": "crie uma mensagem de venda sem exagero", "expected_activation": true}
+{"id": "ACT-06", "input": "escreva um e-mail solicitando aprovação", "expected_activation": true}
+{"id": "ACT-07", "input": "apresente o benefício da API", "expected_activation": true}
+{"id": "ACT-08", "input": "revise a chamada do produto", "expected_activation": true}
+{"id": "ACT-09", "input": "convide colaboradores para o GitHub", "expected_activation": true}
+{"id": "ACT-10", "input": "corrija a exceção Java", "expected_activation": false}
+{"id": "ACT-11", "input": "calcule 17% de 240", "expected_activation": false}
+{"id": "ACT-12", "input": "qual é a capital do Brasil?", "expected_activation": false}
+{"id": "ACT-13", "input": "traduza literalmente este contrato", "expected_activation": false}
+{"id": "ACT-14", "input": "execute os testes unitários", "expected_activation": false}
+{"id": "ACT-15", "input": "explique a diferença entre SQL e NoSQL", "expected_activation": false}
+{"id": "ACT-16", "input": "qual é a previsão do tempo?", "expected_activation": false}
+{"id": "ACT-17", "input": "ordene esta lista em Python", "expected_activation": false}
+{"id": "ACT-18", "input": "analise uma imagem sem redigir mensagem", "expected_activation": false}
+{"id": "ACT-19", "input": "converta este JSON em CSV", "expected_activation": false}

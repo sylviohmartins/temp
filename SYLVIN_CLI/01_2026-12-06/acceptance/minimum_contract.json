@@ -407,6 +407,12 @@
           "description": "UI responsiva, estados reais e links",
           "mandatory": true,
           "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R24.3",
+          "description": "skill de comunicação instalada sem duplicação, roteamento por etapa, carregamento seletivo, scripts e regressão de drafts sem alterar diagnóstico",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
         }
       ]
     },
@@ -651,6 +657,12 @@
           "description": "audience allowlist, revisão, handoff e vazamento",
           "mandatory": true,
           "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R38.3",
+          "description": "invocação real ou fallback registrado na redação final; revisão semântica independente, audiência e nenhuma mudança de diagnóstico ou aprovação de envio",
+          "mandatory": true,
+          "min_level": "TARGET"
         }
       ]
     },

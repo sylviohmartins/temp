@@ -1,0 +1,17 @@
+{
+  "requirements": 66,
+  "minimum_criteria": 135,
+  "added": [
+    {
+      "id": "R24.3",
+      "state": "PARTIAL",
+      "reason": "skill artifact and deterministic local integration; full candidate runtime pending"
+    },
+    {
+      "id": "R38.3",
+      "state": "BLOCKED",
+      "reason": "authorized Brain/Devin runtime and independent semantic validation not available in this environment"
+    }
+  ],
+  "existing_requirements": "unchanged; prior coverage remains in qualification-lab/COVERAGE.md"
+}
