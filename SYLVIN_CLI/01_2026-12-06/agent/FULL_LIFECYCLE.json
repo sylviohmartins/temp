@@ -1404,5 +1404,7 @@
     "audit": "read-only profiles and host-enforced permissions",
     "scope": "workflow templates are not automatic mandates; preserve approved round scope and CNABX independence",
     "evidence": "source gate names map to existing protected gates; never bypass or weaken"
-  }
+  },
+  "canonical_destination": "SylvIN's Brain authorized repository; package is staging input only",
+  "ownership_contract": "agent/OWNERSHIP.json"
 }

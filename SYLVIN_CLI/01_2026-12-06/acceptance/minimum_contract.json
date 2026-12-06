@@ -22,6 +22,12 @@
           "description": "inventário Full Lifecycle e matriz REUSE/EXTEND/MERGE/ADD/REJECT dos 21 perfis, 43 skills e 226 entradas, com fonte, owner, teste e sem duplicação de mecanismo",
           "mandatory": true,
           "min_level": "REVIEW"
+        },
+        {
+          "id": "R01.4",
+          "description": "dois repos independentes Brain/CLI, descoberta de caminho e versão compatível, isolamento Git, integração real, atualização autorizada/idempotente e rollback sem duplicação",
+          "mandatory": true,
+          "min_level": "TARGET"
         }
       ]
     },
@@ -552,6 +558,12 @@
           "description": "Brain e handover por outra pessoa",
           "mandatory": true,
           "min_level": "TARGET"
+        },
+        {
+          "id": "R29.3",
+          "description": "docs CLI no mesmo repo e referência gerada do código, ponte Brain versionada, teste de drift, build/preview e ADR de publicação opcional sem terceiro repo",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
         }
       ]
     },
@@ -872,6 +884,12 @@
           "description": "catálogo de perfis mapeado A–F, geração reproduzível de staging projeto ou plugin, hashes, coexistência, colisão e rollback sem duplicar skills",
           "mandatory": true,
           "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R45.6",
+          "description": "skills, subagentes, regras, perfis, workflows e conhecimento incorporados seletivamente no Brain canônico autorizado, integração real, ausência de cópias CLI e enforcement externo",
+          "mandatory": true,
+          "min_level": "TARGET"
         }
       ]
     },
@@ -1131,6 +1149,12 @@
         {
           "id": "R60.3",
           "description": "carregamento progressivo de catálogo e retenção de documentos; fonte canônica, hashes, preservação das fixtures e comprovação de ausência de PDFs editoriais duplicados",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R60.4",
+          "description": "inventário e matriz de ownership/proveniência dos anexos/PDFs acessíveis, extração de conhecimento para Brain, retenção proporcional e proteção de informação, fixtures mantidas",
           "mandatory": true,
           "min_level": "CANDIDATE"
         }

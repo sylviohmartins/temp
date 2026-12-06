@@ -1,6 +1,6 @@
-# Implantação do portal — contrato de fallback
+# Documentação do CLI — build e publicação condicional
 
-Preserve design em todos os caminhos. Parta de upstream/dex-source/docs/ (VitePress); referência visual: referencia/overview.html e capturas.
+Fonte documental e código no mesmo repositório SylvIN CLI; não criar repositório documental separado. Brain referencia a versão canônica sem cópia. Build/preview/testes são obrigatórios; publicação é opcional quando necessária e autorizada. A — D são caminhos de publicação apenas quando escolhida; ADR de não publicar e alternativa local/interna quando dispensável. Preserve design em todos os caminhos. Parta de upstream/dex-source/docs/ (VitePress); referência visual: referencia/overview.html e capturas.
 
 | Caminho | Critério | Validação |
 |---|---|---|

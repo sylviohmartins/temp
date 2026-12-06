@@ -1,23 +1,23 @@
 {
   "round": "01",
-  "revision": "1.13",
+  "revision": "1.14",
   "date": "2026-12-06",
-  "scope": "operational handoff with selective full lifecycle engineering catalog and document retention; no corporate deployment",
+  "scope": "operational handoff with canonical Brain/CLI ownership and conditional documentation publication; no corporate deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 177211,
-      "sha256": "bbed07b68e16ec5232385e0ff4e825d57ee2182afa83def0c64cfcd7c46b7030"
+      "bytes": 179574,
+      "sha256": "0bbcbce7b5a4873909cd6eeedcacfb1a739f113e6289b7d0611fffbe09a31a61"
     },
     {
       "path": "README.md",
-      "bytes": 2982,
-      "sha256": "5ef341ed4532be9f8038504ff8488f1011cc929d79c421af4e46d96567d990ca"
+      "bytes": 3561,
+      "sha256": "79d4716f642c357bf7f526f4f38cbd97768bc236e096dbcb388e21a064d67b32"
     },
     {
       "path": "acceptance/README.md",
-      "bytes": 4002,
-      "sha256": "38bfea5faff7df423415d3a6456bf1062efc0e91bac019c6b374e456e0a11b18"
+      "bytes": 4581,
+      "sha256": "e971636e0870c9b779cc9ed3ecc5d69ecc6dd615dd90b5f1f098b7e2ca7fa270"
     },
     {
       "path": "acceptance/check_decisions.py",
@@ -36,8 +36,8 @@
     },
     {
       "path": "acceptance/minimum_contract.json",
-      "bytes": 36272,
-      "sha256": "b737a0a3c27bdbc9aae09dc8a8387e4196909a214c3f9e08918e3279da49fb91"
+      "bytes": 37531,
+      "sha256": "881ab4280cc63e0ae6f65792aa62dc3173ff353fd48f19caecc8a26b9c459752"
     },
     {
       "path": "acceptance/test_decisions.py",
@@ -46,8 +46,8 @@
     },
     {
       "path": "acceptance/test_full_lifecycle_catalog.py",
-      "bytes": 2198,
-      "sha256": "9f940312a863fcdcb2de7c17c22a949f32d0ae7402c861f3f66a015b692ab16d"
+      "bytes": 3251,
+      "sha256": "7513914f52f8026006ca5aa9453c0b53b8a3b5ad2c6587898aefb6f3e271b89f"
     },
     {
       "path": "acceptance/test_qualification.py",
@@ -56,8 +56,8 @@
     },
     {
       "path": "acceptance/verify_package.py",
-      "bytes": 3179,
-      "sha256": "6be60a735970a0b054998641d7650898241273d287fb9e84da765122cf0ecf87"
+      "bytes": 3299,
+      "sha256": "8e54765441580aa46fd8b4da5802019fee70c0cdc3d63b57eeda936b7efd903d"
     },
     {
       "path": "acceptance/visual_contract.json",
@@ -91,28 +91,33 @@
     },
     {
       "path": "agent/FULL_LIFECYCLE.json",
-      "bytes": 34013,
-      "sha256": "6ae3fda4243d24b0baf7bb56147a6a7b609482d4a9bad6079380e4566610b74c"
+      "bytes": 34159,
+      "sha256": "d8d1b2d8692dfa899d094ec46a5ccc7436e8a79d6e66e0f3984be3afe1c8ee65"
     },
     {
       "path": "agent/INPUTS.json",
-      "bytes": 2477,
-      "sha256": "7973cdc2d048afb1c52dc9373cf0a873214660fa9c44c350f930bc2151ebf5eb"
+      "bytes": 2734,
+      "sha256": "d463811fdd6e44ec120dea9af80f48104403940c43ab222351643c2597c0ee6f"
+    },
+    {
+      "path": "agent/OWNERSHIP.json",
+      "bytes": 2506,
+      "sha256": "2b92eb948571a6b63a5b22ea07892b08daef13dd78857d7db30b1bc92ab529f6"
     },
     {
       "path": "agent/PROFILES.json",
-      "bytes": 3465,
-      "sha256": "ff2e6f96eaafa8832b03bf231562f3d3c25fb390f7d4589eae2f5d6ee885d5d4"
+      "bytes": 3611,
+      "sha256": "6cb9466bce885b6f780814b385a76da5434d9ffe44e04cd57a4eb8342480bfc6"
     },
     {
       "path": "agent/SKILLS.json",
-      "bytes": 3147,
-      "sha256": "67b8055191dee52473755cc53d7d1e7dcd3b32e202f75ace82295de296b84a54"
+      "bytes": 3293,
+      "sha256": "fd060463a95190b883ed88d707e1ea9c8adbb22ea0f58bf5b4658304edd755de"
     },
     {
       "path": "agent/START_HERE.md",
-      "bytes": 3137,
-      "sha256": "327dc7f8256dc17f3bc290b36fc59e25d6cdbaefb43638cbd559dd1c11031708"
+      "bytes": 3716,
+      "sha256": "e764a13f787d27884aa6966b9f6602b52420828597ceb18f4d16fcb7eacaeb5a"
     },
     {
       "path": "communication-lab/.gitignore",
@@ -716,8 +721,8 @@
     },
     {
       "path": "hosting/PAGES.md",
-      "bytes": 1811,
-      "sha256": "ab154164ac9724adbc4075d148d164eed5ae0126b35472d3178c12634058cd1e"
+      "bytes": 2208,
+      "sha256": "fc3d4e0f8468302709c0a1f47657ac36b36eb9c72399ef1409351f1791d0c126"
     },
     {
       "path": "knowledge/ENGINEERING_DECISIONS.md",
@@ -726,8 +731,13 @@
     },
     {
       "path": "knowledge/FULL_LIFECYCLE.md",
-      "bytes": 6196,
-      "sha256": "91128f463b6a0b40a2fc513251319e50916c1e0a0c6e1337b87191f6eb317634"
+      "bytes": 6554,
+      "sha256": "6b3739c125ea336b1fbeec3c0aee93a177ed0527b7d683a9fa653509ad377717"
+    },
+    {
+      "path": "knowledge/OWNERSHIP.md",
+      "bytes": 6434,
+      "sha256": "f2196eed631c3ff3e9ad1e60282c9500f78dd2d40e493a7250a54381ea4dd83d"
     },
     {
       "path": "knowledge/TECHNICAL_REFERENCES.md",

@@ -110,5 +110,7 @@
       ],
       "execution": "read_only_profile"
     }
-  ]
+  ],
+  "canonical_destination": "SylvIN's Brain authorized repository; package is staging input only",
+  "ownership_contract": "agent/OWNERSHIP.json"
 }
