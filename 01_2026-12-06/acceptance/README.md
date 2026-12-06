@@ -15,3 +15,5 @@ R24.3/R38.3: executar communication-lab e testes de integração da skill, revis
 Roteamento e missões: seção 17.9, agent/SKILLS.json e adaptive-execution-lab/README.md. Execute python -B adaptive-execution-lab/test_policy.py; a prova local não homologa runtime ou execução distribuída. Preserve os critérios anteriores e valide os 11 adicionais no mesmo gate.
 
 Continuidade: seção 17.10, agent/SKILLS.json e continuity-lab/README.md. Execute python -B continuity-lab/test_policy.py; os seis critérios adicionais são parte dos mesmos gates. Provas locais não homologam runtime, ACL ou coordenação distribuída.
+
+Integração nativa: seção 17.11, agent/PROFILES.json e native-agent-lab/README.md. Execute python -B native-agent-lab/test_stage.py após validar manifesto. Geração de staging não constitui instalação ou delegação real. Os quatro critérios adicionais integram os gates existentes.

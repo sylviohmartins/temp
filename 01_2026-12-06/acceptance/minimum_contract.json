@@ -483,6 +483,12 @@
           "description": "revisão e scanner de todos os commits a publicar, escopo de arquivos, destino autorizado, divergência e revogação; não confiar em texto persistido",
           "mandatory": true,
           "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R26.4",
+          "description": "gates de despacho externos, orçamento zero/indisponível, aprovação autenticada, ferramentas restritas e exec em sandbox; hooks fail-open não autorizam efeitos",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
         }
       ]
     },
@@ -854,6 +860,12 @@
           "description": "skill de continuidade seletiva, coexistência com mission-control e sem duplicação de estado, store ou protocolo",
           "mandatory": true,
           "min_level": "CANDIDATE"
+        },
+        {
+          "id": "R45.5",
+          "description": "catálogo de perfis mapeado A–F, geração reproduzível de staging projeto ou plugin, hashes, coexistência, colisão e rollback sem duplicar skills",
+          "mandatory": true,
+          "min_level": "CANDIDATE"
         }
       ]
     },
@@ -1138,6 +1150,12 @@
           "description": "delegação nativa autorizada ou fallback efetivo rotulado, handoffs e orçamento",
           "mandatory": true,
           "min_level": "TARGET"
+        },
+        {
+          "id": "R61.5",
+          "description": "descoberta e invocação nativa de perfis autorizados, retorno/espera, negações, cancelamento e retomada, limite inicial e fallback documentado",
+          "mandatory": true,
+          "min_level": "TARGET"
         }
       ]
     },
@@ -1239,6 +1257,12 @@
         {
           "id": "R66.4",
           "description": "comparar Git incremental e continuidade estruturada em trabalho longo e handoffs; perda, retrabalho, latência, custo/tokens reais e qualidade",
+          "mandatory": true,
+          "min_level": "TARGET"
+        },
+        {
+          "id": "R66.5",
+          "description": "POC comparativa pareada direto versus delegação nativa, testes protegidos, topologia isolada de escolha de modelo, custo total por sucesso e rollback",
           "mandatory": true,
           "min_level": "TARGET"
         }

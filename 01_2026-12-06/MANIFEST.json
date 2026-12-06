@@ -1,23 +1,23 @@
 {
   "round": "01",
-  "revision": "1.11",
+  "revision": "1.12",
   "date": "2026-12-06",
-  "scope": "operational handoff with selective task continuity; no corporate deployment",
+  "scope": "operational handoff with native agent profiles and staging; no corporate deployment",
   "files": [
     {
       "path": "PROMPT_MESTRE_01.md",
-      "bytes": 172652,
-      "sha256": "11133f6bc36acd0da9854f47e5bdbeab4cb0fcd88dffd1188f91cccbb6a66364"
+      "bytes": 176531,
+      "sha256": "01a79207e16bbfdb6fa043d823695afcaa7c18659bfdbda524b60a41028e7d56"
     },
     {
       "path": "README.md",
-      "bytes": 2226,
-      "sha256": "7e177786ab9b258b78e7459cb0d2d64b17115df49edc9f26e30f9a3a55a60858"
+      "bytes": 2519,
+      "sha256": "3818e89a0e23d06c2099455b28bcf18c248854ee9d32d56455e96faecdd44775"
     },
     {
       "path": "acceptance/README.md",
-      "bytes": 3246,
-      "sha256": "4c38602b902bab4591ddffda65eed2e6d80d9add38ea6861e7a38faf5acfedd8"
+      "bytes": 3539,
+      "sha256": "795f5f5be48256b83cc7e649be3a3272c5adbe743bea633b90587ec592ef9f29"
     },
     {
       "path": "acceptance/check_decisions.py",
@@ -36,8 +36,8 @@
     },
     {
       "path": "acceptance/minimum_contract.json",
-      "bytes": 33294,
-      "sha256": "2bdcef02ec4ccf2b05f0256c1e5d66f4ce8b453e24743062f77b33babe71ef7c"
+      "bytes": 34454,
+      "sha256": "9cd965cfd1c0397a65d9b44b8b5ca35543026627aaa885d2f5c1bd854c30c64d"
     },
     {
       "path": "acceptance/test_decisions.py",
@@ -51,8 +51,8 @@
     },
     {
       "path": "acceptance/verify_package.py",
-      "bytes": 3003,
-      "sha256": "d2567e989277efc1ae1f482cb4a4e00fcc7fd3414df029ec1c03c5368466f7e0"
+      "bytes": 3179,
+      "sha256": "6be60a735970a0b054998641d7650898241273d287fb9e84da765122cf0ecf87"
     },
     {
       "path": "acceptance/visual_contract.json",
@@ -82,22 +82,27 @@
     {
       "path": "adaptive-execution-lab/test_policy.py",
       "bytes": 3825,
-      "sha256": "689eaffd16c6bde55cab86aa942675b6b6bf3fa4a964a7f7cc8cc62db535a8e0"
+      "sha256": "264d63c8d5f18fbd09714274f3505cc69dd382e10bb1d40519557deea257abf8"
     },
     {
       "path": "agent/INPUTS.json",
-      "bytes": 2161,
-      "sha256": "83aeea873fb9d15b20988ebc6113954a43d463e669cca6333e5375d2084fe36c"
+      "bytes": 2314,
+      "sha256": "8f43c7ba601fa4e888a9fb7849d07086923b1f67eaec69bb7ebb57b2944be977"
+    },
+    {
+      "path": "agent/PROFILES.json",
+      "bytes": 3465,
+      "sha256": "ff2e6f96eaafa8832b03bf231562f3d3c25fb390f7d4589eae2f5d6ee885d5d4"
     },
     {
       "path": "agent/SKILLS.json",
       "bytes": 3147,
-      "sha256": "e0625b9892a193ede23f2de542fba7db8d27e4929d93c96930b6e967eee41ac4"
+      "sha256": "67b8055191dee52473755cc53d7d1e7dcd3b32e202f75ace82295de296b84a54"
     },
     {
       "path": "agent/START_HERE.md",
-      "bytes": 2381,
-      "sha256": "d394398e41e466aa000af890504b8597aa64dcefa2e24bf65c310f976081da05"
+      "bytes": 2674,
+      "sha256": "9bdf63faf56b7e91768e3cebb3c78887bd5fe0e288009c25e33e7f828c93d8fe"
     },
     {
       "path": "communication-lab/.gitignore",
@@ -297,7 +302,7 @@
     {
       "path": "communication-lab/tests/test_integration.py",
       "bytes": 8976,
-      "sha256": "22b5199100e0b905499de608c05acb7dfebc9157619063a3205d936f46e36909"
+      "sha256": "17915da37980ab106b7a459eea9c2cf6a408325cc74fd13372ff182aacbd8249"
     },
     {
       "path": "communication-lab/tests/test_skill.py",
@@ -975,6 +980,36 @@
       "sha256": "8a23197362053c30a8e321819ceb52761f628d6043c75fa7e6c5f08239efba2a"
     },
     {
+      "path": "native-agent-lab/README.md",
+      "bytes": 2610,
+      "sha256": "6bd5c17d6c350a8342ae9119ac30572bcc8e813ce0c64ffdb0bf9ea098ee9e7d"
+    },
+    {
+      "path": "native-agent-lab/REVIEW.md",
+      "bytes": 2005,
+      "sha256": "95d2a336bb05f1a599fa7d0f778a69fea042a6625cac1009ca20affa1d591d2a"
+    },
+    {
+      "path": "native-agent-lab/preflight.py",
+      "bytes": 846,
+      "sha256": "1b4a164e46007bc42f20de8ee9de6f9aac385ceb95ddced42883e78ecad56094"
+    },
+    {
+      "path": "native-agent-lab/results.json",
+      "bytes": 2188,
+      "sha256": "f369aa2c775b5476c533d356ca0a1aa35ad350af27f637435e7f3f0937356f61"
+    },
+    {
+      "path": "native-agent-lab/stage.py",
+      "bytes": 4250,
+      "sha256": "940af163b5866ad8d3798695618ab01cfabd7c20a01f420f35b656e5459f28e6"
+    },
+    {
+      "path": "native-agent-lab/test_stage.py",
+      "bytes": 3021,
+      "sha256": "a6d6bc170c5595fe7e0fca809bb071152f0223e7f1fbf698555fbe9a194b6818"
+    },
+    {
       "path": "protocol-lab/README.md",
       "bytes": 4209,
       "sha256": "f1a5f3fe6e44cca919cf813983d61e3c06a3f6a5e67dbcff3fbd5a6fc2a83bfe"
@@ -1296,8 +1331,8 @@
     },
     {
       "path": "skills/mission-control/SKILL.md",
-      "bytes": 2047,
-      "sha256": "5f884de8e4796704484cd996b6b2b1eacaeae4b02a603330359d2136e4214533"
+      "bytes": 2483,
+      "sha256": "6594d8ec18e5946a32121420e3edd7492990b3b82fc5c53d7ebb1e8a484c5ca2"
     },
     {
       "path": "skills/mission-control/references/workflow.md",

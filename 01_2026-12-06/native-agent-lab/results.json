@@ -1,0 +1,65 @@
+{
+  "scope": "static staging and synthetic reference; no installation or native delegation",
+  "revision": "1.12",
+  "requirements": 66,
+  "criteria": 156,
+  "previous_criteria_preserved": 152,
+  "source_checks": {
+    "hashes": 119,
+    "new_tests": 23,
+    "baseline_tests": 15,
+    "route_checks": 300,
+    "negative_cases_reproduced": 3
+  },
+  "prior_files_unchanged": 959,
+  "changed_previous_files": [
+    "PROMPT_MESTRE_01.md",
+    "README.md",
+    "acceptance/README.md",
+    "acceptance/minimum_contract.json",
+    "acceptance/verify_package.py",
+    "adaptive-execution-lab/test_policy.py",
+    "agent/INPUTS.json",
+    "agent/SKILLS.json",
+    "agent/START_HERE.md",
+    "communication-lab/tests/test_integration.py",
+    "skills/mission-control/SKILL.md"
+  ],
+  "suites": [
+    {
+      "suite": "native",
+      "exit": 0,
+      "output": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.021s\n\nOK\n"
+    },
+    {
+      "suite": "continuity",
+      "exit": 0,
+      "output": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.237s\n\nOK\n"
+    },
+    {
+      "suite": "adaptive",
+      "exit": 0,
+      "output": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "suite": "decisions",
+      "exit": 0,
+      "output": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.009s\n\nOK\n"
+    },
+    {
+      "suite": "qualification",
+      "exit": 0,
+      "output": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.444s\n\nOK\n"
+    },
+    {
+      "suite": "protocol",
+      "exit": 0,
+      "output": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.166s\n\nOK\n"
+    },
+    {
+      "suite": "communication",
+      "exit": 0,
+      "output": "................................\n----------------------------------------------------------------------\nRan 32 tests in 0.606s\n\nOK\n"
+    }
+  ]
+}
